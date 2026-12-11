@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "horizon_start": "2025-01-01",
+  "horizon_end": "2026-12-31",
+  "as_of_date": "2026-06-30",
+  "executive_period_start": "2026-01-01",
+  "executive_period_end": "2026-06-30",
+  "july_forecast_start": "2026-07-01",
+  "july_forecast_end": "2026-07-31",
+  "h2_planning_start": "2026-07-01",
+  "h2_planning_end": "2026-12-31",
+  "planning_horizon_days": 30,
+  "currency_code": "USD",
+  "recruiter_nominal_capacity_points": 25,
+  "july_productive_availability_pct": 0.80,
+  "july_illustrative_assumptions": {
+    "planning_horizon_days": 30,
+    "late_stage_start_probability": 0.50,
+    "offer_to_start_yield": 0.90,
+    "pipeline_coverage_target": 2.0,
+    "time_to_fill_target_days": 35,
+    "offer_acceptance_target": 0.85,
+    "early_attrition_target": 0.05,
+    "hiring_attainment_target": 1.0,
+    "urgent_risk_days_remaining": 14
+  }
+}

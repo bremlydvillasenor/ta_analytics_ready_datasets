@@ -1,0 +1,113 @@
+/// One month × business unit
+table 'Hiring Delivery'
+	isHidden
+	lineageTag: ff0bc9e7-e996-5e2b-af61-8cc80fe78684
+
+	/// Reporting month
+	column month_start
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: c83fb3f6-1f17-5235-a0f2-6a255fadf06e
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// dim_business_unit
+	column business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: 927376f6-e80f-5325-bb67-cbb85a9a3245
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// Approved baseline seat demand
+	column approved_planned_starts
+		dataType: int64
+		isHidden
+		lineageTag: a0860422-4a98-544e-b758-470da7f27615
+		summarizeBy: none
+		sourceColumn: approved_planned_starts
+
+	/// Observed employee starts
+	column actual_starts
+		dataType: int64
+		isHidden
+		lineageTag: fdd7e3f6-aa36-5a8f-a765-8f909545a718
+		summarizeBy: none
+		sourceColumn: actual_starts
+
+	/// Actual minus planned
+	column hiring_variance
+		dataType: int64
+		isHidden
+		lineageTag: 692fda30-b0ef-506e-aafb-f4783faa51b5
+		summarizeBy: none
+		sourceColumn: hiring_variance
+
+	/// Actual divided by planned
+	column hiring_attainment_rate
+		dataType: double
+		isHidden
+		lineageTag: 0bf94bd9-3b4a-54ba-8298-7098fb26ee65
+		summarizeBy: none
+		sourceColumn: hiring_attainment_rate
+
+	/// Due seats started by original commitment
+	column on_time_starts
+		dataType: int64
+		isHidden
+		lineageTag: 0e5b2223-8675-5fb4-b6dc-a10dd2760e86
+		summarizeBy: none
+		sourceColumn: on_time_starts
+
+	/// On-time seats divided by due approved seats
+	column hire_on_time_rate
+		dataType: double
+		isHidden
+		lineageTag: c206fba6-70a6-5fe2-b087-e290eb35df50
+		summarizeBy: none
+		sourceColumn: hire_on_time_rate
+
+	/// Accepted offers by decision month
+	column accepted_offer_count
+		dataType: int64
+		isHidden
+		lineageTag: 6145f374-684e-5a94-a2ce-af14300b4ce1
+		summarizeBy: none
+		sourceColumn: accepted_offer_count
+
+	/// Average valid TTF
+	column avg_ttf_days
+		dataType: double
+		isHidden
+		lineageTag: 6d23d652-07ed-54da-9b5e-59d8dfb85a9a
+		summarizeBy: none
+		sourceColumn: avg_ttf_days
+
+	/// Median valid TTF
+	column median_ttf_days
+		dataType: double
+		isHidden
+		lineageTag: d0cc2444-e0f4-5a03-9669-766ee911ba58
+		summarizeBy: none
+		sourceColumn: median_ttf_days
+
+	/// historical_actual, future_plan
+	column record_type
+		dataType: string
+		isHidden
+		lineageTag: 95eb5cef-1fac-5f25-b6b6-88eb607a338e
+		summarizeBy: none
+		sourceColumn: record_type
+
+	partition 'Hiring Delivery' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("marts/mart_hiring_delivery_monthly.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"month_start", type date}, {"business_unit_id", type text}, {"approved_planned_starts", Int64.Type}, {"actual_starts", Int64.Type}, {"hiring_variance", Int64.Type}, {"hiring_attainment_rate", type number}, {"on_time_starts", Int64.Type}, {"hire_on_time_rate", type number}, {"accepted_offer_count", Int64.Type}, {"avg_ttf_days", type number}, {"median_ttf_days", type number}, {"record_type", type text}}, "en-US")
+				in
+				    Typed
+

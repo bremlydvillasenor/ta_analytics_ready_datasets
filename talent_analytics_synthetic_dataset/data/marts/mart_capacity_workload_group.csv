@@ -1,0 +1,9 @@
+workload_group_id,as_of_date,business_unit_id,july_due_seats,active_wip_seats,late_stage_candidates,at_risk_seats,primary_risk_signal,current_recruiter_id,proposed_recruiter_id,workload_points_per_seat,expected_ttf_days,demand_points
+SAL-A,2026-06-30,SAL,8,13,10,4,thin_pipeline,R01,R01,1.5,45,19.5
+SAL-B,2026-06-30,SAL,8,13,10,4,thin_pipeline,R01,R06,1.5,45,19.5
+CS-A,2026-06-30,CS,5,9,7,2,thin_pipeline,R02,R02,1.0,35,9.0
+CS-B,2026-06-30,CS,5,9,7,2,thin_pipeline,R02,R02,1.0,35,9.0
+ENG-A,2026-06-30,ENG,4,8,8,1,stage_delay,R03,R03,2.5,50,20.0
+ENG-B,2026-06-30,ENG,4,8,8,1,stage_delay,R04,R04,2.5,50,20.0
+OPS-A,2026-06-30,OPS,3,5,6,0,on_track,R05,R05,1.0,25,5.0
+OPS-B,2026-06-30,OPS,3,5,6,0,on_track,R05,R05,1.0,25,5.0

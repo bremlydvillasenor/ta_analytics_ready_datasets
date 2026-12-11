@@ -1,0 +1,9 @@
+workload_group_id,business_unit_id,workload_group_name,description
+SAL-A,SAL,Sales A,Sales workload and recruiter ownership group A
+SAL-B,SAL,Sales B,Sales workload and recruiter ownership group B
+CS-A,CS,Customer Success A,Customer Success workload and recruiter ownership group A
+CS-B,CS,Customer Success B,Customer Success workload and recruiter ownership group B
+ENG-A,ENG,Engineering A,Engineering workload and recruiter ownership group A
+ENG-B,ENG,Engineering B,Engineering workload and recruiter ownership group B
+OPS-A,OPS,Operations A,Operations workload and recruiter ownership group A
+OPS-B,OPS,Operations B,Operations workload and recruiter ownership group B

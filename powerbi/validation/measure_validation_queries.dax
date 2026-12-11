@@ -1,0 +1,78 @@
+// Run against the refreshed Talent Acquisition Report semantic model in DAX Query View.
+DEFINE
+    VAR H1 = DATESBETWEEN('Reporting Calendar'[Date], DATE(2026, 1, 1), DATE(2026, 6, 30))
+    VAR MayOnly = TREATAS({"2026-05"}, 'Reporting Calendar'[Year Month])
+    VAR Sales = TREATAS({"Sales"}, 'Business Unit'[Business Unit])
+    VAR CS = TREATAS({"Customer Success"}, 'Business Unit'[Business Unit])
+    VAR Engineering = TREATAS({"Engineering"}, 'Business Unit'[Business Unit])
+    VAR Operations = TREATAS({"Operations"}, 'Business Unit'[Business Unit])
+    VAR Direct = TREATAS({"Direct sourcing"}, 'Recruitment Source'[Recruitment Source])
+    VAR Referral = TREATAS({"Employee referral"}, 'Recruitment Source'[Recruitment Source])
+    VAR Boards = TREATAS({"Job boards"}, 'Recruitment Source'[Recruitment Source])
+    VAR Agency = TREATAS({"Agency"}, 'Recruitment Source'[Recruitment Source])
+EVALUATE
+UNION(
+    ROW("Test", "H1 approved starts", "Expected", 200, "Observed", CALCULATE([Approved Planned Starts], H1)),
+    ROW("Test", "H1 actual starts", "Expected", 168, "Observed", CALCULATE([Actual Starts], H1)),
+    ROW("Test", "H1 hiring attainment", "Expected", 0.84, "Observed", CALCULATE([Hiring Attainment %], H1)),
+    ROW("Test", "H1 hiring variance", "Expected", -32, "Observed", CALCULATE([Hiring Variance], H1)),
+    ROW("Test", "H1 time to fill", "Expected", 38, "Observed", CALCULATE([Average Time to Fill], H1)),
+    ROW("Test", "H1 applications", "Expected", 1600, "Observed", CALCULATE([Total Applications], H1)),
+    ROW("Test", "H1 screened", "Expected", 640, "Observed", CALCULATE([Screened Applications], H1)),
+    ROW("Test", "H1 interviewed", "Expected", 320, "Observed", CALCULATE([Interviewed Applications], H1)),
+    ROW("Test", "H1 decided", "Expected", 220, "Observed", CALCULATE([Decided Offers], H1)),
+    ROW("Test", "H1 accepted", "Expected", 180, "Observed", CALCULATE([Accepted Offers], H1)),
+    ROW("Test", "H1 declined", "Expected", 40, "Observed", CALCULATE([Declined Offers], H1)),
+    ROW("Test", "H1 offer acceptance", "Expected", 180 / 220, "Observed", CALCULATE([Offer Acceptance %], H1)),
+    ROW("Test", "H1 application acceptance", "Expected", 0.1125, "Observed", CALCULATE([Application to Acceptance %], H1)),
+    ROW("Test", "H1 eligible 60-day starts", "Expected", 107, "Observed", CALCULATE([Eligible 60 Day Starts], H1)),
+    ROW("Test", "H1 early exits", "Expected", 8, "Observed", CALCULATE([Early Exits Within 60 Days], H1)),
+    ROW("Test", "H1 early attrition", "Expected", 8 / 107, "Observed", CALCULATE([First 60 Day Attrition %], H1)),
+    ROW("Test", "Direct starts", "Expected", 66, "Observed", CALCULATE([Starts by Source], H1, Direct)),
+    ROW("Test", "Referral starts", "Expected", 48, "Observed", CALCULATE([Starts by Source], H1, Referral)),
+    ROW("Test", "Job board starts", "Expected", 36, "Observed", CALCULATE([Starts by Source], H1, Boards)),
+    ROW("Test", "Agency starts", "Expected", 18, "Observed", CALCULATE([Starts by Source], H1, Agency)),
+    ROW("Test", "Direct eligible", "Expected", 40, "Observed", CALCULATE([Eligible 60 Day Starts], H1, Direct)),
+    ROW("Test", "Referral eligible", "Expected", 32, "Observed", CALCULATE([Eligible 60 Day Starts], H1, Referral)),
+    ROW("Test", "Job board eligible", "Expected", 23, "Observed", CALCULATE([Eligible 60 Day Starts], H1, Boards)),
+    ROW("Test", "Agency eligible", "Expected", 12, "Observed", CALCULATE([Eligible 60 Day Starts], H1, Agency)),
+    ROW("Test", "Direct exits", "Expected", 3, "Observed", CALCULATE([Early Exits Within 60 Days], H1, Direct)),
+    ROW("Test", "Referral exits", "Expected", 1, "Observed", CALCULATE([Early Exits Within 60 Days], H1, Referral)),
+    ROW("Test", "Job board exits", "Expected", 3, "Observed", CALCULATE([Early Exits Within 60 Days], H1, Boards)),
+    ROW("Test", "Agency exits", "Expected", 1, "Observed", CALCULATE([Early Exits Within 60 Days], H1, Agency)),
+    ROW("Test", "July demand", "Expected", 40, "Observed", [Upcoming Hiring Demand]),
+    ROW("Test", "July candidates", "Expected", 62, "Observed", [Eligible Late-Stage Candidates]),
+    ROW("Test", "July coverage", "Expected", 1.55, "Observed", [Pipeline Coverage Ratio]),
+    ROW("Test", "July risk count", "Expected", 14, "Observed", [At Risk Hiring Seats]),
+    ROW("Test", "July risk rate", "Expected", 0.35, "Observed", [Hiring Risk %]),
+    ROW("Test", "July pipeline estimate", "Expected", 31, "Observed", [Pipeline Based Forecast]),
+    ROW("Test", "Active WIP seats", "Expected", 70, "Observed", [Active Work in Progress Seats]),
+    ROW("Test", "Assigned workload points", "Expected", 107, "Observed", [Assigned Workload Points]),
+    ROW("Test", "Effective capacity", "Expected", 120, "Observed", [Effective Capacity Points]),
+    ROW("Test", "Team utilization", "Expected", 107 / 120, "Observed", [Capacity Utilization %]),
+    ROW("Test", "Current overload", "Expected", 19, "Observed", [Current Allocation Overload]),
+    ROW("Test", "Balanced overload", "Expected", 0, "Observed", [Balanced Allocation Overload]),
+    ROW("Test", "Current forecast", "Expected", 29, "Observed", [Current Allocation Forecast]),
+    ROW("Test", "Balanced forecast", "Expected", 31, "Observed", [Balanced Allocation Forecast]),
+    ROW("Test", "Forecast improvement", "Expected", 2, "Observed", [Forecast Improvement]),
+    ROW("Test", "Balanced gap", "Expected", 9, "Observed", [Remaining Forecast Gap]),
+    ROW("Test", "Sales current forecast", "Expected", 8, "Observed", CALCULATE([Current Allocation Forecast], Sales)),
+    ROW("Test", "CS current forecast", "Expected", 7, "Observed", CALCULATE([Current Allocation Forecast], CS)),
+    ROW("Test", "Engineering current forecast", "Expected", 8, "Observed", CALCULATE([Current Allocation Forecast], Engineering)),
+    ROW("Test", "Operations current forecast", "Expected", 6, "Observed", CALCULATE([Current Allocation Forecast], Operations)),
+    ROW("Test", "Sales balanced forecast", "Expected", 10, "Observed", CALCULATE([Balanced Allocation Forecast], Sales)),
+    ROW("Test", "CS balanced forecast", "Expected", 7, "Observed", CALCULATE([Balanced Allocation Forecast], CS)),
+    ROW("Test", "Engineering balanced forecast", "Expected", 8, "Observed", CALCULATE([Balanced Allocation Forecast], Engineering)),
+    ROW("Test", "Operations balanced forecast", "Expected", 6, "Observed", CALCULATE([Balanced Allocation Forecast], Operations)),
+    ROW("Test", "May filter changes historical starts", "Expected", 32, "Observed", CALCULATE([Actual Starts], MayOnly)),
+    ROW("Test", "May filter keeps July demand", "Expected", 40, "Observed", CALCULATE([Upcoming Hiring Demand], MayOnly)),
+    ROW("Test", "May filter keeps July forecast", "Expected", 31, "Observed", CALCULATE([Balanced Allocation Forecast], MayOnly)),
+    ROW("Test", "Sales filter keeps team capacity", "Expected", 120, "Observed", CALCULATE([Effective Capacity Points], Sales)),
+    ROW("Test", "Sales filter narrows July demand", "Expected", 16, "Observed", CALCULATE([Upcoming Hiring Demand], Sales)),
+    ROW("Test", "H2 approved demand", "Expected", 210, "Observed", [H2 Planned Hiring Demand]),
+    ROW("Test", "H2 balanced forecast", "Expected", 177.52, "Observed", [H2 Forecast Starts]),
+    ROW("Test", "H2 balanced gap", "Expected", 32.48, "Observed", [H2 Forecast Gap]),
+    ROW("Test", "Snapshot invariant with history filter", "Expected", 1, "Observed", INT(CALCULATE([Operational Snapshot Date], MayOnly) = DATE(2026, 6, 30))),
+    ROW("Test", "Future historical attainment is blank", "Expected", 1, "Observed",
+        INT(ISBLANK(CALCULATE([Hiring Attainment %], TREATAS({"2026-08"}, 'Reporting Calendar'[Year Month])))))
+)

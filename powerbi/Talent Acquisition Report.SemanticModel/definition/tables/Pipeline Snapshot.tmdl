@@ -1,0 +1,132 @@
+/// One active application at the cutoff
+table 'Pipeline Snapshot'
+	isHidden
+	lineageTag: 3d8b6d73-da72-5736-8705-f9bc03f88f4a
+
+	/// fct_application
+	column application_id
+		dataType: string
+		isHidden
+		lineageTag: 045aefd1-54e0-5a3c-8822-6cdf60474c5a
+		summarizeBy: none
+		sourceColumn: application_id
+
+	/// 2026-06-30
+	column as_of_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 10800e09-904f-535e-abb5-701eae578aef
+		summarizeBy: none
+		sourceColumn: as_of_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// dim_candidate
+	column candidate_id
+		dataType: string
+		isHidden
+		lineageTag: e9e5b2e2-dc64-5171-875f-86dc89359564
+		summarizeBy: none
+		sourceColumn: candidate_id
+
+	/// fct_hiring_seat
+	column seat_id
+		dataType: string
+		isHidden
+		lineageTag: 6beac558-5193-5e70-87a7-e8500c612885
+		summarizeBy: none
+		sourceColumn: seat_id
+
+	/// dim_business_unit
+	column business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: a8725253-4890-5f92-bded-245dc0d60e70
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// dim_recruiter
+	column recruiter_id
+		dataType: string
+		isHidden
+		lineageTag: faf729d2-cdcf-585e-aa82-81949d40b9b0
+		summarizeBy: none
+		sourceColumn: recruiter_id
+
+	/// dim_stage
+	column stage_id
+		dataType: string
+		isHidden
+		lineageTag: f6f2ee2d-873e-55b5-9039-df0a91565379
+		summarizeBy: none
+		sourceColumn: stage_id
+
+	/// Latest actual stage entry
+	column stage_entry_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 7d19e0e0-eab8-5885-aca7-bc127675940e
+		summarizeBy: none
+		sourceColumn: stage_entry_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Cutoff minus stage entry
+	column stage_age_days
+		dataType: int64
+		isHidden
+		lineageTag: 00ce3520-9e0c-571d-8f22-e30d9632f4ca
+		summarizeBy: none
+		sourceColumn: stage_age_days
+
+	/// Applicable stage SLA
+	column stage_sla_days
+		dataType: int64
+		isHidden
+		lineageTag: 5f6249ec-3d61-551a-a33c-8c4801e5e602
+		summarizeBy: none
+		sourceColumn: stage_sla_days
+
+	/// Stage age exceeds SLA
+	column sla_breach_flag
+		dataType: int64
+		isHidden
+		lineageTag: ebd54fcc-069e-578d-bbbc-c268cf865917
+		summarizeBy: none
+		sourceColumn: sla_breach_flag
+
+	/// Linked to July demand
+	column july_due_flag
+		dataType: int64
+		isHidden
+		lineageTag: d41cfbca-8bdb-521c-9ba7-cdf4b90d3aad
+		summarizeBy: none
+		sourceColumn: july_due_flag
+
+	/// Eligible for July forecast
+	column eligible_late_stage_flag
+		dataType: int64
+		isHidden
+		lineageTag: 393eec8e-fe47-5489-8bb4-6ae5b8d20218
+		summarizeBy: none
+		sourceColumn: eligible_late_stage_flag
+
+	/// 0.50 when eligible
+	column assumed_july_start_probability
+		dataType: double
+		isHidden
+		lineageTag: d98ba16c-701a-5e26-a7a7-b730cb6c6f4b
+		summarizeBy: none
+		sourceColumn: assumed_july_start_probability
+
+	partition 'Pipeline Snapshot' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("marts/mart_pipeline_snapshot.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"application_id", type text}, {"as_of_date", type date}, {"candidate_id", type text}, {"seat_id", type text}, {"business_unit_id", type text}, {"recruiter_id", type text}, {"stage_id", type text}, {"stage_entry_date", type date}, {"stage_age_days", Int64.Type}, {"stage_sla_days", Int64.Type}, {"sla_breach_flag", Int64.Type}, {"july_due_flag", Int64.Type}, {"eligible_late_stage_flag", Int64.Type}, {"assumed_july_start_probability", type number}}, "en-US")
+				in
+				    Typed
+

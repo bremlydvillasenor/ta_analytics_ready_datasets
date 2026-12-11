@@ -1,0 +1,10 @@
+assumption_name,forecast_month,assumption_value,unit,known_as_of_date,rationale,assumption_type
+planning_horizon_days,2026-07-01,30,days,2026-06-30,Normalized July planning horizon used in the Excel model,illustrative
+late_stage_start_probability,2026-07-01,0.5,ratio,2026-06-30,Expected starts per candidate in the observed late-stage pool,illustrative
+offer_to_start_yield,2026-07-01,0.9,ratio,2026-06-30,Long-run share of accepted offers reaching an actual start,illustrative
+pipeline_coverage_target,2026-07-01,2.0,candidates_per_seat,2026-06-30,Eligible candidates required per upcoming hiring seat,illustrative
+time_to_fill_target_days,2026-07-01,35,days,2026-06-30,Target calendar days from requisition approval to offer acceptance,illustrative
+offer_acceptance_target,2026-07-01,0.85,ratio,2026-06-30,Target share of decided offers accepted,illustrative
+early_attrition_target,2026-07-01,0.05,ratio,2026-06-30,Target share of eligible employees exiting within sixty days,illustrative
+hiring_attainment_target,2026-07-01,1.0,ratio,2026-06-30,Target share of approved start demand delivered,illustrative
+urgent_risk_days_remaining,2026-07-01,14,days,2026-06-30,Days remaining within which an overdue stage can threaten the commitment,illustrative

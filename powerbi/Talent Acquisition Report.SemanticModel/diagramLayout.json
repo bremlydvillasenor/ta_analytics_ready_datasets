@@ -1,0 +1,230 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 1208,
+        "y": 770
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 2774.0091532492052,
+            "y": 609.05111852485857
+          },
+          "nodeIndex": "Talent Measures",
+          "nodeLineageTag": "9d7447d7-2250-5e0f-85c2-b10b4829c7e3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1509.2027585331787,
+            "y": 816.37348825069694
+          },
+          "nodeIndex": "Business Unit",
+          "nodeLineageTag": "4ae690b3-4010-5509-9b12-5c1bd04019ea",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 790.00730289378271
+          },
+          "nodeIndex": "Capacity Scenario",
+          "nodeLineageTag": "507d1e36-d735-538b-add3-23fd68d7cff9",
+          "size": {
+            "height": 512,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 554.01975928483125,
+            "y": 789.97788183484772
+          },
+          "nodeIndex": "Forecast Calendar",
+          "nodeLineageTag": "6169094a-b9c6-5702-a093-8335ad655608",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1735.6006098105549,
+            "y": 1166.1022370497171
+          },
+          "nodeIndex": "Funnel Cohort",
+          "nodeLineageTag": "31dffa15-8bd0-5c2c-8fac-c332db23eef2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3053.0091532492052,
+            "y": 687.05111852485857
+          },
+          "nodeIndex": "Funnel Stage",
+          "nodeLineageTag": "71a9195f-146e-53d4-8ea5-d9f151123257",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2204.5787491280084,
+            "y": 186.71523460752542
+          },
+          "nodeIndex": "Hiring Delivery",
+          "nodeLineageTag": "ff0bc9e7-e996-5e2b-af61-8cc80fe78684",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 937.39715395707674,
+            "y": 1043.9988269841085
+          },
+          "nodeIndex": "Hiring Forecast",
+          "nodeLineageTag": "60d8f489-a20a-5085-96a9-44158c32bc61",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2221.4753728139717,
+            "y": 540.40975448092047
+          },
+          "nodeIndex": "Offer Outcomes",
+          "nodeLineageTag": "8118d154-6ad9-5c29-8443-35c9b85a4c1a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1917.5018157240015,
+            "y": -50
+          },
+          "nodeIndex": "Pipeline Snapshot",
+          "nodeLineageTag": "3d8b6d73-da72-5736-8705-f9bc03f88f4a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 306.93991473780216,
+            "y": 488.53627285984794
+          },
+          "nodeIndex": "Planning Assumptions",
+          "nodeLineageTag": "251883eb-5175-5a6a-8f0c-acba47b4b82a",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1223.9932561966323,
+            "y": 795.10538066174217
+          },
+          "nodeIndex": "Recruiter",
+          "nodeLineageTag": "8e06eac0-1f16-5495-865b-fde4c53961dc",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2198.2645877462965,
+            "y": 1165.5600889223406
+          },
+          "nodeIndex": "Recruitment Source",
+          "nodeLineageTag": "601e4239-53d5-5518-988b-bce604c334a0",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2507.0091532492052,
+            "y": 540.43713191133986
+          },
+          "nodeIndex": "Reporting Calendar",
+          "nodeLineageTag": "31724c83-4152-56b5-ba67-9caa208efebd",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 938.35969361905882,
+            "y": 585.30154256484025
+          },
+          "nodeIndex": "Seat Snapshot",
+          "nodeLineageTag": "bd53f485-24df-5963-884e-81fdc84170ed",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1934.5577517062657,
+            "y": 812.5299945227365
+          },
+          "nodeIndex": "Source Quality",
+          "nodeLineageTag": "6283bd10-b56e-5c8a-90d4-15f78a1158b8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

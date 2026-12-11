@@ -1,0 +1,34 @@
+{
+  "name": "Talent Acquisition",
+  "dataColors": [
+    "#197D8C",
+    "#94A3B8",
+    "#53A5AD",
+    "#59788B",
+    "#D19A45",
+    "#C45449"
+  ],
+  "foreground": "#1E293B",
+  "background": "#F1F5F9",
+  "tableAccent": "#197D8C",
+  "good": "#16847B",
+  "neutral": "#D19A45",
+  "bad": "#C45449",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 16,
+      "color": "#173B50"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#1E293B"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 30,
+      "color": "#173B50"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+/// One row per candidate acquisition source
+table 'Recruitment Source'
+	lineageTag: 601e4239-53d5-5518-988b-bce604c334a0
+
+	/// Source identifier
+	column source_id
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 4a7cee15-67d5-5137-b976-6b820fa482fb
+		summarizeBy: none
+		sourceColumn: source_id
+
+	/// Recruitment source
+	column 'Recruitment Source'
+		dataType: string
+		lineageTag: 0b5a7ea8-399d-5008-bfe3-e6362fa9b89f
+		summarizeBy: none
+		sourceColumn: source_name
+
+	/// outbound, referral, inbound, agency
+	column source_category
+		dataType: string
+		isHidden
+		lineageTag: dbd70bee-c128-529e-ad91-0421b41f6db3
+		summarizeBy: none
+		sourceColumn: source_category
+
+	/// Paid-source indicator
+	column is_paid_source
+		dataType: int64
+		isHidden
+		lineageTag: 1ac3fa62-0aab-55d1-a39e-b6e4f2ff7fbd
+		summarizeBy: none
+		sourceColumn: is_paid_source
+
+	partition 'Recruitment Source' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("dimensions/dim_source.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"source_id", type text}, {"source_name", type text}, {"source_category", type text}, {"is_paid_source", Int64.Type}}, "en-US")
+				in
+				    Typed
+

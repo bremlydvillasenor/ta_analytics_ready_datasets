@@ -1,0 +1,515 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "talent_measures.upcoming_hiring_demand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Upcoming Hiring Demand"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Due": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.eligible_latestage_candidates": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Eligible Late-Stage Candidates"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Candidates": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.pipeline_coverage_ratio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Pipeline Coverage Ratio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Coverage": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.at_risk_hiring_seats": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "At Risk Hiring Seats"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "At risk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.hiring_risk_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Hiring Risk %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Risk %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.primary_risk_reason": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Primary Risk Reason"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Primary risk": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.funnel_stage_applications": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Funnel Stage Applications"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Applications": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.funnel_stage_conversion_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Funnel Stage Conversion %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Prior stage conversion": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.application_to_acceptance_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Application to Acceptance %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Overall conversion": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.offer_acceptance_target": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Offer Acceptance Target"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Acceptance target": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.cumulative_planned_starts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Cumulative Planned Starts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Approved plan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.cumulative_actual_starts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Cumulative Actual Starts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Actual starts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.approved_planned_starts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Approved Planned Starts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Monthly plan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.actual_starts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Actual Starts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Monthly starts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.hiring_attainment_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Hiring Attainment %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Monthly attainment": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.hiring_variance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Hiring Variance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Monthly variance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.starts_by_source": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Starts by Source"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Starts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.source_contribution_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Source Contribution %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Share": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.eligible_60_day_starts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Eligible 60 Day Starts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Eligible": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.early_exits_within_60_days": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Early Exits Within 60 Days"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Early exits": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.first_60_day_attrition_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "First 60 Day Attrition %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Attrition": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "talent_measures.small_cohort_warning": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Talent Measures",
+			          "ConceptualProperty": "Small Cohort Warning"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cohort note": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "reporting_calendar.year_month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Reporting Calendar",
+			          "ConceptualProperty": "Year Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Month": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "recruitment_source.recruitment_source": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Recruitment Source",
+			          "ConceptualProperty": "Recruitment Source"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Source": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

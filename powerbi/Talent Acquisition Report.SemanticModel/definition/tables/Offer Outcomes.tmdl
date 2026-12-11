@@ -1,0 +1,193 @@
+/// One offer record per application
+table 'Offer Outcomes'
+	isHidden
+	lineageTag: 8118d154-6ad9-5c29-8443-35c9b85a4c1a
+
+	/// Offer identifier
+	column offer_id
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 8ecacbfa-f273-5641-b6c7-8da9d573e5db
+		summarizeBy: none
+		sourceColumn: offer_id
+
+	/// fct_application; unique
+	column application_id
+		dataType: string
+		isHidden
+		lineageTag: fe7c588f-d05d-5400-9c35-49c350c550d4
+		summarizeBy: none
+		sourceColumn: application_id
+
+	/// Actual offer extension
+	column offer_extended_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: b1f2c31c-3268-513c-b3f0-c846e50f8f52
+		summarizeBy: none
+		sourceColumn: offer_extended_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Actual decision date
+	column offer_response_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 527eb626-05b2-5a0a-9aa4-923cf61f26c4
+		summarizeBy: none
+		sourceColumn: offer_response_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Candidate response
+	column offer_response_status
+		dataType: string
+		isHidden
+		lineageTag: 94209da9-56e7-5808-b3d2-456360e00063
+		summarizeBy: none
+		sourceColumn: offer_response_status
+
+	/// Decline explanation
+	column offer_decline_reason
+		dataType: string
+		isHidden
+		lineageTag: a34835d8-aab2-5f13-8a00-50e561269748
+		summarizeBy: none
+		sourceColumn: offer_decline_reason
+
+	/// Offered compensation
+	column offered_annual_salary
+		dataType: double
+		isHidden
+		lineageTag: e37dee29-e03e-5c8b-a04b-d52e5e0f2a79
+		summarizeBy: none
+		sourceColumn: offered_annual_salary
+
+	/// Currency
+	column currency_code
+		dataType: string
+		isHidden
+		lineageTag: 7def2f44-27ea-5687-b909-53a30462b6ea
+		summarizeBy: none
+		sourceColumn: currency_code
+
+	/// Expected start known at cutoff
+	column expected_start_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: fc97ba60-0a24-5ff7-8d13-9d40abe86f92
+		summarizeBy: none
+		sourceColumn: expected_start_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Post-decision outcome
+	column fulfillment_status
+		dataType: string
+		isHidden
+		lineageTag: cd9fb080-ed08-5c84-ad1d-e30dcde40a82
+		summarizeBy: none
+		sourceColumn: fulfillment_status
+
+	/// Actual fulfillment outcome date
+	column fulfillment_event_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 681001f2-1236-59bc-90bd-a4481b9e067a
+		summarizeBy: none
+		sourceColumn: fulfillment_event_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Pre-start failure explanation
+	column rescission_reason
+		dataType: string
+		isHidden
+		lineageTag: 6f203490-b2ca-5d6e-afdb-7e113b3525b3
+		summarizeBy: none
+		sourceColumn: rescission_reason
+
+	/// fct_requisition
+	column requisition_id
+		dataType: string
+		isHidden
+		lineageTag: c75038d0-85fe-5894-8ffe-3481b0c27af1
+		summarizeBy: none
+		sourceColumn: requisition_id
+
+	/// dim_source
+	column source_id
+		dataType: string
+		isHidden
+		lineageTag: dc39d4c7-a274-5211-864e-5eb683fb0d68
+		summarizeBy: none
+		sourceColumn: source_id
+
+	/// Actual submission
+	column application_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 9137e201-aeb3-5689-a1d9-e9fde3fe3d1c
+		summarizeBy: none
+		sourceColumn: application_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// dim_business_unit
+	column business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: ad648fa4-cf3a-5b52-8439-8d10c2188074
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// dim_role
+	column role_id
+		dataType: string
+		isHidden
+		lineageTag: 72e5521c-724c-56ed-af34-97022aae97ff
+		summarizeBy: none
+		sourceColumn: role_id
+
+	/// dim_location
+	column location_id
+		dataType: string
+		isHidden
+		lineageTag: 0290d59f-e254-54ef-8b7f-0ffcf8e45539
+		summarizeBy: none
+		sourceColumn: location_id
+
+	/// Actual ATS approval
+	column approval_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: e99b70ec-b5dd-53f3-94fc-6f65df77fc85
+		summarizeBy: none
+		sourceColumn: approval_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'Offer Outcomes' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("facts/fct_offer.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"offer_id", type text}, {"application_id", type text}, {"offer_extended_date", type date}, {"offer_response_date", type date}, {"offer_response_status", type text}, {"offer_decline_reason", type text}, {"offered_annual_salary", type number}, {"currency_code", type text}, {"expected_start_date", type date}, {"fulfillment_status", type text}, {"fulfillment_event_date", type date}, {"rescission_reason", type text}}, "en-US"),
+				    Applications = Table.TransformColumnTypes(ReadCsv("facts/fct_application.csv"),
+				        {{"application_date", type date}}, "en-US"),
+				    Requisitions = Table.TransformColumnTypes(ReadCsv("facts/fct_requisition.csv"),
+				        {{"approval_date", type date}}, "en-US"),
+				    ApplicationJoin = Table.NestedJoin(Typed, {"application_id"}, Applications, {"application_id"}, "Application", JoinKind.LeftOuter),
+				    ApplicationFields = Table.ExpandTableColumn(ApplicationJoin, "Application", {"requisition_id", "application_date", "source_id"}),
+				    RequisitionJoin = Table.NestedJoin(ApplicationFields, {"requisition_id"}, Requisitions, {"requisition_id"}, "Requisition", JoinKind.LeftOuter),
+				    Result = Table.ExpandTableColumn(RequisitionJoin, "Requisition", {"approval_date", "business_unit_id", "role_id", "location_id"})
+				in
+				    Result
+

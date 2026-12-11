@@ -1,0 +1,108 @@
+/// One actual start month × business unit × recruitment source
+table 'Source Quality'
+	isHidden
+	lineageTag: 6283bd10-b56e-5c8a-90d4-15f78a1158b8
+
+	/// Employee start cohort
+	column start_cohort_month
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 7247eaff-6066-5e90-b569-c818b3ed8414
+		summarizeBy: none
+		sourceColumn: start_cohort_month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// dim_business_unit
+	column business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: 95cff3c7-38bc-5cd7-b414-a5cfd1f82aaa
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// dim_source
+	column source_id
+		dataType: string
+		isHidden
+		lineageTag: 99d13520-b453-55fc-b773-7598439f5628
+		summarizeBy: none
+		sourceColumn: source_id
+
+	/// 2026-06-30
+	column as_of_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 7417717b-cee8-5fe1-a86f-52a94604238e
+		summarizeBy: none
+		sourceColumn: as_of_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Actual employee starts
+	column total_starts
+		dataType: int64
+		isHidden
+		lineageTag: 5a6b279f-e028-50d9-a5a0-7438c6adefc1
+		summarizeBy: none
+		sourceColumn: total_starts
+
+	/// Starts with complete 60-day follow-up
+	column eligible_60d_starts
+		dataType: int64
+		isHidden
+		lineageTag: 2fb405e8-2a8c-52ad-8d5a-23647ebe939d
+		summarizeBy: none
+		sourceColumn: eligible_60d_starts
+
+	/// Eligible employees exiting within 60 days
+	column early_exits_60d
+		dataType: int64
+		isHidden
+		lineageTag: d898367c-14cb-594b-838b-9b5a0dc42d38
+		summarizeBy: none
+		sourceColumn: early_exits_60d
+
+	/// Eligible starts minus early exits
+	column retained_60d
+		dataType: int64
+		isHidden
+		lineageTag: ce24a155-9b9a-5c81-bc11-2e31d0da64b2
+		summarizeBy: none
+		sourceColumn: retained_60d
+
+	/// Early exits divided by eligible starts
+	column early_attrition_60d_rate
+		dataType: double
+		isHidden
+		lineageTag: 840717dc-9db7-58fe-93e4-24abf623b9ad
+		summarizeBy: none
+		sourceColumn: early_attrition_60d_rate
+
+	/// Retained divided by eligible starts
+	column retention_60d_rate
+		dataType: double
+		isHidden
+		lineageTag: 59e685bd-4b76-5ea5-be63-02d36a29e7f6
+		summarizeBy: none
+		sourceColumn: retention_60d_rate
+
+	/// Eligible cohort below 20
+	column small_sample_flag
+		dataType: int64
+		isHidden
+		lineageTag: b5c1459c-bbde-5c54-b36b-bf0166a13df2
+		summarizeBy: none
+		sourceColumn: small_sample_flag
+
+	partition 'Source Quality' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("marts/mart_source_quality_monthly.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"start_cohort_month", type date}, {"business_unit_id", type text}, {"source_id", type text}, {"as_of_date", type date}, {"total_starts", Int64.Type}, {"eligible_60d_starts", Int64.Type}, {"early_exits_60d", Int64.Type}, {"retained_60d", Int64.Type}, {"early_attrition_60d_rate", type number}, {"retention_60d_rate", type number}, {"small_sample_flag", Int64.Type}}, "en-US")
+				in
+				    Typed
+

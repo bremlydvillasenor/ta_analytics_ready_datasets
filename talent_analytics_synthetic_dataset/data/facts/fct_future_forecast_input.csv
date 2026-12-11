@@ -1,0 +1,21 @@
+business_unit_id,forecast_month,projected_late_stage_candidates,assumed_start_probability,projected_start_capacity,forecast_as_of_date,assumption_rationale
+SAL,2026-08-01,17,0.5,9.0,2026-06-30,Expansion raises approved hiring demand while the qualified sales pool grows more slowly.
+CS,2026-08-01,15,0.5,8.0,2026-06-30,Recruiting has moderate specialist supply limits and steadier generalist conversion.
+ENG,2026-08-01,15,0.55,6.4,2026-06-30,"Specialist roles require longer technical evaluation cycles, limiting throughput."
+OPS,2026-08-01,13,0.5,6.3,2026-06-30,Recurring hiring profiles support a steadier candidate pool and predictable throughput.
+SAL,2026-09-01,19,0.5,10.2,2026-06-30,Expansion raises approved hiring demand while the qualified sales pool grows more slowly.
+CS,2026-09-01,14,0.53,8.5,2026-06-30,Recruiting has moderate specialist supply limits and steadier generalist conversion.
+ENG,2026-09-01,16,0.52,6.9,2026-06-30,"Specialist roles require longer technical evaluation cycles, limiting throughput."
+OPS,2026-09-01,14,0.53,7.2,2026-06-30,Recurring hiring profiles support a steadier candidate pool and predictable throughput.
+SAL,2026-10-01,20,0.48,10.5,2026-06-30,Expansion raises approved hiring demand while the qualified sales pool grows more slowly.
+CS,2026-10-01,16,0.51,9.0,2026-06-30,Recruiting has moderate specialist supply limits and steadier generalist conversion.
+ENG,2026-10-01,17,0.5,7.2,2026-06-30,"Specialist roles require longer technical evaluation cycles, limiting throughput."
+OPS,2026-10-01,15,0.5,7.1,2026-06-30,Recurring hiring profiles support a steadier candidate pool and predictable throughput.
+SAL,2026-11-01,18,0.5,9.8,2026-06-30,Expansion raises approved hiring demand while the qualified sales pool grows more slowly.
+CS,2026-11-01,15,0.52,8.2,2026-06-30,Recruiting has moderate specialist supply limits and steadier generalist conversion.
+ENG,2026-11-01,17,0.5,7.0,2026-06-30,"Specialist roles require longer technical evaluation cycles, limiting throughput."
+OPS,2026-11-01,13,0.5,6.5,2026-06-30,Recurring hiring profiles support a steadier candidate pool and predictable throughput.
+SAL,2026-12-01,16,0.49,9.0,2026-06-30,Expansion raises approved hiring demand while the qualified sales pool grows more slowly.
+CS,2026-12-01,12,0.55,7.5,2026-06-30,Recruiting has moderate specialist supply limits and steadier generalist conversion.
+ENG,2026-12-01,14,0.51,6.1,2026-06-30,"Specialist roles require longer technical evaluation cycles, limiting throughput."
+OPS,2026-12-01,11,0.5,5.3,2026-06-30,Recurring hiring profiles support a steadier candidate pool and predictable throughput.

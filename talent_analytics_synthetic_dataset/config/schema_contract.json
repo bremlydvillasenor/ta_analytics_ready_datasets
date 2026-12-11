@@ -1,0 +1,4069 @@
+{
+  "dim_date": {
+    "table_type": "dimension",
+    "source_system": "Shared calendar",
+    "grain": "One row per calendar date from January 1, 2025 through December 31, 2026",
+    "primary_key": [
+      "date"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Calendar date",
+        "date_classification": "calendar"
+      },
+      {
+        "name": "year",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Calendar year",
+        "date_classification": null
+      },
+      {
+        "name": "quarter",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Quarter 1–4",
+        "date_classification": null
+      },
+      {
+        "name": "month_number",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Month 1–12",
+        "date_classification": null
+      },
+      {
+        "name": "month_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Month name",
+        "date_classification": null
+      },
+      {
+        "name": "year_month",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "YYYY-MM",
+        "date_classification": null
+      },
+      {
+        "name": "month_start",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "First day of month",
+        "date_classification": "calendar"
+      },
+      {
+        "name": "month_end",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Last day of month",
+        "date_classification": "calendar"
+      },
+      {
+        "name": "day_of_week",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Monday=1 through Sunday=7",
+        "date_classification": null
+      },
+      {
+        "name": "is_weekend",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Weekend indicator",
+        "date_classification": null
+      },
+      {
+        "name": "is_month_end",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Month-end indicator",
+        "date_classification": null
+      },
+      {
+        "name": "is_after_snapshot",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Date is after June 30, 2026",
+        "date_classification": null
+      }
+    ]
+  },
+  "dim_business_unit": {
+    "table_type": "dimension",
+    "source_system": "Finance and HRIS",
+    "grain": "One row per effective-dated business unit version",
+    "primary_key": [
+      "business_unit_version_id"
+    ],
+    "unique_keys": [
+      [
+        "business_unit_id",
+        "effective_start_date"
+      ]
+    ],
+    "columns": [
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Stable business unit identifier",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Sales, Customer Success, Engineering or Operations",
+        "date_classification": null
+      },
+      {
+        "name": "function_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Broader organizational function",
+        "date_classification": null
+      },
+      {
+        "name": "cost_center_code",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Synthetic Finance cost center",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_leader",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Fictional leader identifier",
+        "date_classification": null
+      },
+      {
+        "name": "hiring_priority",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "critical",
+          "high",
+          "standard"
+        ],
+        "description": "critical, high, standard",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_version_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Unique key for a business unit version",
+        "date_classification": null
+      },
+      {
+        "name": "effective_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "First date the version is effective",
+        "date_classification": "effectivity"
+      },
+      {
+        "name": "effective_end_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Exclusive end date. Blank for the current version.",
+        "date_classification": "effectivity"
+      }
+    ],
+    "current_lookup": {
+      "key": [
+        "business_unit_id"
+      ],
+      "null_filter": "effective_end_date"
+    }
+  },
+  "dim_location": {
+    "table_type": "dimension",
+    "source_system": "Finance and HRIS",
+    "grain": "One row per recruitment location",
+    "primary_key": [
+      "location_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "location_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Location identifier",
+        "date_classification": null
+      },
+      {
+        "name": "location_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Fictional site or remote location label",
+        "date_classification": null
+      },
+      {
+        "name": "country",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Country",
+        "date_classification": null
+      },
+      {
+        "name": "region",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Geographic region",
+        "date_classification": null
+      },
+      {
+        "name": "work_arrangement",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "remote",
+          "hybrid",
+          "onsite"
+        ],
+        "description": "remote, hybrid, onsite",
+        "date_classification": null
+      }
+    ]
+  },
+  "dim_role": {
+    "table_type": "dimension",
+    "source_system": "HRIS and TA Operations",
+    "grain": "One row per standardized job profile",
+    "primary_key": [
+      "role_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "role_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Job profile identifier",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "job_title",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Standardized role name",
+        "date_classification": null
+      },
+      {
+        "name": "job_family",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Job family",
+        "date_classification": null
+      },
+      {
+        "name": "job_level",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "entry",
+          "associate",
+          "mid",
+          "senior",
+          "manager"
+        ],
+        "description": "entry, associate, mid, senior, manager",
+        "date_classification": null
+      },
+      {
+        "name": "complexity_tier",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "standard",
+          "moderate",
+          "complex"
+        ],
+        "description": "standard, moderate, complex",
+        "date_classification": null
+      },
+      {
+        "name": "workload_points_per_seat",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Relative concurrent recruiting effort",
+        "date_classification": null
+      },
+      {
+        "name": "expected_ttf_days",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Planning assumption for time to fill",
+        "date_classification": null
+      },
+      {
+        "name": "sourcing_difficulty",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "description": "low, medium, high",
+        "date_classification": null
+      },
+      {
+        "name": "annual_salary_reference",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Synthetic annual salary reference",
+        "date_classification": null
+      },
+      {
+        "name": "currency_code",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "ISO currency code",
+        "date_classification": null
+      }
+    ]
+  },
+  "dim_recruiter": {
+    "table_type": "dimension",
+    "source_system": "HRIS and TA Operations",
+    "grain": "One row per recruiter",
+    "primary_key": [
+      "recruiter_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Recruiter identifier",
+        "date_classification": null
+      },
+      {
+        "name": "recruiter_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Recruiter 1 through Recruiter 6",
+        "date_classification": null
+      },
+      {
+        "name": "primary_business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "Primary recruiting specialization",
+        "date_classification": null
+      },
+      {
+        "name": "recruiter_level",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "associate",
+          "recruiter",
+          "senior",
+          "lead"
+        ],
+        "description": "associate, recruiter, senior, lead",
+        "date_classification": null
+      },
+      {
+        "name": "employment_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Recruiter employment start",
+        "date_classification": "actual"
+      },
+      {
+        "name": "employment_end_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual employment end, if applicable",
+        "date_classification": "actual"
+      },
+      {
+        "name": "is_active_as_of",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Active at cutoff",
+        "date_classification": null
+      },
+      {
+        "name": "nominal_capacity_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Standard concurrent workload budget",
+        "date_classification": null
+      }
+    ]
+  },
+  "dim_recruiter_skill": {
+    "table_type": "dimension",
+    "source_system": "TA Operations",
+    "grain": "One row per recruiter and business-unit specialization",
+    "primary_key": [
+      "recruiter_id",
+      "business_unit_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "proficiency_level",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "basic",
+          "proficient",
+          "specialist"
+        ],
+        "description": "basic, proficient, specialist",
+        "date_classification": null
+      },
+      {
+        "name": "is_eligible_for_assignment",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Whether workload can be assigned",
+        "date_classification": null
+      }
+    ]
+  },
+  "dim_source": {
+    "table_type": "dimension",
+    "source_system": "ATS",
+    "grain": "One row per candidate acquisition source",
+    "primary_key": [
+      "source_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "source_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Source identifier",
+        "date_classification": null
+      },
+      {
+        "name": "source_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Recruitment source",
+        "date_classification": null
+      },
+      {
+        "name": "source_category",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "outbound",
+          "referral",
+          "inbound",
+          "agency"
+        ],
+        "description": "outbound, referral, inbound, agency",
+        "date_classification": null
+      },
+      {
+        "name": "is_paid_source",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Paid-source indicator",
+        "date_classification": null
+      }
+    ]
+  },
+  "dim_candidate": {
+    "table_type": "dimension",
+    "source_system": "ATS",
+    "grain": "One row per unique candidate",
+    "primary_key": [
+      "candidate_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "candidate_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Synthetic candidate identifier",
+        "date_classification": null
+      },
+      {
+        "name": "candidate_reference",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Fictional candidate reference",
+        "date_classification": null
+      },
+      {
+        "name": "location_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_location",
+        "foreign_key_column": "location_id",
+        "allowed_values": [],
+        "description": "dim_location",
+        "date_classification": null
+      },
+      {
+        "name": "experience_band",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "0_2",
+          "3_5",
+          "6_10",
+          "10_plus",
+          "unknown"
+        ],
+        "description": "0_2, 3_5, 6_10, 10_plus, unknown",
+        "date_classification": null
+      },
+      {
+        "name": "first_seen_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Earliest observable candidate activity",
+        "date_classification": "actual"
+      }
+    ]
+  },
+  "dim_stage": {
+    "table_type": "dimension",
+    "source_system": "ATS and TA Operations",
+    "grain": "One row per recruitment stage",
+    "primary_key": [
+      "stage_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "stage_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "applied",
+          "screened",
+          "interviewed",
+          "final_interview",
+          "offer_preparation",
+          "offer_extended",
+          "offer_accepted"
+        ],
+        "description": "Recruitment stage identifier",
+        "date_classification": null
+      },
+      {
+        "name": "stage_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "applied",
+          "screened",
+          "interviewed",
+          "final_interview",
+          "offer_preparation",
+          "offer_extended",
+          "offer_accepted"
+        ],
+        "description": "Standardized stage name",
+        "date_classification": null
+      },
+      {
+        "name": "stage_order",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Logical progression order",
+        "date_classification": null
+      },
+      {
+        "name": "stage_sla_days",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Maximum expected stage duration",
+        "date_classification": null
+      },
+      {
+        "name": "is_late_stage",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Eligible late-stage indicator",
+        "date_classification": null
+      }
+    ]
+  },
+  "dim_workload_group": {
+    "table_type": "dimension",
+    "source_system": "TA Operations",
+    "grain": "One row per workload group",
+    "primary_key": [
+      "workload_group_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "workload_group_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Stable group identifier",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "workload_group_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Group label",
+        "date_classification": null
+      },
+      {
+        "name": "description",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Group description",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_hiring_plan": {
+    "table_type": "fact",
+    "source_system": "Finance",
+    "grain": "One approved or forecasted staffing requirement per hiring seat",
+    "primary_key": [
+      "plan_seat_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "plan_seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Finance staffing requirement",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "role_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_role",
+        "foreign_key_column": "role_id",
+        "allowed_values": [],
+        "description": "dim_role",
+        "date_classification": null
+      },
+      {
+        "name": "location_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_location",
+        "foreign_key_column": "location_id",
+        "allowed_values": [],
+        "description": "dim_location",
+        "date_classification": null
+      },
+      {
+        "name": "plan_published_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Date plan was known",
+        "date_classification": "known_as_of"
+      },
+      {
+        "name": "baseline_planned_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Original planned start",
+        "date_classification": "planning"
+      },
+      {
+        "name": "plan_status",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "approved",
+          "forecast_only"
+        ],
+        "description": "approved, forecast_only",
+        "date_classification": null
+      },
+      {
+        "name": "demand_type",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "growth",
+          "replacement",
+          "backfill"
+        ],
+        "description": "growth, replacement, backfill",
+        "date_classification": null
+      },
+      {
+        "name": "approved_fte",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Headcount equivalent",
+        "date_classification": null
+      },
+      {
+        "name": "annual_salary_budget",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Planned annual salary",
+        "date_classification": null
+      },
+      {
+        "name": "currency_code",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Currency",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_requisition": {
+    "table_type": "fact",
+    "source_system": "ATS",
+    "grain": "One row per requisition",
+    "primary_key": [
+      "requisition_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "requisition_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "ATS requisition identifier",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "role_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_role",
+        "foreign_key_column": "role_id",
+        "allowed_values": [],
+        "description": "dim_role",
+        "date_classification": null
+      },
+      {
+        "name": "location_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_location",
+        "foreign_key_column": "location_id",
+        "allowed_values": [],
+        "description": "dim_location",
+        "date_classification": null
+      },
+      {
+        "name": "requisition_title",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Position title",
+        "date_classification": null
+      },
+      {
+        "name": "planned_release_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Expected activation date",
+        "date_classification": "planning"
+      },
+      {
+        "name": "requested_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual requisition request",
+        "date_classification": "actual"
+      },
+      {
+        "name": "approval_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual ATS approval",
+        "date_classification": "actual"
+      },
+      {
+        "name": "open_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual activation",
+        "date_classification": "actual"
+      },
+      {
+        "name": "close_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual terminal closure",
+        "date_classification": "actual"
+      },
+      {
+        "name": "authorized_seat_count",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Number of associated seats",
+        "date_classification": null
+      },
+      {
+        "name": "requisition_status_as_of",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "planned",
+          "open",
+          "in_progress",
+          "on_hold",
+          "filled",
+          "cancelled",
+          "closed_partial"
+        ],
+        "description": "Status at June 30",
+        "date_classification": null
+      },
+      {
+        "name": "priority",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "critical",
+          "high",
+          "standard"
+        ],
+        "description": "critical, high, standard",
+        "date_classification": null
+      },
+      {
+        "name": "requisition_type",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "growth",
+          "replacement",
+          "backfill"
+        ],
+        "description": "growth, replacement, backfill",
+        "date_classification": null
+      },
+      {
+        "name": "hiring_manager_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Fictional manager identifier",
+        "date_classification": null
+      },
+      {
+        "name": "closure_reason",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Closure explanation",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      }
+    ]
+  },
+  "fct_hiring_seat": {
+    "table_type": "fact",
+    "source_system": "ATS integrated with Finance",
+    "grain": "One row per individual hiring seat",
+    "primary_key": [
+      "seat_id"
+    ],
+    "unique_keys": [
+      [
+        "plan_seat_id"
+      ],
+      [
+        "requisition_id",
+        "seat_number"
+      ]
+    ],
+    "columns": [
+      {
+        "name": "seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Individual hiring position",
+        "date_classification": null
+      },
+      {
+        "name": "requisition_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_requisition",
+        "foreign_key_column": "requisition_id",
+        "allowed_values": [],
+        "description": "fct_requisition",
+        "date_classification": null
+      },
+      {
+        "name": "plan_seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_hiring_plan",
+        "foreign_key_column": "plan_seat_id",
+        "allowed_values": [],
+        "description": "fct_hiring_plan; unique",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "role_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_role",
+        "foreign_key_column": "role_id",
+        "allowed_values": [],
+        "description": "dim_role",
+        "date_classification": null
+      },
+      {
+        "name": "location_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_location",
+        "foreign_key_column": "location_id",
+        "allowed_values": [],
+        "description": "dim_location",
+        "date_classification": null
+      },
+      {
+        "name": "workload_group_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_workload_group",
+        "foreign_key_column": "workload_group_id",
+        "allowed_values": [],
+        "description": "dim_workload_group",
+        "date_classification": null
+      },
+      {
+        "name": "seat_number",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Seat number within requisition",
+        "date_classification": null
+      },
+      {
+        "name": "original_target_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Original commitment",
+        "date_classification": "planning"
+      },
+      {
+        "name": "current_target_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Latest commitment known at cutoff",
+        "date_classification": "planning"
+      },
+      {
+        "name": "seat_status_as_of",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "planned",
+          "open",
+          "in_progress",
+          "on_hold",
+          "offer_accepted",
+          "filled",
+          "cancelled"
+        ],
+        "description": "Current lifecycle status",
+        "date_classification": null
+      },
+      {
+        "name": "current_recruiter_id",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "actual_start_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Derived from employment fact",
+        "date_classification": "actual"
+      },
+      {
+        "name": "cancellation_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual seat cancellation",
+        "date_classification": "actual"
+      },
+      {
+        "name": "cancellation_reason",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Cancellation explanation",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      }
+    ]
+  },
+  "fct_seat_status_event": {
+    "table_type": "fact",
+    "source_system": "ATS",
+    "grain": "One recorded lifecycle change per hiring seat",
+    "primary_key": [
+      "seat_event_id"
+    ],
+    "unique_keys": [
+      [
+        "seat_id",
+        "event_sequence"
+      ]
+    ],
+    "columns": [
+      {
+        "name": "seat_event_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Lifecycle event identifier",
+        "date_classification": null
+      },
+      {
+        "name": "seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_hiring_seat",
+        "foreign_key_column": "seat_id",
+        "allowed_values": [],
+        "description": "fct_hiring_seat",
+        "date_classification": null
+      },
+      {
+        "name": "event_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual event date",
+        "date_classification": "actual"
+      },
+      {
+        "name": "event_sequence",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Sequence within seat",
+        "date_classification": null
+      },
+      {
+        "name": "event_type",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "status_change",
+          "target_date_change"
+        ],
+        "description": "status_change, target_date_change",
+        "date_classification": null
+      },
+      {
+        "name": "previous_status",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "planned",
+          "open",
+          "in_progress",
+          "on_hold",
+          "offer_accepted",
+          "filled",
+          "cancelled"
+        ],
+        "description": "Previous seat status",
+        "date_classification": null
+      },
+      {
+        "name": "new_status",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "planned",
+          "open",
+          "in_progress",
+          "on_hold",
+          "offer_accepted",
+          "filled",
+          "cancelled"
+        ],
+        "description": "Resulting seat status",
+        "date_classification": null
+      },
+      {
+        "name": "target_start_date_after",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Committed date after event",
+        "date_classification": "planning"
+      },
+      {
+        "name": "event_reason",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Event explanation",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_recruiter_assignment": {
+    "table_type": "fact",
+    "source_system": "ATS or TA Operations",
+    "grain": "One actual recruiter ownership interval per hiring seat",
+    "primary_key": [
+      "assignment_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "assignment_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Assignment identifier",
+        "date_classification": null
+      },
+      {
+        "name": "seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_hiring_seat",
+        "foreign_key_column": "seat_id",
+        "allowed_values": [],
+        "description": "fct_hiring_seat",
+        "date_classification": null
+      },
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "assignment_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Inclusive effective start",
+        "date_classification": "actual"
+      },
+      {
+        "name": "assignment_end_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Exclusive effective end",
+        "date_classification": "actual"
+      },
+      {
+        "name": "assignment_reason",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "initial_assignment",
+          "workload_transfer",
+          "specialization",
+          "closure"
+        ],
+        "description": "initial_assignment, workload_transfer, specialization, closure",
+        "date_classification": null
+      },
+      {
+        "name": "is_primary_owner",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Primary ownership indicator",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_application": {
+    "table_type": "fact",
+    "source_system": "ATS",
+    "grain": "One candidate application to one seat",
+    "primary_key": [
+      "application_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "application_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Application identifier",
+        "date_classification": null
+      },
+      {
+        "name": "candidate_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_candidate",
+        "foreign_key_column": "candidate_id",
+        "allowed_values": [],
+        "description": "dim_candidate",
+        "date_classification": null
+      },
+      {
+        "name": "seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_hiring_seat",
+        "foreign_key_column": "seat_id",
+        "allowed_values": [],
+        "description": "fct_hiring_seat",
+        "date_classification": null
+      },
+      {
+        "name": "requisition_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_requisition",
+        "foreign_key_column": "requisition_id",
+        "allowed_values": [],
+        "description": "fct_requisition",
+        "date_classification": null
+      },
+      {
+        "name": "source_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_source",
+        "foreign_key_column": "source_id",
+        "allowed_values": [],
+        "description": "dim_source",
+        "date_classification": null
+      },
+      {
+        "name": "application_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual submission",
+        "date_classification": "actual"
+      },
+      {
+        "name": "current_stage_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_stage",
+        "foreign_key_column": "stage_id",
+        "allowed_values": [],
+        "description": "dim_stage",
+        "date_classification": null
+      },
+      {
+        "name": "application_status_as_of",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "active",
+          "rejected",
+          "withdrawn",
+          "offer_declined",
+          "offer_accepted",
+          "closed_other"
+        ],
+        "description": "Status at cutoff",
+        "date_classification": null
+      },
+      {
+        "name": "application_close_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual terminal decision",
+        "date_classification": "actual"
+      },
+      {
+        "name": "fallout_reason",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "qualification_mismatch",
+          "screening_failure",
+          "interview_failure",
+          "compensation_mismatch",
+          "competing_offer",
+          "lengthy_process",
+          "candidate_unresponsive",
+          "candidate_withdrawal",
+          "location_mismatch",
+          "requisition_cancelled",
+          "other"
+        ],
+        "description": "Terminal outcome explanation",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      }
+    ]
+  },
+  "fct_application_stage_event": {
+    "table_type": "fact",
+    "source_system": "ATS",
+    "grain": "One observed entry into a recruitment stage per application",
+    "primary_key": [
+      "stage_event_id"
+    ],
+    "unique_keys": [
+      [
+        "application_id",
+        "event_sequence"
+      ]
+    ],
+    "columns": [
+      {
+        "name": "stage_event_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Stage event identifier",
+        "date_classification": null
+      },
+      {
+        "name": "application_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_application",
+        "foreign_key_column": "application_id",
+        "allowed_values": [],
+        "description": "fct_application",
+        "date_classification": null
+      },
+      {
+        "name": "stage_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_stage",
+        "foreign_key_column": "stage_id",
+        "allowed_values": [],
+        "description": "dim_stage",
+        "date_classification": null
+      },
+      {
+        "name": "stage_entry_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual stage-entry date",
+        "date_classification": "actual"
+      },
+      {
+        "name": "stage_exit_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual stage-exit date",
+        "date_classification": "actual"
+      },
+      {
+        "name": "event_sequence",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Ordered progression",
+        "date_classification": null
+      },
+      {
+        "name": "stage_outcome",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "progressed",
+          "rejected",
+          "withdrawn",
+          "active",
+          "completed"
+        ],
+        "description": "progressed, rejected, withdrawn, active, completed",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_interview": {
+    "table_type": "fact",
+    "source_system": "ATS",
+    "grain": "One interview appointment per application",
+    "primary_key": [
+      "interview_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "interview_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Interview identifier",
+        "date_classification": null
+      },
+      {
+        "name": "application_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_application",
+        "foreign_key_column": "application_id",
+        "allowed_values": [],
+        "description": "fct_application",
+        "date_classification": null
+      },
+      {
+        "name": "interview_round",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Interview round",
+        "date_classification": null
+      },
+      {
+        "name": "interview_type",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "recruiter_screen",
+          "hiring_manager",
+          "technical",
+          "final"
+        ],
+        "description": "recruiter_screen, hiring_manager, technical, final",
+        "date_classification": null
+      },
+      {
+        "name": "scheduled_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Scheduled appointment date",
+        "date_classification": "actual"
+      },
+      {
+        "name": "completed_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual completion",
+        "date_classification": "actual"
+      },
+      {
+        "name": "interview_status",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "completed",
+          "cancelled",
+          "no_show"
+        ],
+        "description": "completed, cancelled, no_show",
+        "date_classification": null
+      },
+      {
+        "name": "interview_outcome",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "pass",
+          "fail",
+          "pending_feedback"
+        ],
+        "description": "pass, fail, pending_feedback",
+        "date_classification": null
+      },
+      {
+        "name": "feedback_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual feedback submission",
+        "date_classification": "actual"
+      }
+    ]
+  },
+  "fct_offer": {
+    "table_type": "fact",
+    "source_system": "ATS",
+    "grain": "One offer record per application",
+    "primary_key": [
+      "offer_id"
+    ],
+    "unique_keys": [
+      [
+        "application_id"
+      ]
+    ],
+    "columns": [
+      {
+        "name": "offer_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Offer identifier",
+        "date_classification": null
+      },
+      {
+        "name": "application_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_application",
+        "foreign_key_column": "application_id",
+        "allowed_values": [],
+        "description": "fct_application; unique",
+        "date_classification": null
+      },
+      {
+        "name": "offer_extended_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual offer extension",
+        "date_classification": "actual"
+      },
+      {
+        "name": "offer_response_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual decision date",
+        "date_classification": "actual"
+      },
+      {
+        "name": "offer_response_status",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "pending",
+          "accepted",
+          "declined",
+          "withdrawn"
+        ],
+        "description": "Candidate response",
+        "date_classification": null
+      },
+      {
+        "name": "offer_decline_reason",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "compensation_mismatch",
+          "competing_offer",
+          "lengthy_process",
+          "other"
+        ],
+        "description": "Decline explanation",
+        "date_classification": null
+      },
+      {
+        "name": "offered_annual_salary",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Offered compensation",
+        "date_classification": null
+      },
+      {
+        "name": "currency_code",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Currency",
+        "date_classification": null
+      },
+      {
+        "name": "expected_start_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Expected start known at cutoff",
+        "date_classification": "planning"
+      },
+      {
+        "name": "fulfillment_status",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "not_applicable",
+          "pending_start",
+          "started",
+          "candidate_withdrew",
+          "rescinded"
+        ],
+        "description": "Post-decision outcome",
+        "date_classification": null
+      },
+      {
+        "name": "fulfillment_event_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual fulfillment outcome date",
+        "date_classification": "actual"
+      },
+      {
+        "name": "rescission_reason",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Pre-start failure explanation",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_employment": {
+    "table_type": "fact",
+    "source_system": "HRIS",
+    "grain": "One actual employment spell",
+    "primary_key": [
+      "employment_id"
+    ],
+    "unique_keys": [
+      [
+        "offer_id"
+      ],
+      [
+        "seat_id"
+      ]
+    ],
+    "columns": [
+      {
+        "name": "employment_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Employment spell",
+        "date_classification": null
+      },
+      {
+        "name": "employee_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Synthetic employee identifier",
+        "date_classification": null
+      },
+      {
+        "name": "candidate_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_candidate",
+        "foreign_key_column": "candidate_id",
+        "allowed_values": [],
+        "description": "dim_candidate",
+        "date_classification": null
+      },
+      {
+        "name": "application_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_application",
+        "foreign_key_column": "application_id",
+        "allowed_values": [],
+        "description": "fct_application",
+        "date_classification": null
+      },
+      {
+        "name": "offer_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_offer",
+        "foreign_key_column": "offer_id",
+        "allowed_values": [],
+        "description": "fct_offer; unique",
+        "date_classification": null
+      },
+      {
+        "name": "seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_hiring_seat",
+        "foreign_key_column": "seat_id",
+        "allowed_values": [],
+        "description": "fct_hiring_seat; unique",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit at hire",
+        "date_classification": null
+      },
+      {
+        "name": "role_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_role",
+        "foreign_key_column": "role_id",
+        "allowed_values": [],
+        "description": "dim_role at hire",
+        "date_classification": null
+      },
+      {
+        "name": "location_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_location",
+        "foreign_key_column": "location_id",
+        "allowed_values": [],
+        "description": "dim_location at hire",
+        "date_classification": null
+      },
+      {
+        "name": "source_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_source",
+        "foreign_key_column": "source_id",
+        "allowed_values": [],
+        "description": "Acquisition source at hire",
+        "date_classification": null
+      },
+      {
+        "name": "actual_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Observed start",
+        "date_classification": "actual"
+      },
+      {
+        "name": "actual_exit_date",
+        "type": "DATE",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Observed exit",
+        "date_classification": "actual"
+      },
+      {
+        "name": "employment_status_as_of",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "active",
+          "terminated"
+        ],
+        "description": "active, terminated",
+        "date_classification": null
+      },
+      {
+        "name": "exit_type",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "voluntary",
+          "involuntary",
+          "contract_end"
+        ],
+        "description": "voluntary, involuntary, contract_end",
+        "date_classification": null
+      },
+      {
+        "name": "exit_reason",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Synthetic exit reason",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      }
+    ]
+  },
+  "fct_recruiter_capacity": {
+    "table_type": "fact",
+    "source_system": "TA Operations",
+    "grain": "One recruiter capacity record per calendar month",
+    "primary_key": [
+      "recruiter_id",
+      "capacity_month"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "capacity_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "First day of capacity month",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "nominal_capacity_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Concurrent point budget",
+        "date_classification": null
+      },
+      {
+        "name": "scheduled_work_days",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Scheduled working days",
+        "date_classification": null
+      },
+      {
+        "name": "leave_days",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual or planned leave",
+        "date_classification": null
+      },
+      {
+        "name": "productive_availability_pct",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Final productive availability ratio",
+        "date_classification": null
+      },
+      {
+        "name": "effective_capacity_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Nominal points × availability",
+        "date_classification": null
+      },
+      {
+        "name": "capacity_record_type",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "historical_actual",
+          "planning_assumption"
+        ],
+        "description": "historical_actual, planning_assumption",
+        "date_classification": null
+      },
+      {
+        "name": "known_as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Date information was available",
+        "date_classification": "known_as_of"
+      }
+    ]
+  },
+  "fct_scenario_allocation": {
+    "table_type": "fact",
+    "source_system": "TA Operations scenario planning",
+    "grain": "One scenario-specific assignment per active workload group",
+    "primary_key": [
+      "scenario_id",
+      "workload_group_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "scenario_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "current_allocation",
+          "balanced_allocation"
+        ],
+        "description": "current_allocation, balanced_allocation",
+        "date_classification": null
+      },
+      {
+        "name": "workload_group_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_workload_group",
+        "foreign_key_column": "workload_group_id",
+        "allowed_values": [],
+        "description": "dim_workload_group",
+        "date_classification": null
+      },
+      {
+        "name": "assigned_recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "scenario_as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "forecast_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-07-01",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "scenario_description",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Scenario explanation",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_planning_assumption": {
+    "table_type": "fact",
+    "source_system": "TA Operations",
+    "grain": "One planning assumption per parameter and forecast period",
+    "primary_key": [
+      "assumption_name",
+      "forecast_month"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "assumption_name",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Parameter identifier",
+        "date_classification": null
+      },
+      {
+        "name": "forecast_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "First day of forecast month",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "assumption_value",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Numeric value",
+        "date_classification": null
+      },
+      {
+        "name": "unit",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "days",
+          "ratio",
+          "points",
+          "candidates_per_seat"
+        ],
+        "description": "days, ratio, points, candidates_per_seat",
+        "date_classification": null
+      },
+      {
+        "name": "known_as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "known_as_of"
+      },
+      {
+        "name": "rationale",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Explanation of assumption",
+        "date_classification": null
+      },
+      {
+        "name": "assumption_type",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "illustrative",
+          "historically_calibrated"
+        ],
+        "description": "illustrative, historically_calibrated",
+        "date_classification": null
+      }
+    ]
+  },
+  "fct_future_forecast_input": {
+    "table_type": "fact",
+    "source_system": "Finance and TA Operations",
+    "grain": "One future planning estimate per business unit and month from August through December 2026",
+    "primary_key": [
+      "business_unit_id",
+      "forecast_month"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "forecast_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Forecast month",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "projected_late_stage_candidates",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Future candidate-pool assumption",
+        "date_classification": null
+      },
+      {
+        "name": "assumed_start_probability",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Projected conversion probability",
+        "date_classification": null
+      },
+      {
+        "name": "projected_start_capacity",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Planning estimate of recruiting throughput",
+        "date_classification": null
+      },
+      {
+        "name": "forecast_as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "assumption_rationale",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Basis for estimate",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_hiring_delivery_monthly": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One month × business unit",
+    "primary_key": [
+      "month_start",
+      "business_unit_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "month_start",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Reporting month",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "approved_planned_starts",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Approved baseline seat demand",
+        "date_classification": null
+      },
+      {
+        "name": "actual_starts",
+        "type": "INT",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Observed employee starts",
+        "date_classification": null
+      },
+      {
+        "name": "hiring_variance",
+        "type": "INT",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual minus planned",
+        "date_classification": null
+      },
+      {
+        "name": "hiring_attainment_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual divided by planned",
+        "date_classification": null
+      },
+      {
+        "name": "on_time_starts",
+        "type": "INT",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Due seats started by original commitment",
+        "date_classification": null
+      },
+      {
+        "name": "hire_on_time_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "On-time seats divided by due approved seats",
+        "date_classification": null
+      },
+      {
+        "name": "accepted_offer_count",
+        "type": "INT",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Accepted offers by decision month",
+        "date_classification": null
+      },
+      {
+        "name": "avg_ttf_days",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Average valid TTF",
+        "date_classification": null
+      },
+      {
+        "name": "median_ttf_days",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Median valid TTF",
+        "date_classification": null
+      },
+      {
+        "name": "record_type",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "historical_actual",
+          "future_plan"
+        ],
+        "description": "historical_actual, future_plan",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_seat_snapshot": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One hiring seat × June 30 operational snapshot",
+    "primary_key": [
+      "seat_id",
+      "as_of_date"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_hiring_seat",
+        "foreign_key_column": "seat_id",
+        "allowed_values": [],
+        "description": "fct_hiring_seat",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "requisition_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_requisition",
+        "foreign_key_column": "requisition_id",
+        "allowed_values": [],
+        "description": "fct_requisition",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "workload_group_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_workload_group",
+        "foreign_key_column": "workload_group_id",
+        "allowed_values": [],
+        "description": "dim_workload_group",
+        "date_classification": null
+      },
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "role_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_role",
+        "foreign_key_column": "role_id",
+        "allowed_values": [],
+        "description": "dim_role",
+        "date_classification": null
+      },
+      {
+        "name": "seat_status",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "planned",
+          "open",
+          "in_progress",
+          "on_hold",
+          "offer_accepted",
+          "filled",
+          "cancelled"
+        ],
+        "description": "Status reconstructed at cutoff",
+        "date_classification": null
+      },
+      {
+        "name": "target_start_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Current committed date",
+        "date_classification": "planning"
+      },
+      {
+        "name": "requisition_age_days",
+        "type": "INT",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Cutoff minus approval for open work",
+        "date_classification": null
+      },
+      {
+        "name": "days_until_target_start",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Target date minus cutoff",
+        "date_classification": null
+      },
+      {
+        "name": "active_pre_acceptance_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Open or in_progress",
+        "date_classification": null
+      },
+      {
+        "name": "workload_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Role weight if actively recruiting; otherwise 0",
+        "date_classification": null
+      },
+      {
+        "name": "july_due_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Eligible unresolved July commitment",
+        "date_classification": null
+      },
+      {
+        "name": "eligible_late_stage_candidates",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Distinct eligible candidates",
+        "date_classification": null
+      },
+      {
+        "name": "coverage_target",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2.0",
+        "date_classification": null
+      },
+      {
+        "name": "stage_delay_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Defined stage-delay condition",
+        "date_classification": null
+      },
+      {
+        "name": "hiring_risk_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Risk classification for July",
+        "date_classification": null
+      },
+      {
+        "name": "primary_risk_reason",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "thin_pipeline",
+          "stage_delay",
+          "on_track",
+          "not_applicable"
+        ],
+        "description": "thin_pipeline, stage_delay, on_track, not_applicable",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_pipeline_snapshot": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One active application at the cutoff",
+    "primary_key": [
+      "application_id",
+      "as_of_date"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "application_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_application",
+        "foreign_key_column": "application_id",
+        "allowed_values": [],
+        "description": "fct_application",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "candidate_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_candidate",
+        "foreign_key_column": "candidate_id",
+        "allowed_values": [],
+        "description": "dim_candidate",
+        "date_classification": null
+      },
+      {
+        "name": "seat_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "fct_hiring_seat",
+        "foreign_key_column": "seat_id",
+        "allowed_values": [],
+        "description": "fct_hiring_seat",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": true,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "stage_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_stage",
+        "foreign_key_column": "stage_id",
+        "allowed_values": [],
+        "description": "dim_stage",
+        "date_classification": null
+      },
+      {
+        "name": "stage_entry_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Latest actual stage entry",
+        "date_classification": "actual"
+      },
+      {
+        "name": "stage_age_days",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Cutoff minus stage entry",
+        "date_classification": null
+      },
+      {
+        "name": "stage_sla_days",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Applicable stage SLA",
+        "date_classification": null
+      },
+      {
+        "name": "sla_breach_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Stage age exceeds SLA",
+        "date_classification": null
+      },
+      {
+        "name": "july_due_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Linked to July demand",
+        "date_classification": null
+      },
+      {
+        "name": "eligible_late_stage_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Eligible for July forecast",
+        "date_classification": null
+      },
+      {
+        "name": "assumed_july_start_probability",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "0.50 when eligible",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_funnel_cohort_monthly": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One application submission month × business unit × source × cohort scope",
+    "primary_key": [
+      "cohort_month",
+      "business_unit_id",
+      "source_id",
+      "cohort_scope"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "cohort_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Application submission month",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "source_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_source",
+        "foreign_key_column": "source_id",
+        "allowed_values": [],
+        "description": "dim_source",
+        "date_classification": null
+      },
+      {
+        "name": "cohort_scope",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "all_observed",
+          "closed_as_of"
+        ],
+        "description": "all_observed, closed_as_of",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "applications",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Distinct applications",
+        "date_classification": null
+      },
+      {
+        "name": "screened",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Applications reaching screened",
+        "date_classification": null
+      },
+      {
+        "name": "interviewed",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Applications reaching interviewed",
+        "date_classification": null
+      },
+      {
+        "name": "decided_offers",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Applications with accepted or declined offer",
+        "date_classification": null
+      },
+      {
+        "name": "accepted_offers",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Applications with accepted offer",
+        "date_classification": null
+      },
+      {
+        "name": "declined_offers",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Applications with declined offer",
+        "date_classification": null
+      },
+      {
+        "name": "screening_conversion_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Screened divided by applications",
+        "date_classification": null
+      },
+      {
+        "name": "interview_conversion_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Interviewed divided by screened",
+        "date_classification": null
+      },
+      {
+        "name": "interview_to_offer_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Decided offers divided by interviewed",
+        "date_classification": null
+      },
+      {
+        "name": "offer_acceptance_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Accepted divided by decided offers",
+        "date_classification": null
+      },
+      {
+        "name": "overall_conversion_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Accepted divided by applications",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_source_quality_monthly": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One actual start month × business unit × recruitment source",
+    "primary_key": [
+      "start_cohort_month",
+      "business_unit_id",
+      "source_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "start_cohort_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Employee start cohort",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "source_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_source",
+        "foreign_key_column": "source_id",
+        "allowed_values": [],
+        "description": "dim_source",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "total_starts",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual employee starts",
+        "date_classification": null
+      },
+      {
+        "name": "eligible_60d_starts",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Starts with complete 60-day follow-up",
+        "date_classification": null
+      },
+      {
+        "name": "early_exits_60d",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Eligible employees exiting within 60 days",
+        "date_classification": null
+      },
+      {
+        "name": "retained_60d",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Eligible starts minus early exits",
+        "date_classification": null
+      },
+      {
+        "name": "early_attrition_60d_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Early exits divided by eligible starts",
+        "date_classification": null
+      },
+      {
+        "name": "retention_60d_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Retained divided by eligible starts",
+        "date_classification": null
+      },
+      {
+        "name": "small_sample_flag",
+        "type": "BOOL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          0,
+          1
+        ],
+        "description": "Eligible cohort below 20",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_recruiter_daily_workload": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One actual calendar date × recruiter × business unit",
+    "primary_key": [
+      "snapshot_date",
+      "recruiter_id",
+      "business_unit_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "snapshot_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Historical daily snapshot",
+        "date_classification": "actual"
+      },
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "active_wip_seats",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Active pre-acceptance seats",
+        "date_classification": null
+      },
+      {
+        "name": "active_workload_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Weighted active seats",
+        "date_classification": null
+      },
+      {
+        "name": "active_requisitions",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Distinct requisitions containing owned active seats",
+        "date_classification": null
+      },
+      {
+        "name": "accepted_offer_throughput",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Acceptance events that day",
+        "date_classification": null
+      },
+      {
+        "name": "actual_starts",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Starts attributed to recruiter at valid acceptance",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_capacity_workload_group": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One active workload group at the June 30 snapshot",
+    "primary_key": [
+      "workload_group_id",
+      "as_of_date"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "workload_group_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_workload_group",
+        "foreign_key_column": "workload_group_id",
+        "allowed_values": [],
+        "description": "dim_workload_group",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "july_due_seats",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Upcoming July commitments",
+        "date_classification": null
+      },
+      {
+        "name": "active_wip_seats",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Active concurrent seats",
+        "date_classification": null
+      },
+      {
+        "name": "late_stage_candidates",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Eligible July candidates",
+        "date_classification": null
+      },
+      {
+        "name": "at_risk_seats",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "July seats classified at risk",
+        "date_classification": null
+      },
+      {
+        "name": "primary_risk_signal",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "thin_pipeline",
+          "stage_delay",
+          "on_track"
+        ],
+        "description": "thin_pipeline, stage_delay, on_track",
+        "date_classification": null
+      },
+      {
+        "name": "current_recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "Actual owner",
+        "date_classification": null
+      },
+      {
+        "name": "proposed_recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "Scenario owner",
+        "date_classification": null
+      },
+      {
+        "name": "workload_points_per_seat",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Role weight",
+        "date_classification": null
+      },
+      {
+        "name": "expected_ttf_days",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Expected cycle time",
+        "date_classification": null
+      },
+      {
+        "name": "demand_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Active seats × weight",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_recruiter_capacity_scenario": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One recruiter × allocation scenario × forecast month",
+    "primary_key": [
+      "recruiter_id",
+      "scenario_id",
+      "forecast_month"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "recruiter_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_recruiter",
+        "foreign_key_column": "recruiter_id",
+        "allowed_values": [],
+        "description": "dim_recruiter",
+        "date_classification": null
+      },
+      {
+        "name": "scenario_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "current_allocation",
+          "balanced_allocation"
+        ],
+        "description": "current_allocation, balanced_allocation",
+        "date_classification": null
+      },
+      {
+        "name": "forecast_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-07-01",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "nominal_capacity_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Nominal budget",
+        "date_classification": null
+      },
+      {
+        "name": "availability_pct",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Productive availability",
+        "date_classification": null
+      },
+      {
+        "name": "effective_capacity_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Nominal × availability",
+        "date_classification": null
+      },
+      {
+        "name": "assigned_wip_seats",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Assigned active seats",
+        "date_classification": null
+      },
+      {
+        "name": "assigned_workload_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Weighted workload",
+        "date_classification": null
+      },
+      {
+        "name": "capacity_utilization",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Assigned points divided by capacity",
+        "date_classification": null
+      },
+      {
+        "name": "overload_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Positive excess over capacity",
+        "date_classification": null
+      },
+      {
+        "name": "spare_capacity_points",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Positive unused capacity",
+        "date_classification": null
+      },
+      {
+        "name": "capacity_factor",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Proportional WIP constraint",
+        "date_classification": null
+      },
+      {
+        "name": "effective_wip_seats",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Assigned WIP adjusted by capacity factor",
+        "date_classification": null
+      },
+      {
+        "name": "accepted_offer_capacity",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Role-specific throughput estimate",
+        "date_classification": null
+      },
+      {
+        "name": "start_capacity",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Throughput × offer-to-start yield",
+        "date_classification": null
+      }
+    ]
+  },
+  "mart_hiring_forecast_monthly": {
+    "table_type": "mart",
+    "source_system": "Derived analytics",
+    "grain": "One forecast month × business unit × scenario",
+    "primary_key": [
+      "forecast_month",
+      "business_unit_id",
+      "scenario_id"
+    ],
+    "unique_keys": [],
+    "columns": [
+      {
+        "name": "forecast_month",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "July–December 2026",
+        "date_classification": "reporting_period"
+      },
+      {
+        "name": "business_unit_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": "dim_business_unit",
+        "foreign_key_column": "business_unit_id",
+        "allowed_values": [],
+        "description": "dim_business_unit",
+        "date_classification": null
+      },
+      {
+        "name": "scenario_id",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "current_allocation",
+          "balanced_allocation",
+          "h2_base_plan"
+        ],
+        "description": "current_allocation, balanced_allocation, h2_base_plan",
+        "date_classification": null
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "2026-06-30",
+        "date_classification": "snapshot"
+      },
+      {
+        "name": "approved_hiring_demand",
+        "type": "INT",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Finance-approved future demand",
+        "date_classification": null
+      },
+      {
+        "name": "observed_late_stage_candidates",
+        "type": "INT",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual July pool",
+        "date_classification": null
+      },
+      {
+        "name": "projected_late_stage_candidates",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "August–December planning estimate",
+        "date_classification": null
+      },
+      {
+        "name": "pipeline_coverage_ratio",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Observed or projected pool divided by demand",
+        "date_classification": null
+      },
+      {
+        "name": "assumed_start_probability",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Conversion assumption",
+        "date_classification": null
+      },
+      {
+        "name": "pipeline_expected_starts",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Candidate-limited forecast",
+        "date_classification": null
+      },
+      {
+        "name": "capacity_expected_starts",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Capacity-limited estimate",
+        "date_classification": null
+      },
+      {
+        "name": "constrained_expected_starts",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Minimum of demand, pipeline and capacity",
+        "date_classification": null
+      },
+      {
+        "name": "expected_hiring_gap",
+        "type": "DECIMAL",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Demand minus constrained forecast",
+        "date_classification": null
+      },
+      {
+        "name": "forecast_attainment_rate",
+        "type": "DECIMAL",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Constrained forecast divided by demand",
+        "date_classification": null
+      },
+      {
+        "name": "observed_at_risk_seats",
+        "type": "INT",
+        "nullable": true,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [],
+        "description": "Actual July risk count",
+        "date_classification": null
+      },
+      {
+        "name": "binding_constraint",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "demand",
+          "pipeline",
+          "capacity",
+          "multiple"
+        ],
+        "description": "demand, pipeline, capacity, multiple",
+        "date_classification": null
+      },
+      {
+        "name": "forecast_method",
+        "type": "STRING",
+        "nullable": false,
+        "foreign_key_table": null,
+        "foreign_key_column": null,
+        "allowed_values": [
+          "snapshot_capacity_heuristic",
+          "top_down_planning"
+        ],
+        "description": "snapshot_capacity_heuristic, top_down_planning",
+        "date_classification": null
+      }
+    ]
+  }
+}

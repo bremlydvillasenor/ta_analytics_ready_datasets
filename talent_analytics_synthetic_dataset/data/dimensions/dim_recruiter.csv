@@ -1,0 +1,7 @@
+recruiter_id,recruiter_name,primary_business_unit_id,recruiter_level,employment_start_date,employment_end_date,is_active_as_of,nominal_capacity_points
+R01,Recruiter 1,SAL,lead,2025-01-01,,1,25
+R02,Recruiter 2,CS,senior,2025-01-01,,1,25
+R03,Recruiter 3,ENG,senior,2025-01-01,,1,25
+R04,Recruiter 4,ENG,recruiter,2025-01-01,,1,25
+R05,Recruiter 5,OPS,recruiter,2025-01-01,,1,25
+R06,Recruiter 6,SAL,recruiter,2025-01-01,,1,25

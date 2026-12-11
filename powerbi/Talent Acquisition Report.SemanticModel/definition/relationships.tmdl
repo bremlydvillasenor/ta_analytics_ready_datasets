@@ -1,0 +1,87 @@
+relationship 0ce6c954-4736-56c3-98a1-cb1f135a18fb
+	fromColumn: 'Hiring Delivery'.business_unit_id
+	toColumn: 'Business Unit'.business_unit_id
+
+relationship 7845425b-e060-508b-8357-a29eacacccb0
+	fromColumn: 'Seat Snapshot'.business_unit_id
+	toColumn: 'Business Unit'.business_unit_id
+
+relationship b7943d59-84c5-5324-8c70-5d92be4c390c
+	fromColumn: 'Pipeline Snapshot'.business_unit_id
+	toColumn: 'Business Unit'.business_unit_id
+
+relationship f4b1b8bb-16b4-5d3d-94c0-2080f477954b
+	fromColumn: 'Funnel Cohort'.business_unit_id
+	toColumn: 'Business Unit'.business_unit_id
+
+relationship 91c019ba-a8f8-5a3b-ab36-411e8bef04dd
+	fromColumn: 'Source Quality'.business_unit_id
+	toColumn: 'Business Unit'.business_unit_id
+
+relationship 1964f3bc-37dc-59aa-b62a-209fba94c15e
+	fromColumn: 'Hiring Forecast'.business_unit_id
+	toColumn: 'Business Unit'.business_unit_id
+
+relationship fa7c52ae-a1ab-52b4-bd06-33a55fd6137c
+	fromColumn: 'Offer Outcomes'.business_unit_id
+	toColumn: 'Business Unit'.business_unit_id
+
+relationship 940ea9fa-b720-56f4-a589-d12581b65343
+	fromColumn: 'Funnel Cohort'.source_id
+	toColumn: 'Recruitment Source'.source_id
+
+relationship 3cd143ef-5b24-54c6-a4d7-3d1f63cc3207
+	fromColumn: 'Source Quality'.source_id
+	toColumn: 'Recruitment Source'.source_id
+
+relationship e99f4b71-aac2-5635-a513-85596337eef1
+	fromColumn: 'Offer Outcomes'.source_id
+	toColumn: 'Recruitment Source'.source_id
+
+relationship 24595d8f-7620-5ab7-8bb9-42f968bbc747
+	fromColumn: 'Capacity Scenario'.recruiter_id
+	toColumn: Recruiter.recruiter_id
+
+relationship d946a88c-e7b6-59b3-9339-82212a23875f
+	fromColumn: 'Hiring Delivery'.month_start
+	toColumn: 'Reporting Calendar'.Date
+
+relationship 913f931a-61a0-519f-9def-8f03fc5571c4
+	fromColumn: 'Funnel Cohort'.cohort_month
+	toColumn: 'Reporting Calendar'.Date
+
+relationship d4b7f59d-bd23-501c-becf-b4f77524bd5e
+	fromColumn: 'Source Quality'.start_cohort_month
+	toColumn: 'Reporting Calendar'.Date
+
+relationship 00382fbc-8380-5e6d-aa86-9fc1fc1f387e
+	fromColumn: 'Offer Outcomes'.offer_response_date
+	toColumn: 'Reporting Calendar'.Date
+
+relationship a8050797-d471-5a44-ae87-0b91bdaf4121
+	fromColumn: 'Hiring Forecast'.forecast_month
+	toColumn: 'Forecast Calendar'.Date
+
+relationship 4d47f00a-41a1-5ce0-9ce3-3153942462af
+	fromColumn: 'Planning Assumptions'.forecast_month
+	toColumn: 'Forecast Calendar'.Date
+
+relationship 5075f723-d376-547f-a022-9c5317d3b4e9
+	fromColumn: 'Capacity Scenario'.forecast_month
+	toColumn: 'Forecast Calendar'.Date
+
+relationship c9761466-53cb-5ba3-ad5b-f976387a875c
+	isActive: false
+	fromColumn: 'Offer Outcomes'.approval_date
+	toColumn: 'Reporting Calendar'.Date
+
+relationship 00fbcf10-b970-5435-a131-656baa1f3b48
+	isActive: false
+	fromColumn: 'Offer Outcomes'.application_date
+	toColumn: 'Reporting Calendar'.Date
+
+relationship e6036618-6833-52e8-acac-147a7d093a0b
+	isActive: false
+	fromColumn: 'Seat Snapshot'.target_start_date
+	toColumn: 'Forecast Calendar'.Date
+

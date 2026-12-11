@@ -1,0 +1,700 @@
+/// Central measure table. Open the display folders to browse business metrics.
+table 'Talent Measures'
+	lineageTag: 9d7447d7-2250-5e0f-85c2-b10b4829c7e3
+
+	/// Finance-approved baseline starts due.
+	measure 'Approved Planned Starts' = CALCULATE(SUM('Hiring Delivery'[approved_planned_starts]), 'Hiring Delivery'[record_type] = "historical_actual")
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: f4be4319-e7b4-5cb1-8a6f-89e3fb34fe6e
+
+	/// Observed employee starts.
+	measure 'Actual Starts' = CALCULATE(SUM('Hiring Delivery'[actual_starts]), 'Hiring Delivery'[record_type] = "historical_actual")
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 415f8710-c752-50ac-94a2-defe781dcc24
+
+	/// Approved due seats with employment starting by their original deadline.
+	measure 'On Time Starts' = CALCULATE(SUM('Hiring Delivery'[on_time_starts]), 'Hiring Delivery'[record_type] = "historical_actual")
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 90cd8422-4994-50ce-8260-414982f2572c
+
+	/// Observed delivery against approved demand.
+	measure 'Hiring Attainment %' = DIVIDE([Actual Starts], [Approved Planned Starts])
+		formatString: 0.0%
+		displayFolder: 01 Hiring Delivery
+		lineageTag: f920a878-beca-5600-a9fd-6dbf3c6e7a77
+
+	/// Share of approved seats due filled by their original deadline.
+	measure 'Hire on Time %' = DIVIDE([On Time Starts], [Approved Planned Starts])
+		formatString: 0.0%
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 6eb53320-064c-5528-aaef-4066e91e7197
+
+	/// Signed difference between actual and baseline planned starts.
+	measure 'Hiring Variance' = IF(NOT ISBLANK([Approved Planned Starts]), [Actual Starts] - [Approved Planned Starts])
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 96302623-96c5-52de-9e04-395cd57df41a
+
+	/// Unmet baseline starts, floored at zero.
+	measure 'Hiring Shortfall' = IF(NOT ISBLANK([Hiring Variance]), MAX(0, -[Hiring Variance]))
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 18a1ad4e-6e54-5839-8d1a-a2ebb8bb7790
+
+	/// Planned Starts accumulated within the selected historical months.
+	measure 'Cumulative Planned Starts' =
+			VAR LastVisibleDate = MAX('Reporting Calendar'[Date])
+			RETURN IF(NOT ISBLANK([Approved Planned Starts]), CALCULATE([Approved Planned Starts], FILTER(ALLSELECTED('Reporting Calendar'), 'Reporting Calendar'[Date] <= LastVisibleDate)))
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: dd5f8b59-8eab-5428-b85e-dba3a0914282
+
+	/// Actual Starts accumulated within the selected historical months.
+	measure 'Cumulative Actual Starts' =
+			VAR LastVisibleDate = MAX('Reporting Calendar'[Date])
+			RETURN IF(NOT ISBLANK([Actual Starts]), CALCULATE([Actual Starts], FILTER(ALLSELECTED('Reporting Calendar'), 'Reporting Calendar'[Date] <= LastVisibleDate)))
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 7d109744-fb08-5e03-8dc1-c94e25517842
+
+	/// Hiring Variance accumulated within the selected historical months.
+	measure 'Cumulative Hiring Variance' =
+			VAR LastVisibleDate = MAX('Reporting Calendar'[Date])
+			RETURN IF(NOT ISBLANK([Hiring Variance]), CALCULATE([Hiring Variance], FILTER(ALLSELECTED('Reporting Calendar'), 'Reporting Calendar'[Date] <= LastVisibleDate)))
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: aa91fc62-6ccb-5c67-b513-9f90e2bcbeca
+
+	/// Seats classified as open at the operational cutoff.
+	measure 'Open Hiring Seats' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[seat_status] IN { "open", "in_progress" }), 0)
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 1d234a3e-2080-5564-9686-5aa2228162b6
+
+	/// Seats classified as filled at the operational cutoff.
+	measure 'Filled Hiring Seats' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[seat_status] IN { "filled" }), 0)
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: d30e1644-45b4-5188-b3b3-9c14ac48fd00
+
+	/// Seats classified as cancelled at the operational cutoff.
+	measure 'Cancelled Hiring Seats' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[seat_status] IN { "cancelled" }), 0)
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: 571e6975-d6ea-5f44-9604-debca0411889
+
+	/// Seats classified as on hold at the operational cutoff.
+	measure 'On Hold Hiring Seats' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[seat_status] IN { "on_hold" }), 0)
+		formatString: #,0
+		displayFolder: 01 Hiring Delivery
+		lineageTag: e1dedd8e-b3e8-5047-ae4a-5f51fa254ee1
+
+	/// Average calendar days from requisition approval to valid acceptance at the offer/seat grain.
+	measure 'Average Time to Fill' = AVERAGEX(FILTER('Offer Outcomes', 'Offer Outcomes'[offer_response_status] = "accepted" && 'Offer Outcomes'[fulfillment_status] IN { "started", "pending_start" } && NOT ISBLANK('Offer Outcomes'[approval_date]) && NOT ISBLANK('Offer Outcomes'[offer_response_date]) && 'Offer Outcomes'[offer_response_date] <= [Operational Snapshot Date]), DATEDIFF('Offer Outcomes'[approval_date], 'Offer Outcomes'[offer_response_date], DAY))
+		formatString: 0.0 "days"
+		displayFolder: 02 Hiring Efficiency
+		lineageTag: 985197a6-05d5-547c-b92a-bbfa78ae7f5d
+
+	/// Median calendar days from requisition approval to valid acceptance at the offer/seat grain.
+	measure 'Median Time to Fill' = MEDIANX(FILTER('Offer Outcomes', 'Offer Outcomes'[offer_response_status] = "accepted" && 'Offer Outcomes'[fulfillment_status] IN { "started", "pending_start" } && NOT ISBLANK('Offer Outcomes'[approval_date]) && NOT ISBLANK('Offer Outcomes'[offer_response_date]) && 'Offer Outcomes'[offer_response_date] <= [Operational Snapshot Date]), DATEDIFF('Offer Outcomes'[approval_date], 'Offer Outcomes'[offer_response_date], DAY))
+		formatString: 0.0 "days"
+		displayFolder: 02 Hiring Efficiency
+		lineageTag: 34361e3a-f2ac-5b42-bde1-c2be5a6eb904
+
+	/// Average calendar age of distinct actively recruiting requisitions.
+	measure 'Average Requisition Age' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(AVERAGEX(ADDCOLUMNS(VALUES('Seat Snapshot'[requisition_id]), "@Age", CALCULATE(MAX('Seat Snapshot'[requisition_age_days]))), [@Age]), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[active_pre_acceptance_flag] = 1)
+		formatString: 0.0 "days"
+		displayFolder: 02 Hiring Efficiency
+		lineageTag: 708e1fea-95f4-5171-82d8-aebd72ef1983
+
+	/// Distinct active requisitions older than 30 days.
+	measure 'Requisitions Over 30 Days' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(DISTINCTCOUNT('Seat Snapshot'[requisition_id]), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[active_pre_acceptance_flag] = 1, 'Seat Snapshot'[requisition_age_days] > 30), 0)
+		formatString: #,0
+		displayFolder: 02 Hiring Efficiency
+		lineageTag: 9d78ac09-d441-598a-9bd1-5a5db3155575
+
+	/// Distinct active requisitions older than 45 days.
+	measure 'Requisitions Over 45 Days' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(DISTINCTCOUNT('Seat Snapshot'[requisition_id]), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[active_pre_acceptance_flag] = 1, 'Seat Snapshot'[requisition_age_days] > 45), 0)
+		formatString: #,0
+		displayFolder: 02 Hiring Efficiency
+		lineageTag: d8714f0b-b0c0-54d2-b321-dd4085e88fff
+
+	/// Distinct active requisitions older than 60 days.
+	measure 'Requisitions Over 60 Days' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(DISTINCTCOUNT('Seat Snapshot'[requisition_id]), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[active_pre_acceptance_flag] = 1, 'Seat Snapshot'[requisition_age_days] > 60), 0)
+		formatString: #,0
+		displayFolder: 02 Hiring Efficiency
+		lineageTag: f114e9d2-faf7-5dc1-8060-d160cf83efa9
+
+	/// Active hiring seats attached to a requisition older than 30 days.
+	measure 'Aging Seat Count' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[active_pre_acceptance_flag] = 1, 'Seat Snapshot'[requisition_age_days] > 30), 0)
+		formatString: #,0
+		displayFolder: 02 Hiring Efficiency
+		lineageTag: fad45f14-7a11-55c1-af15-80919177a19f
+
+	/// Unresolved open or in-progress seats with a July target start.
+	measure 'Upcoming Hiring Demand' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[july_due_flag] = 1), 0)
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: 5981b37f-2df4-52cc-8c82-772df0f15603
+
+	/// July due seats with a thin or delayed pipeline.
+	measure 'At Risk Hiring Seats' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[july_due_flag] = 1, 'Seat Snapshot'[hiring_risk_flag] = 1), 0)
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: 49599b0e-fa29-5a00-93fe-5d85740ca7a5
+
+	/// Risk seats classified primarily as thin pipeline.
+	measure 'Thin Pipeline Seats' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[july_due_flag] = 1, 'Seat Snapshot'[primary_risk_reason] = "thin_pipeline"), 0)
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: 5e9cc80f-2e2a-5199-b2bc-58164cdaa4b7
+
+	/// July seats flagged for overdue stages threatening the commitment.
+	measure 'Stage Delay Risk Seats' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Seat Snapshot'), 'Seat Snapshot'[as_of_date] = AsOfDate, 'Seat Snapshot'[july_due_flag] = 1, 'Seat Snapshot'[stage_delay_flag] = 1), 0)
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: 606dd456-4447-54b7-ba51-724d318c48e5
+
+	/// Distinct eligible candidates associated with active July-due seats.
+	measure 'Eligible Late-Stage Candidates' = COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(DISTINCTCOUNT('Pipeline Snapshot'[candidate_id]), 'Pipeline Snapshot'[as_of_date] = AsOfDate, 'Pipeline Snapshot'[july_due_flag] = 1, 'Pipeline Snapshot'[eligible_late_stage_flag] = 1), 0)
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: ca7572b3-352e-58b6-989a-1e4d60f82ef1
+
+	/// Distinct eligible candidates per due seat.
+	measure 'Pipeline Coverage Ratio' = DIVIDE([Eligible Late-Stage Candidates], [Upcoming Hiring Demand])
+		formatString: 0.00"x"
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: ba664686-b319-50b6-bd0b-64e359ec74c3
+
+	/// Share of due seats exposed to thin pipeline or stage delay.
+	measure 'Hiring Risk %' = DIVIDE([At Risk Hiring Seats], [Upcoming Hiring Demand])
+		formatString: 0.0%
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: f22c9f01-916a-51ce-a9ca-63c187492b0b
+
+	/// Most prevalent reason in the selected risk population.
+	measure 'Primary Risk Reason' =
+			VAR Thin = [Thin Pipeline Seats]
+			VAR Delay = [Stage Delay Risk Seats]
+			RETURN SWITCH(TRUE(), [Upcoming Hiring Demand] = 0, BLANK(), Thin > Delay, "Thin pipeline",
+			    Delay > Thin, "Stage delay", Thin > 0, "Mixed signals", "No risk flagged")
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: 7b3aeb76-6466-525c-bc97-895fc121daab
+
+	/// Planning estimate based on candidate supply and approved demand by business unit.
+	measure 'Pipeline Expected Starts' = [Pipeline Based Forecast]
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: 99eaff07-8fa6-5905-9b1b-1c2853ef999c
+
+	/// July due seats above the pipeline-based estimate.
+	measure 'Pipeline Forecast Shortfall' = MAX(0, [Upcoming Hiring Demand] - [Pipeline Expected Starts])
+		formatString: #,0
+		displayFolder: 03 Pipeline and Risk
+		lineageTag: 75077f9d-6082-5951-a7fc-fdad1b8b8bea
+
+	/// Distinct application cohort reaching applications.
+	measure 'Total Applications' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Funnel Cohort'[applications]), 'Funnel Cohort'[cohort_scope] = "closed_as_of", 'Funnel Cohort'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 2a4c61b8-2da1-55ce-a6b7-7884cf815465
+
+	/// Distinct application cohort reaching screened.
+	measure 'Screened Applications' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Funnel Cohort'[screened]), 'Funnel Cohort'[cohort_scope] = "closed_as_of", 'Funnel Cohort'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 0c28bc48-d640-5f4a-b9c7-a8596f2f4b99
+
+	/// Distinct application cohort reaching interviewed.
+	measure 'Interviewed Applications' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Funnel Cohort'[interviewed]), 'Funnel Cohort'[cohort_scope] = "closed_as_of", 'Funnel Cohort'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: ffca0719-8895-5af2-9adb-011101f50024
+
+	/// Distinct application cohort reaching decided offers.
+	measure 'Decided Offers' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Funnel Cohort'[decided_offers]), 'Funnel Cohort'[cohort_scope] = "closed_as_of", 'Funnel Cohort'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: acc7462a-e13c-55a3-918e-d9725e764d76
+
+	/// Distinct application cohort reaching accepted offers.
+	measure 'Accepted Offers' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Funnel Cohort'[accepted_offers]), 'Funnel Cohort'[cohort_scope] = "closed_as_of", 'Funnel Cohort'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 6f8b5328-b057-55db-b55b-9970a6650f67
+
+	/// Distinct application cohort reaching declined offers.
+	measure 'Declined Offers' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Funnel Cohort'[declined_offers]), 'Funnel Cohort'[cohort_scope] = "closed_as_of", 'Funnel Cohort'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: fba1c2d3-14bd-5267-9554-05bb67a706b4
+
+	/// Screened Applications divided by total applications in the closed cohort.
+	measure 'Application to Screen %' = DIVIDE([Screened Applications], [Total Applications])
+		formatString: 0.0%
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 693bb46b-8ffe-595e-a6ce-98db41660085
+
+	/// Interviewed Applications divided by screened applications in the closed cohort.
+	measure 'Screen to Interview %' = DIVIDE([Interviewed Applications], [Screened Applications])
+		formatString: 0.0%
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 8883942c-dc51-5c52-a26b-cea19d13fbb8
+
+	/// Decided Offers divided by interviewed applications in the closed cohort.
+	measure 'Interview to Decided Offer %' = DIVIDE([Decided Offers], [Interviewed Applications])
+		formatString: 0.0%
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 3ed23d3d-cf6c-531b-84c9-3008939e3532
+
+	/// Accepted Offers divided by total applications in the closed cohort.
+	measure 'Application to Acceptance %' = DIVIDE([Accepted Offers], [Total Applications])
+		formatString: 0.0%
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: cd872457-1b6d-5f4e-ac53-ad5d9f5054b9
+
+	/// Accepted Offers divided by decided offers in the closed cohort.
+	measure 'Offer Acceptance %' = DIVIDE([Accepted Offers], [Decided Offers])
+		formatString: 0.0%
+		displayFolder: 05 Offer Effectiveness
+		lineageTag: 9797afda-dce2-573e-b419-1930b0caa57f
+
+	/// Declined Offers divided by decided offers in the closed cohort.
+	measure 'Offer Decline %' = DIVIDE([Declined Offers], [Decided Offers])
+		formatString: 0.0%
+		displayFolder: 05 Offer Effectiveness
+		lineageTag: cdbcef43-a2c4-54fd-b0f4-750f29df5ebc
+
+	/// Distinct applications in the displayed funnel stage.
+	measure 'Funnel Stage Applications' =
+			SWITCH(SELECTEDVALUE('Funnel Stage'[Stage Order]),
+			    1, [Total Applications], 2, [Screened Applications], 3, [Interviewed Applications],
+			    4, [Decided Offers], 5, [Accepted Offers])
+		formatString: #,0
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 5c993988-1a74-5854-ae15-09b5b673e6b9
+
+	/// Conversion from the prior funnel stage.
+	measure 'Funnel Stage Conversion %' =
+			SWITCH(SELECTEDVALUE('Funnel Stage'[Stage Order]),
+			    2, [Application to Screen %], 3, [Screen to Interview %],
+			    4, [Interview to Decided Offer %], 5, [Offer Acceptance %])
+		formatString: 0.0%
+		displayFolder: 04 Recruitment Funnel
+		lineageTag: 0e6eadda-b8c2-583b-8031-784269f46ddf
+
+	/// Original acceptances with fulfillment status in: started.
+	measure 'Started Accepted Offers' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Offer Outcomes'), 'Offer Outcomes'[offer_response_status] = "accepted", 'Offer Outcomes'[offer_response_date] <= AsOfDate, 'Offer Outcomes'[fulfillment_status] IN { "started" })
+		formatString: #,0
+		displayFolder: 05 Offer Effectiveness
+		lineageTag: c51621e0-c59c-5650-a2ee-f3730e13f641
+
+	/// Original acceptances with fulfillment status in: started, candidate_withdrew, rescinded.
+	measure 'Resolved Accepted Offers' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Offer Outcomes'), 'Offer Outcomes'[offer_response_status] = "accepted", 'Offer Outcomes'[offer_response_date] <= AsOfDate, 'Offer Outcomes'[fulfillment_status] IN { "started", "candidate_withdrew", "rescinded" })
+		formatString: #,0
+		displayFolder: 05 Offer Effectiveness
+		lineageTag: 5057633f-d436-59ac-adcc-f2270752ef78
+
+	/// Original acceptances with fulfillment status in: rescinded.
+	measure 'Rescinded Offers' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Offer Outcomes'), 'Offer Outcomes'[offer_response_status] = "accepted", 'Offer Outcomes'[offer_response_date] <= AsOfDate, 'Offer Outcomes'[fulfillment_status] IN { "rescinded" })
+		formatString: #,0
+		displayFolder: 05 Offer Effectiveness
+		lineageTag: bc1fa27a-b33d-5784-a98a-33169a06e1b3
+
+	/// Original acceptances with fulfillment status in: pending_start.
+	measure 'Pending Starts' = IF(MIN('Reporting Calendar'[Date]) <= [Operational Snapshot Date], COALESCE(VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(COUNTROWS('Offer Outcomes'), 'Offer Outcomes'[offer_response_status] = "accepted", 'Offer Outcomes'[offer_response_date] <= AsOfDate, 'Offer Outcomes'[fulfillment_status] IN { "pending_start" }), 0))
+		formatString: #,0
+		displayFolder: 05 Offer Effectiveness
+		lineageTag: c1603b8e-accb-592b-94cd-d97444fecd52
+
+	/// Observed starts as a share of resolved original acceptances.
+	measure 'Offer to Start Yield %' = DIVIDE([Started Accepted Offers], [Resolved Accepted Offers])
+		formatString: 0.0%
+		displayFolder: 05 Offer Effectiveness
+		lineageTag: c9fcfc3d-0244-536f-818c-da70863132b8
+
+	/// Observed starts attributed to the successful application source.
+	measure 'Starts by Source' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Source Quality'[total_starts]), 'Source Quality'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 06 Source and Quality
+		lineageTag: 9e910f10-f4f3-5441-975c-3b14ba3f1dc3
+
+	/// Observed starts with 60 complete days of follow-up.
+	measure 'Eligible 60 Day Starts' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Source Quality'[eligible_60d_starts]), 'Source Quality'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 06 Source and Quality
+		lineageTag: 748907e0-bddc-5ac4-8b19-5ac9bff905c0
+
+	/// Eligible employees exiting on days 1 through 60.
+	measure 'Early Exits Within 60 Days' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Source Quality'[early_exits_60d]), 'Source Quality'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 06 Source and Quality
+		lineageTag: 9eca13a6-552d-547c-8d18-e7ebcdfca059
+
+	/// Eligible employees retained through day 60.
+	measure 'Retained 60 Day Starts' = VAR AsOfDate = [Operational Snapshot Date] RETURN CALCULATE(SUM('Source Quality'[retained_60d]), 'Source Quality'[as_of_date] = AsOfDate)
+		formatString: #,0
+		displayFolder: 06 Source and Quality
+		lineageTag: 3614135a-0e46-5f94-bcb4-11961577d349
+
+	/// Share of starts attributed to this source within the selected comparison population.
+	measure 'Source Contribution %' =
+			DIVIDE([Starts by Source],
+			    CALCULATE([Starts by Source], ALLSELECTED('Recruitment Source')))
+		formatString: 0.0%
+		displayFolder: 06 Source and Quality
+		lineageTag: bf7d1318-b084-5edb-8c1b-c8bebeb2c58a
+
+	/// Early Exits Within 60 Days divided by the mature cohort.
+	measure 'First 60 Day Attrition %' = DIVIDE([Early Exits Within 60 Days], [Eligible 60 Day Starts])
+		formatString: 0.0%
+		displayFolder: 06 Source and Quality
+		lineageTag: a96d0cd8-95eb-57b6-89a7-5397fb0335c1
+
+	/// Retained 60 Day Starts divided by the mature cohort.
+	measure 'First 60 Day Retention %' = DIVIDE([Retained 60 Day Starts], [Eligible 60 Day Starts])
+		formatString: 0.0%
+		displayFolder: 06 Source and Quality
+		lineageTag: 608468ca-86bf-5699-9194-fb1222dcb01d
+
+	/// Mature eligible cohort size.
+	measure 'Eligible Cohort Size' = [Eligible 60 Day Starts]
+		formatString: #,0
+		displayFolder: 06 Source and Quality
+		lineageTag: 5d484317-ef6c-5be2-8af8-390a7f1bfa1f
+
+	/// Caution label when there are fewer than 20 eligible employees.
+	measure 'Small Cohort Warning' = IF([Eligible Cohort Size] > 0 && [Eligible Cohort Size] < 20, "Small cohort", BLANK())
+		displayFolder: 06 Source and Quality
+		lineageTag: be454ee8-1913-540f-b0c0-f6bc14ab1d49
+
+	/// Current allocation sum of assigned wip seats at recruiter grain.
+	measure 'Active Work in Progress Seats' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Capacity Scenario'[assigned_wip_seats]), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "current_allocation")
+		formatString: #,0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 458b00f3-6bb8-5761-b103-e38b36baf820
+
+	/// Current allocation sum of assigned workload points at recruiter grain.
+	measure 'Assigned Workload Points' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Capacity Scenario'[assigned_workload_points]), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "current_allocation")
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 9e880593-48df-57bc-858e-a48dffd897fd
+
+	/// Current allocation sum of nominal capacity points at recruiter grain.
+	measure 'Nominal Capacity Points' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Capacity Scenario'[nominal_capacity_points]), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "current_allocation")
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 8047e91e-5609-5c9a-8de2-d416dbac3138
+
+	/// Current allocation sum of effective capacity points at recruiter grain.
+	measure 'Effective Capacity Points' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Capacity Scenario'[effective_capacity_points]), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "current_allocation")
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 7710d8ba-6a69-5b7b-8bad-e8fc55859966
+
+	/// Current allocation sum of overload points at recruiter grain.
+	measure 'Team Overload Points' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Capacity Scenario'[overload_points]), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "current_allocation")
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 7c918ace-4880-5313-981d-eddab487eb55
+
+	/// Current allocation sum of spare capacity points at recruiter grain.
+	measure 'Spare Capacity Points' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Capacity Scenario'[spare_capacity_points]), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "current_allocation")
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 2ea75868-462c-5627-9ff2-d505d2bffbae
+
+	/// Assigned points above effective capacity for one recruiter.
+	measure 'Individual Overload Points' = IF(HASONEVALUE('Recruiter'[recruiter_id]), [Team Overload Points])
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 56d1c6b8-fdce-5cfa-8d74-1a87e8769ceb
+
+	/// Recruiters over individual effective capacity under current allocation.
+	measure 'Overloaded Recruiter Count' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(COUNTROWS('Capacity Scenario'), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "current_allocation", 'Capacity Scenario'[overload_points] > 0)
+		formatString: #,0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: d4abb5fa-262c-55a6-ae1d-6d3733ae4440
+
+	/// Ratio of team workload points to team effective capacity.
+	measure 'Capacity Utilization %' = DIVIDE([Assigned Workload Points], [Effective Capacity Points])
+		formatString: 0.0%
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 7b4ac778-196d-5068-a57e-05b247896319
+
+	/// Current team utilization.
+	measure 'Current Allocation Utilization' = [Capacity Utilization %]
+		formatString: 0.0%
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: c7fe8a7e-e7f8-52ef-97b6-f3d90a126aaa
+
+	/// Balanced workload divided by effective points across the team.
+	measure 'Balanced Allocation Utilization' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(DIVIDE(SUM('Capacity Scenario'[assigned_workload_points]), SUM('Capacity Scenario'[effective_capacity_points])), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "balanced_allocation")
+		formatString: 0.0%
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: 0f741024-d3f5-55a4-aa35-6eb542163b94
+
+	/// Sum of positive recruiter overload under current allocation.
+	measure 'Current Allocation Overload' = [Team Overload Points]
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: af7f140d-2a4d-52f4-bf4c-e6e16d2b2965
+
+	/// Sum of positive recruiter overload under balanced allocation.
+	measure 'Balanced Allocation Overload' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Capacity Scenario'[overload_points]), 'Capacity Scenario'[forecast_month] = JulyMonth, 'Capacity Scenario'[as_of_date] = AsOfDate, 'Capacity Scenario'[Scenario] = "balanced_allocation")
+		formatString: #,0.0
+		displayFolder: 07 Recruiter Capacity
+		lineageTag: af1bc7a9-48ad-5df9-9e04-a6c81f008fbf
+
+	/// Sum of July pipeline starts capped at approved demand by business unit.
+	measure 'Pipeline Based Forecast' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Hiring Forecast'[pipeline_expected_starts]), 'Hiring Forecast'[as_of_date] = AsOfDate, 'Hiring Forecast'[forecast_month] = JulyMonth, 'Hiring Forecast'[Scenario] = "balanced_allocation")
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 7db724c0-843a-5f90-b5da-53e5e87fc00b
+
+	/// July start estimate supported by balanced recruiter capacity.
+	measure 'Capacity Based Start Estimate' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Hiring Forecast'[capacity_expected_starts]), 'Hiring Forecast'[as_of_date] = AsOfDate, 'Hiring Forecast'[forecast_month] = JulyMonth, 'Hiring Forecast'[Scenario] = "balanced_allocation")
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 0c1b84fc-5e51-5745-b989-9498e7b55089
+
+	/// July demand/pipeline/capacity minimum by unit under current ownership.
+	measure 'Current Allocation Forecast' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUMX('Hiring Forecast', MIN('Hiring Forecast'[approved_hiring_demand], MIN('Hiring Forecast'[pipeline_expected_starts], 'Hiring Forecast'[capacity_expected_starts]))), 'Hiring Forecast'[as_of_date] = AsOfDate, 'Hiring Forecast'[forecast_month] = JulyMonth, 'Hiring Forecast'[Scenario] = "current_allocation")
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 5ed9c483-92cd-5188-845a-6a2f7d630b39
+
+	/// July demand/pipeline/capacity minimum by unit under balanced ownership.
+	measure 'Balanced Allocation Forecast' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUMX('Hiring Forecast', MIN('Hiring Forecast'[approved_hiring_demand], MIN('Hiring Forecast'[pipeline_expected_starts], 'Hiring Forecast'[capacity_expected_starts]))), 'Hiring Forecast'[as_of_date] = AsOfDate, 'Hiring Forecast'[forecast_month] = JulyMonth, 'Hiring Forecast'[Scenario] = "balanced_allocation")
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: a54995ef-25d1-5741-a5ac-4e66e85bc659
+
+	/// July approved demand represented once in the balanced allocation scenario.
+	measure 'July Approved Forecast Demand' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Hiring Forecast'[approved_hiring_demand]), 'Hiring Forecast'[as_of_date] = AsOfDate, 'Hiring Forecast'[forecast_month] = JulyMonth, 'Hiring Forecast'[Scenario] = "balanced_allocation")
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 96461609-9c74-5b57-b88b-fc7b1b765f7c
+
+	/// July constrained estimate as a share of approved demand, current allocation.
+	measure 'Current Forecast Attainment %' = DIVIDE([Current Allocation Forecast], [July Approved Forecast Demand])
+		formatString: 0.0%
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 2945ebbd-752a-5741-8de2-97a99c0043e9
+
+	/// July constrained estimate as a share of approved demand, balanced allocation.
+	measure 'Balanced Forecast Attainment %' = DIVIDE([Balanced Allocation Forecast], [July Approved Forecast Demand])
+		formatString: 0.0%
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 7a71c6aa-02e4-5ac4-b7bf-82d5b9f7b9e8
+
+	/// Additional July starts supported by the balanced allocation.
+	measure 'Forecast Improvement' = [Balanced Allocation Forecast] - [Current Allocation Forecast]
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 4bc0b419-e438-5913-b2b6-296be74506bf
+
+	/// Approved July demand above the balanced estimate.
+	measure 'Remaining Forecast Gap' = [July Approved Forecast Demand] - [Balanced Allocation Forecast]
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 170a759c-0da8-5a0d-950f-fe5e664beb79
+
+	/// July balanced allocation plus August to December base planning inputs.
+	measure 'H2 Planned Hiring Demand' = [July Approved Forecast Demand] + VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUM('Hiring Forecast'[approved_hiring_demand]), 'Hiring Forecast'[as_of_date] = AsOfDate, 'Hiring Forecast'[forecast_month] > JulyMonth, 'Hiring Forecast'[forecast_month] <= DATE(YEAR(AsOfDate), 12, 1), 'Hiring Forecast'[Scenario] = "h2_base_plan")
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: aea2f877-4d18-5bca-997f-e52692fbd309
+
+	/// July balanced allocation plus August to December base planning inputs.
+	measure 'H2 Forecast Starts' = [Balanced Allocation Forecast] + VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SUMX('Hiring Forecast', MIN('Hiring Forecast'[approved_hiring_demand], MIN('Hiring Forecast'[pipeline_expected_starts], 'Hiring Forecast'[capacity_expected_starts]))), 'Hiring Forecast'[as_of_date] = AsOfDate, 'Hiring Forecast'[forecast_month] > JulyMonth, 'Hiring Forecast'[forecast_month] <= DATE(YEAR(AsOfDate), 12, 1), 'Hiring Forecast'[Scenario] = "h2_base_plan")
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: 9194a12f-bfde-536d-a673-4a1ccccd3fbe
+
+	/// Approved H2 demand above July balanced plus later base estimates.
+	measure 'H2 Forecast Gap' = [H2 Planned Hiring Demand] - [H2 Forecast Starts]
+		formatString: #,0
+		displayFolder: 08 Workforce Forecast
+		lineageTag: d32e9cf9-40f4-58cb-86e8-c232b17c1a67
+
+	/// Target from the assumptions release for hiring attainment target.
+	measure 'Hiring Attainment Target' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SELECTEDVALUE('Planning Assumptions'[assumption_value]), 'Planning Assumptions'[assumption_name] = "hiring_attainment_target", 'Planning Assumptions'[known_as_of_date] = AsOfDate, 'Planning Assumptions'[forecast_month] = JulyMonth)
+		formatString: 0.0%
+		displayFolder: 09 Targets and Variance
+		lineageTag: 9b01223f-9a2f-5a7c-a2b9-cd45b406186d
+
+	/// Target from the assumptions release for time to fill target.
+	measure 'Time to Fill Target' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SELECTEDVALUE('Planning Assumptions'[assumption_value]), 'Planning Assumptions'[assumption_name] = "time_to_fill_target_days", 'Planning Assumptions'[known_as_of_date] = AsOfDate, 'Planning Assumptions'[forecast_month] = JulyMonth)
+		formatString: 0.0 "days"
+		displayFolder: 09 Targets and Variance
+		lineageTag: f8703bbc-bcf1-5908-b46d-9cccdc45af9c
+
+	/// Target from the assumptions release for pipeline coverage target.
+	measure 'Pipeline Coverage Target' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SELECTEDVALUE('Planning Assumptions'[assumption_value]), 'Planning Assumptions'[assumption_name] = "pipeline_coverage_target", 'Planning Assumptions'[known_as_of_date] = AsOfDate, 'Planning Assumptions'[forecast_month] = JulyMonth)
+		formatString: 0.00"x"
+		displayFolder: 09 Targets and Variance
+		lineageTag: 4e3b93d8-86d5-5e63-8327-09e08182cd95
+
+	/// Target from the assumptions release for offer acceptance target.
+	measure 'Offer Acceptance Target' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SELECTEDVALUE('Planning Assumptions'[assumption_value]), 'Planning Assumptions'[assumption_name] = "offer_acceptance_target", 'Planning Assumptions'[known_as_of_date] = AsOfDate, 'Planning Assumptions'[forecast_month] = JulyMonth)
+		formatString: 0.0%
+		displayFolder: 09 Targets and Variance
+		lineageTag: eb702059-6c19-55d8-9749-3b1aecf5c286
+
+	/// Target from the assumptions release for early attrition target.
+	measure 'Early Attrition Target' = VAR AsOfDate = [Operational Snapshot Date] VAR JulyMonth = [July Forecast Month] RETURN CALCULATE(SELECTEDVALUE('Planning Assumptions'[assumption_value]), 'Planning Assumptions'[assumption_name] = "early_attrition_target", 'Planning Assumptions'[known_as_of_date] = AsOfDate, 'Planning Assumptions'[forecast_month] = JulyMonth)
+		formatString: 0.0%
+		displayFolder: 09 Targets and Variance
+		lineageTag: e859232b-2b48-5bff-8508-0bf4082774e2
+
+	/// Signed result minus target. Rate differences represent percentage points.
+	measure 'Time to Fill Variance' = IF(NOT ISBLANK([Average Time to Fill]), [Average Time to Fill] - [Time to Fill Target])
+		formatString: 0.0 "days"
+		displayFolder: 09 Targets and Variance
+		lineageTag: 37a712dc-18b5-5c55-81ac-f19b4c2e7999
+
+	/// Signed result minus target. Rate differences represent percentage points.
+	measure 'Offer Acceptance Variance' = IF(NOT ISBLANK([Offer Acceptance %]), [Offer Acceptance %] - [Offer Acceptance Target])
+		formatString: 0.0%
+		displayFolder: 09 Targets and Variance
+		lineageTag: ee19243d-0410-5398-9b45-548cd847bb18
+
+	/// Signed result minus target. Rate differences represent percentage points.
+	measure 'Early Attrition Variance' = IF(NOT ISBLANK([First 60 Day Attrition %]), [First 60 Day Attrition %] - [Early Attrition Target])
+		formatString: 0.0%
+		displayFolder: 09 Targets and Variance
+		lineageTag: a0232863-f21f-5e3d-a4df-5c6595888d67
+
+	/// Fixed operational and eligibility cutoff.
+	measure 'Operational Snapshot Date' = DATE(2026, 6, 30)
+		formatString: mmmm d, yyyy
+		displayFolder: 10 Executive Insights
+		lineageTag: eefb0c22-e2ea-501d-9656-55ef38c20848
+
+	/// First planning month following the snapshot.
+	measure 'July Forecast Month' = EOMONTH([Operational Snapshot Date], 0) + 1
+		formatString: mmmm yyyy
+		displayFolder: 10 Executive Insights
+		lineageTag: 05b8f36d-7d5a-514b-9aef-fd2e4009a689
+
+	/// Date range of the selected historical months.
+	measure 'Selected Historical Period' =
+			VAR PeriodStart = MIN('Reporting Calendar'[Date])
+			VAR PeriodEnd = MIN(MAX('Reporting Calendar'[Date]), [Operational Snapshot Date])
+			VAR SelectedMonths = DISTINCTCOUNT('Reporting Calendar'[Year Month])
+			RETURN SWITCH(TRUE(),
+			    SelectedMonths = 1, FORMAT(PeriodStart, "mmm yyyy"),
+			    SelectedMonths < DATEDIFF(PeriodStart, PeriodEnd, MONTH) + 1, FORMAT(SelectedMonths, "0") & " selected months",
+			    YEAR(PeriodStart) = YEAR(PeriodEnd), FORMAT(PeriodStart, "mmm") & " – " & FORMAT(PeriodEnd, "mmm yyyy"),
+			    FORMAT(PeriodStart, "mmm yyyy") & " – " & FORMAT(PeriodEnd, "mmm yyyy"))
+		displayFolder: 10 Executive Insights
+		lineageTag: 327676ba-883e-5958-bb4e-5635f2430192
+
+	/// KPI context for Hiring Attainment %.
+	measure 'Attainment KPI Detail' = IF(NOT ISBLANK([Hiring Attainment %]), FORMAT([Actual Starts], "#,0") & " of " & FORMAT([Approved Planned Starts], "#,0") & " starts  |  Δ " & FORMAT([Hiring Variance], "+#,0;-#,0;0"))
+		displayFolder: 10 Executive Insights
+		lineageTag: 2f470d25-d250-5785-bc1d-7f285ac8106a
+
+	/// KPI color based on the direction of favorable attainment performance.
+	measure 'Attainment KPI Color' = SWITCH(TRUE(), ISBLANK([Hiring Attainment %]), "#64748B", [Hiring Attainment %] >= [Hiring Attainment Target], "#16847B", "#C45449")
+		displayFolder: 10 Executive Insights
+		lineageTag: 518dbb9a-e435-59bc-996f-51485a5460f6
+
+	/// KPI context for Average Time to Fill.
+	measure 'Time to Fill KPI Detail' = IF(NOT ISBLANK([Average Time to Fill]), "Target " & FORMAT([Time to Fill Target], "0") & " days  |  Δ " & FORMAT([Time to Fill Variance], "+0.0;-0.0;0") & " days")
+		displayFolder: 10 Executive Insights
+		lineageTag: 91504a41-6818-50b1-ac5a-5870495edb12
+
+	/// KPI color based on the direction of favorable time to fill performance.
+	measure 'Time to Fill KPI Color' = SWITCH(TRUE(), ISBLANK([Average Time to Fill]), "#64748B", [Average Time to Fill] <= [Time to Fill Target], "#16847B", "#C45449")
+		displayFolder: 10 Executive Insights
+		lineageTag: 05f428c4-3243-5d2e-b4cf-a440b46acfff
+
+	/// KPI context for At Risk Hiring Seats.
+	measure 'Hiring Risk KPI Detail' = IF(NOT ISBLANK([At Risk Hiring Seats]), FORMAT([Hiring Risk %], "0%") & " of " & FORMAT([Upcoming Hiring Demand], "0") & " July seats")
+		displayFolder: 10 Executive Insights
+		lineageTag: 3f90dd33-5bcb-5e35-82bc-218f480717b8
+
+	/// KPI color based on the direction of favorable hiring risk performance.
+	measure 'Hiring Risk KPI Color' = SWITCH(TRUE(), ISBLANK([At Risk Hiring Seats]), "#64748B", [At Risk Hiring Seats] = 0, "#16847B", "#C45449")
+		displayFolder: 10 Executive Insights
+		lineageTag: 89cbb920-d9a3-5d1f-ae4f-fd63337ea614
+
+	/// KPI context for Pipeline Coverage Ratio.
+	measure 'Pipeline Coverage KPI Detail' = IF(NOT ISBLANK([Pipeline Coverage Ratio]), FORMAT([Eligible Late-Stage Candidates], "0") & " candidates  |  target " & FORMAT([Pipeline Coverage Target], "0.0") & "x")
+		displayFolder: 10 Executive Insights
+		lineageTag: 9297a2b7-a944-576a-9a74-d155a3f4356b
+
+	/// KPI color based on the direction of favorable pipeline coverage performance.
+	measure 'Pipeline Coverage KPI Color' = SWITCH(TRUE(), ISBLANK([Pipeline Coverage Ratio]), "#64748B", [Pipeline Coverage Ratio] >= [Pipeline Coverage Target], "#16847B", "#C45449")
+		displayFolder: 10 Executive Insights
+		lineageTag: 40c5cfc6-1213-5068-a397-5b9e027abbb1
+
+	/// KPI context for Offer Acceptance %.
+	measure 'Offer Acceptance KPI Detail' = IF(NOT ISBLANK([Offer Acceptance %]), "Target " & FORMAT([Offer Acceptance Target], "0%") & "  |  Δ " & FORMAT([Offer Acceptance Variance] * 100, "+0.0;-0.0;0") & " pp")
+		displayFolder: 10 Executive Insights
+		lineageTag: d39b618f-aee2-56eb-8e20-ea6ac2514ec0
+
+	/// KPI color based on the direction of favorable offer acceptance performance.
+	measure 'Offer Acceptance KPI Color' = SWITCH(TRUE(), ISBLANK([Offer Acceptance %]), "#64748B", [Offer Acceptance %] >= [Offer Acceptance Target], "#16847B", "#C45449")
+		displayFolder: 10 Executive Insights
+		lineageTag: 11c43714-312e-5067-b2d2-459fa78b8ebe
+
+	/// KPI context for First 60 Day Attrition %.
+	measure 'Early Attrition KPI Detail' = IF(NOT ISBLANK([First 60 Day Attrition %]), FORMAT([Early Exits Within 60 Days], "0") & " exits / " & FORMAT([Eligible Cohort Size], "0") & " eligible  |  target " & FORMAT([Early Attrition Target], "0%"))
+		displayFolder: 10 Executive Insights
+		lineageTag: 055792bf-c92b-546b-9d33-bf781778b650
+
+	/// KPI color based on the direction of favorable early attrition performance.
+	measure 'Early Attrition KPI Color' = SWITCH(TRUE(), ISBLANK([First 60 Day Attrition %]), "#64748B", [First 60 Day Attrition %] <= [Early Attrition Target], "#16847B", "#C45449")
+		displayFolder: 10 Executive Insights
+		lineageTag: 9b2fb3f5-1754-5c8a-99e6-9c2997742d3e
+
+	/// Signed historical delivery gap for the selected period.
+	measure 'Delivery Trend Detail' =
+			VAR Gap = [Hiring Variance]
+			RETURN IF(NOT ISBLANK(Gap), FORMAT(ABS(Gap), "#,0") &
+			    IF(Gap < 0, " starts below plan", IF(Gap > 0, " starts above plan", " start gap")) & " across selected months")
+		displayFolder: 10 Executive Insights
+		lineageTag: c04cedeb-f79a-581d-9fc4-53a60b3301bb
+
+	/// July due seats, risk exposure and pipeline estimate.
+	measure 'July Risk Detail' =
+			FORMAT([Upcoming Hiring Demand], "0") & " due  |  " &
+			FORMAT([At Risk Hiring Seats], "0") & " at risk  |  " &
+			FORMAT([Pipeline Expected Starts], "0") & " pipeline-based starts"
+		displayFolder: 10 Executive Insights
+		lineageTag: 636d5b13-0b5a-5faa-b443-4c71055b7f23
+
+	/// Closed cohort overall conversion and offer acceptance guidance.
+	measure 'Funnel Detail' =
+			IF(NOT ISBLANK([Total Applications]),
+			    FORMAT([Application to Acceptance %], "0.0%") & " application to acceptance  |  " &
+			    FORMAT([Offer Acceptance %], "0.0%") & " offer acceptance vs " & FORMAT([Offer Acceptance Target], "0%") & " target")
+		displayFolder: 10 Executive Insights
+		lineageTag: a5883e89-52e7-5161-8b42-9177fb5516e5
+
+	/// Scenario uplift and scope of the capacity metrics.
+	measure 'Capacity Planning Detail' =
+			FORMAT([Forecast Improvement], "+0;-0;0") &
+			    " estimated starts after reallocation  |  Team capacity across all units  |  Start estimates follow business unit"
+		displayFolder: 10 Executive Insights
+		lineageTag: 9746f7b9-59e8-523d-bbfa-f0eacdf1e7da
+
+	column 'Measure Anchor'
+		dataType: int64
+		isHidden
+		lineageTag: b52c490d-7fae-46a3-97cb-b9b0d90c9806
+		summarizeBy: none
+		sourceColumn: Measure Anchor
+
+	partition 'Talent Measures' = m
+		mode: import
+		source = #table(type table [#"Measure Anchor" = Int64.Type], {{0}})
+

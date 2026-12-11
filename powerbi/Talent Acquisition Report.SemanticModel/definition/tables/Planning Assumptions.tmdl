@@ -1,0 +1,76 @@
+/// One planning assumption per parameter and forecast period
+table 'Planning Assumptions'
+	isHidden
+	lineageTag: 251883eb-5175-5a6a-8f0c-acba47b4b82a
+
+	/// Parameter identifier
+	column assumption_name
+		dataType: string
+		isHidden
+		lineageTag: 13f9cf9e-96f9-578c-87ff-633046d4d4e4
+		summarizeBy: none
+		sourceColumn: assumption_name
+
+	/// First day of forecast month
+	column forecast_month
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: c5f1338f-e47f-560b-86a7-dd277155751a
+		summarizeBy: none
+		sourceColumn: forecast_month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Numeric value
+	column assumption_value
+		dataType: double
+		isHidden
+		lineageTag: d34fb94f-e20f-5269-810f-fa1352a03184
+		summarizeBy: none
+		sourceColumn: assumption_value
+
+	/// days, ratio, points, candidates_per_seat
+	column unit
+		dataType: string
+		isHidden
+		lineageTag: c22c9ad3-fffd-5197-b79e-7bd376b43123
+		summarizeBy: none
+		sourceColumn: unit
+
+	/// 2026-06-30
+	column known_as_of_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 2b403111-8a2f-5695-ab58-d3fd551d2e40
+		summarizeBy: none
+		sourceColumn: known_as_of_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Explanation of assumption
+	column rationale
+		dataType: string
+		isHidden
+		lineageTag: e90638c1-93c8-561b-abbc-d9ee4b54e850
+		summarizeBy: none
+		sourceColumn: rationale
+
+	/// illustrative, historically_calibrated
+	column assumption_type
+		dataType: string
+		isHidden
+		lineageTag: 726591ff-3150-5001-9766-bf592c765e8a
+		summarizeBy: none
+		sourceColumn: assumption_type
+
+	partition 'Planning Assumptions' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("facts/fct_planning_assumption.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"assumption_name", type text}, {"forecast_month", type date}, {"assumption_value", type number}, {"unit", type text}, {"known_as_of_date", type date}, {"rationale", type text}, {"assumption_type", type text}}, "en-US")
+				in
+				    Typed
+

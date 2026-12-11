@@ -1,0 +1,118 @@
+/// One row per calendar date from January 1, 2025 through December 31, 2026 Historical event date role.
+table 'Reporting Calendar'
+	lineageTag: 31724c83-4152-56b5-ba67-9caa208efebd
+	dataCategory: Time
+
+	/// Calendar date
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: 18ddcb07-7026-5188-91da-96c832f2ddea
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Calendar year
+	column Year
+		dataType: int64
+		lineageTag: 8f4cfe93-080a-5925-a620-aa4db426288c
+		summarizeBy: none
+		sourceColumn: year
+
+	/// Quarter 1–4
+	column quarter
+		dataType: int64
+		isHidden
+		lineageTag: 63c54c39-9f9b-5f0b-9d58-b3c8d4ba9319
+		summarizeBy: none
+		sourceColumn: quarter
+
+	/// Month 1–12
+	column month_number
+		dataType: int64
+		isHidden
+		lineageTag: 13a7c74b-55f9-56dd-8855-ba1351a9ac08
+		summarizeBy: none
+		sourceColumn: month_number
+
+	/// Month name
+	column Month
+		dataType: string
+		lineageTag: a20f2fd2-c257-5626-9afd-e272536bd6ad
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: month_number
+
+	/// YYYY-MM
+	column 'Year Month'
+		dataType: string
+		lineageTag: 7b0d1941-db3e-5480-8431-81fb221e6e59
+		summarizeBy: none
+		sourceColumn: year_month
+		sortByColumn: month_start
+
+	/// First day of month
+	column month_start
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 874dcceb-d21c-5e0e-ac37-6531e6d7ab44
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Last day of month
+	column month_end
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 1d4cc16a-bbff-542c-ae91-7fb18643b00c
+		summarizeBy: none
+		sourceColumn: month_end
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Monday=1 through Sunday=7
+	column day_of_week
+		dataType: int64
+		isHidden
+		lineageTag: 2dea812f-2661-58ad-91f4-39c6d05cf461
+		summarizeBy: none
+		sourceColumn: day_of_week
+
+	/// Weekend indicator
+	column is_weekend
+		dataType: int64
+		isHidden
+		lineageTag: cf7ce16a-ae90-5754-b6ec-74a8ea87129d
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+	/// Month-end indicator
+	column is_month_end
+		dataType: int64
+		isHidden
+		lineageTag: f84f86b8-09de-5ece-b2b9-eb7d356d21ef
+		summarizeBy: none
+		sourceColumn: is_month_end
+
+	/// Date is after June 30, 2026
+	column is_after_snapshot
+		dataType: int64
+		isHidden
+		lineageTag: cd717b4c-3dac-561e-963c-ccef2dc6f1ac
+		summarizeBy: none
+		sourceColumn: is_after_snapshot
+
+	partition 'Reporting Calendar' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("dimensions/dim_date.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"date", type date}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"month_number", Int64.Type}, {"month_name", type text}, {"year_month", type text}, {"month_start", type date}, {"month_end", type date}, {"day_of_week", Int64.Type}, {"is_weekend", Int64.Type}, {"is_month_end", Int64.Type}, {"is_after_snapshot", Int64.Type}}, "en-US")
+				in
+				    Typed
+

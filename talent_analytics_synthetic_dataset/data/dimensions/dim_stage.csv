@@ -1,0 +1,8 @@
+stage_id,stage_name,stage_order,stage_sla_days,is_late_stage
+applied,applied,1,5,0
+screened,screened,2,7,0
+interviewed,interviewed,3,7,0
+final_interview,final_interview,4,7,1
+offer_preparation,offer_preparation,5,5,1
+offer_extended,offer_extended,6,5,1
+offer_accepted,offer_accepted,7,0,0

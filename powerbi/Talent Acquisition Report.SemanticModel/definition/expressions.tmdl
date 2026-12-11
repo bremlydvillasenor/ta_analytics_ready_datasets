@@ -1,0 +1,20 @@
+/// Local root of the validated CSV release. Set this parameter after cloning.
+expression pDataRoot = "C:\Users\breml\Documents\ta_analytics_ready_datasets\talent_analytics_synthetic_dataset\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d729b21b-ba61-5c38-9afe-7d98cfb26c0d
+	queryGroup: 'Source settings'
+
+	annotation PBI_ResultType = Text
+
+/// UTF-8 CSV reader with normalized empty fields.
+expression ReadCsv =
+		(relativePath as text) as table =>
+		let
+		    Path = Text.TrimEnd(pDataRoot, {"/", Character.FromNumber(92)}) & "/" & relativePath,
+		    Raw = Csv.Document(File.Contents(Path), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+		    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+		    Normalized = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers))
+		in
+		    Normalized
+	lineageTag: 1684ae5a-551e-54f1-8963-ea4d31c6ab33
+	queryGroup: 'Source settings'
+

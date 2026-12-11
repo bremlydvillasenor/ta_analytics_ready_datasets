@@ -1,0 +1,17 @@
+scenario_id,workload_group_id,assigned_recruiter_id,scenario_as_of_date,forecast_month,scenario_description
+current_allocation,SAL-A,R01,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,SAL-A,R01,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6
+current_allocation,SAL-B,R01,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,SAL-B,R06,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6
+current_allocation,CS-A,R02,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,CS-A,R02,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6
+current_allocation,CS-B,R02,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,CS-B,R02,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6
+current_allocation,ENG-A,R03,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,ENG-A,R03,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6
+current_allocation,ENG-B,R04,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,ENG-B,R04,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6
+current_allocation,OPS-A,R05,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,OPS-A,R05,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6
+current_allocation,OPS-B,R05,2026-06-30,2026-07-01,Observed seat ownership on June 30
+balanced_allocation,OPS-B,R05,2026-06-30,2026-07-01,Hypothetical transfer of SAL-B from Recruiter 1 to Recruiter 6

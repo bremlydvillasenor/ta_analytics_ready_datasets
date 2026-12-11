@@ -1,0 +1,5 @@
+source_id,source_name,source_category,is_paid_source
+direct_sourcing,Direct sourcing,outbound,0
+employee_referral,Employee referral,referral,0
+job_boards,Job boards,inbound,1
+agency,Agency,agency,1

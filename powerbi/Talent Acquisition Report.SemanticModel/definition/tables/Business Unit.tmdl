@@ -1,0 +1,92 @@
+/// One current version per business unit. Historical facts use stable business unit IDs.
+table 'Business Unit'
+	lineageTag: 4ae690b3-4010-5509-9b12-5c1bd04019ea
+
+	/// Stable business unit identifier
+	column business_unit_id
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: bd28ed7b-b335-57fc-8da1-1d5de025a233
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// Sales, Customer Success, Engineering or Operations
+	column 'Business Unit'
+		dataType: string
+		lineageTag: 16745fad-4560-5995-9d7d-d73963fc8603
+		summarizeBy: none
+		sourceColumn: business_unit_name
+
+	/// Broader organizational function
+	column function_name
+		dataType: string
+		isHidden
+		lineageTag: be738c26-5126-5505-abdf-b5130e6ad1f4
+		summarizeBy: none
+		sourceColumn: function_name
+
+	/// Synthetic Finance cost center
+	column cost_center_code
+		dataType: string
+		isHidden
+		lineageTag: cd578fed-09c0-5454-90e5-f32d5d3afcdc
+		summarizeBy: none
+		sourceColumn: cost_center_code
+
+	/// Fictional leader identifier
+	column business_unit_leader
+		dataType: string
+		isHidden
+		lineageTag: f542187d-78bd-5c6a-91be-ecb30abeacc4
+		summarizeBy: none
+		sourceColumn: business_unit_leader
+
+	/// critical, high, standard
+	column hiring_priority
+		dataType: string
+		isHidden
+		lineageTag: 9d95f86c-bf6b-5132-acdf-b46a9a362ba5
+		summarizeBy: none
+		sourceColumn: hiring_priority
+
+	/// Unique business unit version key
+	column business_unit_version_id
+		dataType: string
+		isHidden
+		lineageTag: 8fa775ec-d9c0-54e0-a0cc-b3da60dc7794
+		summarizeBy: none
+		sourceColumn: business_unit_version_id
+
+	/// Inclusive start date
+	column effective_start_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 059eb86c-7097-5b70-8244-fdbfcc13efe3
+		summarizeBy: none
+		sourceColumn: effective_start_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Exclusive end date
+	column effective_end_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 41f00ed3-2c18-5059-b2f5-7a5e180c5381
+		summarizeBy: none
+		sourceColumn: effective_end_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'Business Unit' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("dimensions/dim_business_unit.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"business_unit_id", type text}, {"business_unit_name", type text}, {"function_name", type text}, {"cost_center_code", type text}, {"business_unit_leader", type text}, {"hiring_priority", type text}, {"business_unit_version_id", type text}, {"effective_start_date", type date}, {"effective_end_date", type date}}, "en-US"),
+				    Current = Table.SelectRows(Typed, each [effective_end_date] = null)
+				in
+				    Current
+

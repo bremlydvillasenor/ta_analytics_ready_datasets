@@ -1,0 +1,332 @@
+{
+  "dataset": "talent_analytics_synthetic_dataset",
+  "synthetic": true,
+  "seed": 42,
+  "as_of_date": "2026-06-30",
+  "analytical_table_count": 33,
+  "analytical_row_count": 44505,
+  "validation": {
+    "status": "PASS",
+    "tests_passed": 1593,
+    "tests_failed": 0,
+    "reconciliation_checks": 302,
+    "joins_audited": 68,
+    "orphan_rows": 0,
+    "join_fanout_rows": 0,
+    "report": "validation/validation_report.csv",
+    "reconciliation_report": "validation/reconciliation_summary.csv",
+    "join_audit": "validation/join_audit.csv"
+  },
+  "reproduction": {
+    "all_analytical_csvs_match": true,
+    "matched_analytical_csvs": 33,
+    "independent_validator_exit_code": 0
+  },
+  "files": [
+    {
+      "file_name": "config/generation_config.json",
+      "row_count": null,
+      "sha256": "47fa8b793b0056a794e63fa68196e1c8aa6dcc48107612b8bc06ca92e4a608e5"
+    },
+    {
+      "file_name": "config/quotas.json",
+      "row_count": null,
+      "sha256": "ce9d7d7d52dd62bd1c72069e4de13b89d6121354ba8dfc065c6cae505e0fd52b"
+    },
+    {
+      "file_name": "config/schema_contract.json",
+      "row_count": null,
+      "sha256": "f4e42304eb6437dda01952984b6a1a48095595761ccdb82c3da525f306fa405e"
+    },
+    {
+      "file_name": "data/dimensions/dim_business_unit.csv",
+      "row_count": 5,
+      "sha256": "133904a9b7c0ba36d79f46a7142315e2d610c22c8859d82bff3c3fc541f43ddc"
+    },
+    {
+      "file_name": "data/dimensions/dim_candidate.csv",
+      "row_count": 4416,
+      "sha256": "43973934991682166b39117bf34639d509ebd93414382e503b95ab2f974822a2"
+    },
+    {
+      "file_name": "data/dimensions/dim_date.csv",
+      "row_count": 730,
+      "sha256": "8025df80fcceb3c07cd28d6866812a5dac2e41313bb1d78b43a254a9a84f1fee"
+    },
+    {
+      "file_name": "data/dimensions/dim_location.csv",
+      "row_count": 3,
+      "sha256": "348884151dc30bd90b820d10a7a4a1f37cb300813ef0d288bab4095b50034f0a"
+    },
+    {
+      "file_name": "data/dimensions/dim_recruiter.csv",
+      "row_count": 6,
+      "sha256": "9c1613a669a82955557144d2fba7133f8807558b78e6d32047114ebf567becf8"
+    },
+    {
+      "file_name": "data/dimensions/dim_recruiter_skill.csv",
+      "row_count": 24,
+      "sha256": "d5ebf6a128b3090cce8a9d0981fb7b0099cadcdd0e51c5fbad53e541e1aeff9e"
+    },
+    {
+      "file_name": "data/dimensions/dim_role.csv",
+      "row_count": 11,
+      "sha256": "bbe81e36c4ba411596443dcf60666ebd8b5fc02e3b3322ebe9465872462a7d00"
+    },
+    {
+      "file_name": "data/dimensions/dim_source.csv",
+      "row_count": 4,
+      "sha256": "840d4179a1776c03ec88dac022b4073bf3855f0e33d6031f0ee5767957bfa149"
+    },
+    {
+      "file_name": "data/dimensions/dim_stage.csv",
+      "row_count": 7,
+      "sha256": "53915452f4997ccbd1276563e5b24e5dd12581dac38e91ab08a7832f533a63dd"
+    },
+    {
+      "file_name": "data/dimensions/dim_workload_group.csv",
+      "row_count": 8,
+      "sha256": "f110b580028840ffb0db11956cbe702b3ac98f53cb3661fb871995e5de1d1241"
+    },
+    {
+      "file_name": "data/facts/fct_application.csv",
+      "row_count": 4710,
+      "sha256": "4e04f78a8cab1bd51ba5bf5f788ca4e3c40fca2d1ed9cd1ae034f8197f303a8c"
+    },
+    {
+      "file_name": "data/facts/fct_application_stage_event.csv",
+      "row_count": 10326,
+      "sha256": "4534399514cfa9c5d3b69a3a674cbbd1964ca99affc08f8f33fffbe835f7f4f4"
+    },
+    {
+      "file_name": "data/facts/fct_employment.csv",
+      "row_count": 450,
+      "sha256": "213ce5328827b22879acc33b4b63956801104d96cf902e5fbee163e561fa927d"
+    },
+    {
+      "file_name": "data/facts/fct_future_forecast_input.csv",
+      "row_count": 20,
+      "sha256": "c6f3a91292a69c3098e4bee7d98225d0a5bf1094258f515124bcfaa96baa792c"
+    },
+    {
+      "file_name": "data/facts/fct_hiring_plan.csv",
+      "row_count": 742,
+      "sha256": "3338c16a9e8bf87cedeaa92e7afebbb6da8bd67def5de77197881be7107873ea"
+    },
+    {
+      "file_name": "data/facts/fct_hiring_seat.csv",
+      "row_count": 742,
+      "sha256": "c40490e6103855244e748410af3beff5eb9789d50ad825fd7e978029ddf44bfe"
+    },
+    {
+      "file_name": "data/facts/fct_interview.csv",
+      "row_count": 2977,
+      "sha256": "b507db575b541020699e93464274d04c5cf29b593c77b949551c4d418e5a284b"
+    },
+    {
+      "file_name": "data/facts/fct_offer.csv",
+      "row_count": 656,
+      "sha256": "4f40654c35c4ab584c224d4c0dfce23000985a79953fb4aac2f2752d7dbaf3a6"
+    },
+    {
+      "file_name": "data/facts/fct_planning_assumption.csv",
+      "row_count": 9,
+      "sha256": "226cbbfadb49847724434d14818bec7225a254041c3fcf8a1188efad436c9d7f"
+    },
+    {
+      "file_name": "data/facts/fct_recruiter_assignment.csv",
+      "row_count": 720,
+      "sha256": "c53e88d9a66b2de1836ff40295ef429d7eb84ecd9f6e16d04ca9b9d5a4507cce"
+    },
+    {
+      "file_name": "data/facts/fct_recruiter_capacity.csv",
+      "row_count": 144,
+      "sha256": "43eff296851e9d153c403c8941181b04b41a8af9bfb382ef32ce8435e6ccfc41"
+    },
+    {
+      "file_name": "data/facts/fct_requisition.csv",
+      "row_count": 458,
+      "sha256": "a8ca7d2345a21e4f300f25c62ce5156b5b37a72f9efd827a67136eacaea563e1"
+    },
+    {
+      "file_name": "data/facts/fct_scenario_allocation.csv",
+      "row_count": 16,
+      "sha256": "17a88b37f536080ff991e9a86418ebf1d52ca65170840344ec2f3ca0f3ae161b"
+    },
+    {
+      "file_name": "data/facts/fct_seat_status_event.csv",
+      "row_count": 2355,
+      "sha256": "f36c0555d39ea621609d654ac74cf94bf7f25a53852d1a9fa9e4ab9c40d4b329"
+    },
+    {
+      "file_name": "data/marts/mart_capacity_workload_group.csv",
+      "row_count": 8,
+      "sha256": "03f48e0e434dd2ae22d326e54fd23ee6a0537ca25e65e0a24f6083cfaa5f65d3"
+    },
+    {
+      "file_name": "data/marts/mart_funnel_cohort_monthly.csv",
+      "row_count": 568,
+      "sha256": "5b4b1147f6bbea7614020feb547a029b0c69a508f36b65b7f8228f480f603319"
+    },
+    {
+      "file_name": "data/marts/mart_hiring_delivery_monthly.csv",
+      "row_count": 96,
+      "sha256": "d1f1e84fed3981ad503be63c724584737e74b22677c9bdd0bd1dc0c5463eaaf7"
+    },
+    {
+      "file_name": "data/marts/mart_hiring_forecast_monthly.csv",
+      "row_count": 28,
+      "sha256": "71c744a81daa7c65c6d1538119dabbc77bd79e6cf351f8c11682ca08551295f7"
+    },
+    {
+      "file_name": "data/marts/mart_pipeline_snapshot.csv",
+      "row_count": 186,
+      "sha256": "f6b776136fdd7ec875c7c4c4dac21c78f3d777742b4bdddcd86e7b17bd7f1a36"
+    },
+    {
+      "file_name": "data/marts/mart_recruiter_capacity_scenario.csv",
+      "row_count": 12,
+      "sha256": "368956f6933c9e86f38605174020f60deb15def47071303a94540449e84a7652"
+    },
+    {
+      "file_name": "data/marts/mart_recruiter_daily_workload.csv",
+      "row_count": 13104,
+      "sha256": "3127361db76bad045bf7b1efc3c79bda085e62f94d0839fd871dfcb97a140757"
+    },
+    {
+      "file_name": "data/marts/mart_seat_snapshot.csv",
+      "row_count": 742,
+      "sha256": "745fee9d3e40393dcd92ce5300fba4e9bae23ba2ed0bb50b42de1b6d1f64c1b7"
+    },
+    {
+      "file_name": "data/marts/mart_source_quality_monthly.csv",
+      "row_count": 222,
+      "sha256": "2a7f8d4e63b34c38c69da982e700fe6b0894c7076e3e38971270a4abd913510f"
+    },
+    {
+      "file_name": "documentation/completion_report.md",
+      "row_count": null,
+      "sha256": "58dcfcdc261d6f43b2de5d3afc585f9132e100ea1982517cb289f91dfdd594ae"
+    },
+    {
+      "file_name": "documentation/data_dictionary.csv",
+      "row_count": 337,
+      "sha256": "0eed3fbc5d4e137b8ddf06d3f9b6565b4e25042b5f2c3aae0dbcf5b3678150a6"
+    },
+    {
+      "file_name": "documentation/data_stories.md",
+      "row_count": null,
+      "sha256": "31f74c3a3a3e8c6f1ff2efb8533c96cb062dceddc576e3f5f3c978533b48844c"
+    },
+    {
+      "file_name": "documentation/excel_model_mapping.md",
+      "row_count": null,
+      "sha256": "117b0009ced9585b55b77dcbd26e2f137c9565bfb0a6b01eef08ac3dbdd9ada2"
+    },
+    {
+      "file_name": "documentation/metric_definitions.csv",
+      "row_count": 38,
+      "sha256": "bc5ff28b545c58eb9c120c0baac1bfee4f4665c0538c170b1c6dab1ac45913ac"
+    },
+    {
+      "file_name": "documentation/power_bi_mapping.md",
+      "row_count": null,
+      "sha256": "dd9af10b76ceb6723bf8c6afad556dd3ad7152a8ce0f65e7d6adadbef924bd28"
+    },
+    {
+      "file_name": "documentation/README.md",
+      "row_count": null,
+      "sha256": "021065f572c996ced25b0bafcb76e32129039ccf57e045e47d2e6f55a7d42a6d"
+    },
+    {
+      "file_name": "documentation/table_relationships.csv",
+      "row_count": 116,
+      "sha256": "05d440869aedb3a54ae0f575c4b6eda38125c55214c51c93865216c29c2d1cd6"
+    },
+    {
+      "file_name": "scripts/active.py",
+      "row_count": null,
+      "sha256": "8673aff559efbfdcd76e02d9c1a78d39b033021b29f05e52d1659c27e5cdff87"
+    },
+    {
+      "file_name": "scripts/audit_integrity.py",
+      "row_count": null,
+      "sha256": "66653c00531d5b0f07e0151d3bdbdd2e155720654f50c9c0de43f105aab440d0"
+    },
+    {
+      "file_name": "scripts/audit_marts.py",
+      "row_count": null,
+      "sha256": "9be372c909b3dc8913aba6e61892b8151e0bbba61605d7a55a9542231a2836ee"
+    },
+    {
+      "file_name": "scripts/audit_reconciliation.py",
+      "row_count": null,
+      "sha256": "1f2f9b6dc2da11d05295bb69dfbb7cb0da8660d4e6c427bfbfa1db97ebded04e"
+    },
+    {
+      "file_name": "scripts/audit_schema.json",
+      "row_count": null,
+      "sha256": "290d127e46e69237358bd7749bb214bf54dcaed72332a3a3bd8f3f6f118df233"
+    },
+    {
+      "file_name": "scripts/delivery_marts.py",
+      "row_count": null,
+      "sha256": "07fbe1834f6760b033a2689fdcd8a4e859602b751742be422051718a48c8c1d4"
+    },
+    {
+      "file_name": "scripts/future.py",
+      "row_count": null,
+      "sha256": "731190d903ce3c6d0830f76f589a3c333c754ff38fe1f941a2b5208c39a1ad99"
+    },
+    {
+      "file_name": "scripts/generate_synthetic_data.py",
+      "row_count": null,
+      "sha256": "e7de3688ea2645557c31161d197444ff150cda81e55c5f088ceff2a72e7c476e"
+    },
+    {
+      "file_name": "scripts/historical.py",
+      "row_count": null,
+      "sha256": "9bba2ca5358c3623d9f899755e1d844103d63dfb996eccdd2610dcbcb2f544a1"
+    },
+    {
+      "file_name": "scripts/operations_marts.py",
+      "row_count": null,
+      "sha256": "d2afc36de1b1cc08a6fb0d3d3be94496d8826bea1882a422c106826ac70d9ed4"
+    },
+    {
+      "file_name": "scripts/reference_dimensions.py",
+      "row_count": null,
+      "sha256": "8eff014f04171497eb989ea07bcaddc08d840ede368eef151a7b3374e93c3ff8"
+    },
+    {
+      "file_name": "scripts/requirements.txt",
+      "row_count": null,
+      "sha256": "fb3b5092b66d5a2fb0954998114e6704b4ce7494037edddca08026dc4ccc8492"
+    },
+    {
+      "file_name": "scripts/validate_data.py",
+      "row_count": null,
+      "sha256": "9d9168b7a5e24f28c42a30803c27db7c8b35ee4e61fca0c2aac17670a6ffd451"
+    },
+    {
+      "file_name": "validation/generation_manifest.json",
+      "row_count": null,
+      "sha256": null
+    },
+    {
+      "file_name": "validation/join_audit.csv",
+      "row_count": 68,
+      "sha256": "597ece250874d751fe2a01c2649b57b1012c3d5a1fa92f185cd390bd1d8129c2"
+    },
+    {
+      "file_name": "validation/reconciliation_summary.csv",
+      "row_count": 302,
+      "sha256": "b6ddba75804936ef54e59e78fc91b3bc38165991bf7fb81f8309db7d611b073c"
+    },
+    {
+      "file_name": "validation/validation_report.csv",
+      "row_count": 1593,
+      "sha256": "99f758db6f3ed73e58ea67105c33cda2cad67c02b75f595021b62c89bd9172f1"
+    }
+  ]
+}

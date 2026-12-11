@@ -1,0 +1,4 @@
+location_id,location_name,country,region,work_arrangement
+LOC-01,Alder Campus,United States,Central,hybrid
+LOC-02,Juniper Center,United States,Eastern,onsite
+LOC-03,Remote United States,United States,Distributed,remote

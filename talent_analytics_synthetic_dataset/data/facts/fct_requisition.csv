@@ -1,0 +1,459 @@
+requisition_id,business_unit_id,role_id,location_id,requisition_title,planned_release_date,requested_date,approval_date,open_date,close_date,authorized_seat_count,requisition_status_as_of,priority,requisition_type,hiring_manager_id,closure_reason,as_of_date
+HIST-REQ-000001,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-01-02,2025-01-02,2025-01-02,2025-01-29,2,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000002,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-01-03,2025-01-04,2025-01-05,2025-01-27,1,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000003,SAL,SAL-AE,LOC-03,Account Executive,,2025-01-01,2025-01-05,2025-01-05,2025-01-31,3,closed_partial,high,replacement,HIST-MGR-SAL-AE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000004,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-01-02,2025-01-03,2025-01-03,2025-01-29,2,filled,standard,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000005,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-01-01,2025-01-03,2025-01-03,2025-01-31,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000006,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-01-04,2025-01-06,2025-01-08,2025-01-31,2,closed_partial,high,growth,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000007,ENG,ENG-SWE,LOC-02,Software Engineer,,2025-01-06,2025-01-07,2025-01-07,2025-01-31,3,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000008,ENG,ENG-SWE,LOC-03,Software Engineer,,2025-01-01,2025-01-01,2025-01-01,2025-01-22,2,closed_partial,critical,backfill,HIST-MGR-ENG-SWE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000009,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-01-08,2025-01-12,2025-01-14,2025-01-31,1,filled,standard,replacement,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000010,OPS,OPS-ANL,LOC-02,Operations Analyst,,2025-01-06,2025-01-09,2025-01-11,2025-01-28,2,closed_partial,standard,replacement,HIST-MGR-OPS-ANL,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000011,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-01-01,2025-01-02,2025-01-02,2025-01-31,1,filled,standard,replacement,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000012,SAL,SAL-AE,LOC-03,Account Executive,,2025-01-01,2025-01-01,2025-01-02,2025-02-28,1,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000013,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-01-01,2025-01-05,2025-01-05,2025-02-21,1,filled,standard,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000014,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-01-01,2025-01-02,2025-01-02,2025-02-27,2,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000015,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-01-01,2025-01-01,2025-01-01,2025-02-15,1,cancelled,high,backfill,HIST-MGR-SAL-MGR,demand_cancelled,2026-06-30
+HIST-REQ-000016,SAL,SAL-AE,LOC-02,Account Executive,,2025-01-04,2025-01-09,2025-01-10,2025-02-16,2,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000017,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-01-12,2025-01-16,2025-01-16,2025-02-27,1,cancelled,high,growth,HIST-MGR-SAL-MGR,demand_cancelled,2026-06-30
+HIST-REQ-000018,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-01-01,2025-01-03,2025-01-03,2025-02-20,1,filled,standard,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000019,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-01-27,2025-01-27,2025-01-29,2025-02-28,1,filled,high,backfill,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000020,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-01-05,2025-01-07,2025-01-09,2025-02-16,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000021,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-01-07,2025-01-09,2025-01-09,2025-02-19,1,filled,high,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000022,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-01-05,2025-01-05,2025-01-06,2025-02-19,2,closed_partial,high,replacement,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000023,ENG,ENG-QA,LOC-02,QA Engineer,,2025-01-02,2025-01-02,2025-01-02,2025-02-28,2,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000024,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-01-10,2025-01-16,2025-01-16,2025-02-28,3,closed_partial,critical,growth,HIST-MGR-ENG-SWE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000025,ENG,ENG-DE,LOC-02,Data Engineer,,2025-01-04,2025-01-04,2025-01-05,2025-02-17,1,filled,critical,replacement,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000026,OPS,OPS-ANL,LOC-01,Operations Analyst,,2025-01-16,2025-01-19,2025-01-19,2025-02-28,2,filled,standard,backfill,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000027,OPS,OPS-ANL,LOC-02,Operations Analyst,,2025-01-17,2025-01-21,2025-01-21,2025-02-28,1,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000028,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-01-11,2025-01-16,2025-01-17,2025-02-07,1,filled,standard,backfill,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000029,SAL,SAL-AE,LOC-03,Account Executive,,2025-01-14,2025-01-20,2025-01-22,2025-03-15,1,cancelled,high,replacement,HIST-MGR-SAL-AE,demand_cancelled,2026-06-30
+HIST-REQ-000030,SAL,SAL-AE,LOC-01,Account Executive,,2025-01-21,2025-01-27,2025-01-29,2025-03-28,1,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000031,SAL,SAL-AE,LOC-02,Account Executive,,2025-01-20,2025-01-20,2025-01-22,2025-03-12,1,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000032,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-01-26,2025-01-26,2025-01-26,2025-03-27,1,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000033,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-01-16,2025-01-21,2025-01-23,2025-03-03,1,filled,high,replacement,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000034,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2025-01-08,2025-01-14,2025-01-14,2025-03-11,1,filled,high,backfill,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000035,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2025-01-29,2025-01-29,2025-01-31,2025-03-28,1,filled,high,backfill,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000036,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-01-09,2025-01-12,2025-01-13,2025-03-02,1,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000037,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-01-25,2025-01-30,2025-02-01,2025-03-05,1,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000038,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-01-19,2025-01-20,2025-01-21,2025-03-01,1,filled,standard,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000039,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2025-01-19,2025-01-24,2025-01-26,2025-03-13,2,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000040,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-01-23,2025-01-26,2025-01-26,2025-03-24,3,closed_partial,high,growth,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000041,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-02-14,2025-02-14,2025-02-15,,1,on_hold,critical,growth,HIST-MGR-ENG-SWE,,2026-06-30
+HIST-REQ-000042,ENG,ENG-QA,LOC-02,QA Engineer,,2025-01-29,2025-01-31,2025-01-31,2025-03-31,2,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000043,ENG,ENG-DE,LOC-02,Data Engineer,,2025-01-04,2025-01-09,2025-01-10,2025-03-02,1,filled,standard,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000044,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-01-16,2025-01-18,2025-01-20,2025-03-31,3,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000045,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-03-04,2025-03-08,2025-03-10,2025-03-31,1,filled,standard,growth,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000046,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-02-07,2025-02-11,2025-02-11,2025-03-23,1,filled,standard,backfill,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000047,OPS,OPS-SUP,LOC-03,Support Specialist,,2025-02-12,2025-02-16,2025-02-17,2025-03-31,3,closed_partial,standard,growth,HIST-MGR-OPS-SUP,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000048,SAL,SAL-AE,LOC-02,Account Executive,,2025-02-19,2025-02-22,2025-02-24,,2,on_hold,high,replacement,HIST-MGR-SAL-AE,,2026-06-30
+HIST-REQ-000049,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2025-03-04,2025-03-07,2025-03-07,2025-04-07,1,filled,standard,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000050,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-01-24,2025-01-30,2025-01-30,,2,on_hold,high,backfill,HIST-MGR-SAL-MGR,,2026-06-30
+HIST-REQ-000051,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-02-15,2025-02-20,2025-02-22,2025-04-20,2,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000052,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-02-24,2025-03-01,2025-03-02,2025-04-29,2,filled,high,replacement,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000053,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-02-11,2025-02-17,2025-02-19,2025-04-15,1,cancelled,high,growth,HIST-MGR-CS-MGR,demand_cancelled,2026-06-30
+HIST-REQ-000054,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-02-23,2025-03-01,2025-03-03,2025-04-19,3,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000055,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-03-06,2025-03-06,2025-03-06,2025-04-15,1,filled,high,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000056,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-03-17,2025-03-17,2025-03-19,2025-04-25,2,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000057,ENG,ENG-DE,LOC-01,Data Engineer,,2025-02-23,2025-02-23,2025-02-25,2025-04-26,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000058,ENG,ENG-SWE,LOC-03,Software Engineer,,2025-02-14,2025-02-18,2025-02-20,2025-04-28,3,filled,critical,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000059,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-03-04,2025-03-10,2025-03-10,2025-04-29,1,filled,critical,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000060,ENG,ENG-SWE,LOC-03,Software Engineer,,2025-02-03,2025-02-05,2025-02-05,2025-04-23,2,closed_partial,critical,backfill,HIST-MGR-ENG-SWE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000061,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-02-27,2025-03-05,2025-03-05,2025-04-24,2,filled,standard,growth,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000062,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-01-28,2025-01-29,2025-01-30,,1,on_hold,standard,backfill,HIST-MGR-OPS-SUP,,2026-06-30
+HIST-REQ-000063,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2025-03-25,2025-03-30,2025-04-01,2025-04-30,1,filled,standard,replacement,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000064,OPS,OPS-SUP,LOC-02,Support Specialist,,2025-03-30,2025-04-01,2025-04-01,2025-04-20,1,filled,standard,replacement,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000065,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-03-29,2025-03-29,2025-03-29,2025-05-31,3,filled,high,backfill,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000066,SAL,SAL-AE,LOC-01,Account Executive,,2025-04-04,2025-04-10,2025-04-11,2025-05-28,1,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000067,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-03-28,2025-04-03,2025-04-03,2025-05-13,2,filled,high,backfill,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000068,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-04-13,2025-04-19,2025-04-19,2025-05-21,1,cancelled,high,growth,HIST-MGR-SAL-MGR,demand_cancelled,2026-06-30
+HIST-REQ-000069,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-03-30,2025-04-01,2025-04-02,2025-05-30,3,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000070,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-03-28,2025-03-30,2025-03-31,2025-05-17,3,closed_partial,high,growth,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000071,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-03-28,2025-04-01,2025-04-02,2025-05-26,3,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000072,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-04-01,2025-04-05,2025-04-07,2025-05-26,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000073,ENG,ENG-QA,LOC-03,QA Engineer,,2025-03-11,2025-03-15,2025-03-17,2025-05-22,1,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000074,ENG,ENG-SWE,LOC-02,Software Engineer,,2025-03-27,2025-04-01,2025-04-03,2025-05-31,3,filled,standard,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000075,ENG,ENG-QA,LOC-01,QA Engineer,,2025-02-15,2025-02-20,2025-02-21,2025-05-04,1,filled,standard,backfill,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000076,ENG,ENG-DE,LOC-01,Data Engineer,,2025-04-02,2025-04-03,2025-04-04,2025-05-27,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000077,ENG,ENG-QA,LOC-03,QA Engineer,,2025-03-07,2025-03-12,2025-03-12,,2,on_hold,critical,growth,HIST-MGR-ENG-QA,,2026-06-30
+HIST-REQ-000078,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-03-30,2025-04-04,2025-04-06,2025-05-05,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000079,OPS,OPS-ANL,LOC-03,Operations Analyst,,2025-04-28,2025-04-28,2025-04-30,2025-05-25,1,filled,standard,backfill,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000080,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2025-04-16,2025-04-20,2025-04-20,2025-05-25,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000081,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-05-03,2025-05-09,2025-05-09,2025-05-31,1,filled,standard,replacement,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000082,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-04-03,2025-04-06,2025-04-06,2025-05-19,2,closed_partial,standard,replacement,HIST-MGR-OPS-ASSOC,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000083,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-04-25,2025-04-30,2025-04-30,2025-06-23,1,filled,high,backfill,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000084,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-04-03,2025-04-08,2025-04-10,2025-06-12,2,filled,high,backfill,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000085,SAL,SAL-AE,LOC-03,Account Executive,,2025-05-09,2025-05-11,2025-05-13,2025-06-25,2,closed_partial,high,growth,HIST-MGR-SAL-AE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000086,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2025-04-21,2025-04-21,2025-04-21,2025-06-09,1,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000087,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-04-30,2025-05-03,2025-05-05,2025-06-25,2,closed_partial,high,growth,HIST-MGR-SAL-SDR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000088,SAL,SAL-AE,LOC-03,Account Executive,,2025-04-14,2025-04-19,2025-04-21,2025-06-22,2,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000089,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-04-22,2025-04-27,2025-04-27,2025-06-21,3,closed_partial,high,replacement,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000090,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-04-22,2025-04-23,2025-04-25,2025-06-05,1,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000091,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2025-05-10,2025-05-10,2025-05-10,2025-06-29,2,filled,standard,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000092,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-04-03,2025-04-06,2025-04-07,2025-06-01,1,filled,high,backfill,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000093,ENG,ENG-DE,LOC-02,Data Engineer,,2025-05-09,2025-05-13,2025-05-14,2025-06-30,1,filled,critical,replacement,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000094,ENG,ENG-QA,LOC-03,QA Engineer,,2025-04-13,2025-04-17,2025-04-18,2025-06-18,1,cancelled,critical,replacement,HIST-MGR-ENG-QA,demand_cancelled,2026-06-30
+HIST-REQ-000095,ENG,ENG-QA,LOC-01,QA Engineer,,2025-04-12,2025-04-17,2025-04-17,2025-06-20,2,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000096,ENG,ENG-SWE,LOC-02,Software Engineer,,2025-04-16,2025-04-21,2025-04-23,2025-06-14,1,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000097,ENG,ENG-DE,LOC-02,Data Engineer,,2025-03-31,2025-04-04,2025-04-05,2025-06-14,2,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000098,ENG,ENG-DE,LOC-01,Data Engineer,,2025-03-24,2025-03-25,2025-03-26,2025-06-08,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000099,OPS,OPS-ANL,LOC-03,Operations Analyst,,2025-05-22,2025-05-25,2025-05-25,2025-06-28,1,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000100,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-05-04,2025-05-05,2025-05-07,2025-06-15,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000101,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-05-03,2025-05-08,2025-05-09,2025-06-24,2,filled,standard,backfill,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000102,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-05-11,2025-05-15,2025-05-17,2025-06-26,1,cancelled,standard,replacement,HIST-MGR-OPS-SUP,demand_cancelled,2026-06-30
+HIST-REQ-000103,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-05-13,2025-05-19,2025-05-19,2025-07-16,2,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000104,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-06-04,2025-06-05,2025-06-05,2025-07-13,2,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000105,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-05-22,2025-05-24,2025-05-26,2025-07-31,3,closed_partial,high,growth,HIST-MGR-SAL-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000106,SAL,SAL-AE,LOC-01,Account Executive,,2025-05-24,2025-05-28,2025-05-29,2025-07-09,1,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000107,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-05-22,2025-05-26,2025-05-28,2025-07-14,3,filled,high,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000108,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-05-15,2025-05-19,2025-05-19,,1,on_hold,high,growth,HIST-MGR-CS-MGR,,2026-06-30
+HIST-REQ-000109,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-06-02,2025-06-04,2025-06-04,2025-07-11,1,filled,high,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000110,CS,CS-MGR,LOC-01,Customer Success Manager,,2025-06-01,2025-06-01,2025-06-02,2025-07-01,1,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000111,ENG,ENG-DE,LOC-01,Data Engineer,,2025-06-05,2025-06-10,2025-06-11,2025-07-27,1,cancelled,critical,backfill,HIST-MGR-ENG-DE,demand_cancelled,2026-06-30
+HIST-REQ-000112,ENG,ENG-DE,LOC-01,Data Engineer,,2025-05-07,2025-05-12,2025-05-14,2025-07-13,2,filled,critical,backfill,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000113,ENG,ENG-QA,LOC-02,QA Engineer,,2025-05-07,2025-05-12,2025-05-13,2025-07-24,3,filled,critical,backfill,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000114,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-05-21,2025-05-25,2025-05-26,2025-07-10,1,filled,critical,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000115,OPS,OPS-SUP,LOC-02,Support Specialist,,2025-06-04,2025-06-08,2025-06-10,2025-07-18,3,filled,standard,replacement,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000116,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2025-06-15,2025-06-16,2025-06-17,2025-07-31,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000117,SAL,SAL-AE,LOC-02,Account Executive,,2025-06-24,2025-06-30,2025-06-30,2025-08-08,2,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000118,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2025-07-04,2025-07-05,2025-07-05,2025-08-29,3,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000119,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-07-15,2025-07-21,2025-07-22,2025-08-17,1,cancelled,high,growth,HIST-MGR-SAL-MGR,demand_cancelled,2026-06-30
+HIST-REQ-000120,SAL,SAL-AE,LOC-03,Account Executive,,2025-06-14,2025-06-20,2025-06-22,2025-08-14,1,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000121,SAL,SAL-AE,LOC-02,Account Executive,,2025-06-16,2025-06-21,2025-06-23,2025-08-01,1,filled,standard,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000122,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-06-18,2025-06-22,2025-06-22,2025-08-12,1,filled,high,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000123,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-06-30,2025-07-02,2025-07-03,2025-08-24,2,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000124,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-07-15,2025-07-17,2025-07-17,2025-08-20,2,closed_partial,high,growth,HIST-MGR-CS-SPEC,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000125,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-06-18,2025-06-23,2025-06-23,2025-08-07,1,filled,standard,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000126,ENG,ENG-SWE,LOC-02,Software Engineer,,2025-07-05,2025-07-11,2025-07-11,2025-08-20,1,cancelled,critical,growth,HIST-MGR-ENG-SWE,demand_cancelled,2026-06-30
+HIST-REQ-000127,ENG,ENG-QA,LOC-03,QA Engineer,,2025-06-18,2025-06-18,2025-06-19,2025-08-20,2,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000128,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-07-01,2025-07-01,2025-07-01,2025-08-31,2,filled,critical,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000129,ENG,ENG-DE,LOC-01,Data Engineer,,2025-06-12,2025-06-17,2025-06-18,2025-08-12,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000130,ENG,ENG-QA,LOC-01,QA Engineer,,2025-05-18,2025-05-23,2025-05-24,2025-08-01,1,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000131,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-07-07,2025-07-12,2025-07-13,2025-08-12,1,filled,standard,replacement,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000132,OPS,OPS-ANL,LOC-01,Operations Analyst,,2025-07-16,2025-07-18,2025-07-18,2025-08-21,2,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000133,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2025-06-17,2025-06-22,2025-06-23,2025-08-10,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000134,OPS,OPS-SUP,LOC-03,Support Specialist,,2025-07-06,2025-07-08,2025-07-08,2025-08-15,1,cancelled,standard,growth,HIST-MGR-OPS-SUP,demand_cancelled,2026-06-30
+HIST-REQ-000135,SAL,SAL-AE,LOC-03,Account Executive,,2025-07-13,2025-07-14,2025-07-15,2025-09-21,1,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000136,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-07-26,2025-07-29,2025-07-30,2025-09-29,2,filled,standard,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000137,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-07-11,2025-07-14,2025-07-15,,2,on_hold,high,replacement,HIST-MGR-SAL-MGR,,2026-06-30
+HIST-REQ-000138,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2025-07-26,2025-08-01,2025-08-03,2025-09-22,1,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000139,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2025-07-13,2025-07-17,2025-07-18,2025-09-09,1,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000140,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-07-15,2025-07-20,2025-07-20,2025-09-28,3,filled,standard,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000141,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-07-06,2025-07-07,2025-07-07,,1,on_hold,high,backfill,HIST-MGR-SAL-SDR,,2026-06-30
+HIST-REQ-000142,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-07-23,2025-07-24,2025-07-26,2025-09-12,1,filled,high,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000143,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-08-17,2025-08-17,2025-08-19,,1,on_hold,high,growth,HIST-MGR-CS-SPEC,,2026-06-30
+HIST-REQ-000144,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2025-08-19,2025-08-20,2025-08-21,2025-09-24,1,filled,standard,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000145,CS,CS-MGR,LOC-01,Customer Success Manager,,2025-08-09,2025-08-09,2025-08-10,2025-09-11,2,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000146,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-08-05,2025-08-09,2025-08-09,2025-09-30,2,filled,standard,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000147,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-07-29,2025-08-01,2025-08-01,2025-09-12,1,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000148,ENG,ENG-QA,LOC-01,QA Engineer,,2025-07-14,2025-07-18,2025-07-18,2025-09-28,3,closed_partial,critical,growth,HIST-MGR-ENG-QA,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000149,ENG,ENG-QA,LOC-03,QA Engineer,,2025-08-11,2025-08-12,2025-08-13,2025-09-22,1,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000150,ENG,ENG-DE,LOC-03,Data Engineer,,2025-07-08,2025-07-11,2025-07-12,2025-09-19,2,filled,critical,replacement,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000151,ENG,ENG-QA,LOC-03,QA Engineer,,2025-07-14,2025-07-17,2025-07-18,2025-09-12,1,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000152,ENG,ENG-SWE,LOC-03,Software Engineer,,2025-06-21,2025-06-25,2025-06-26,2025-09-08,1,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000153,OPS,OPS-SUP,LOC-02,Support Specialist,,2025-08-14,2025-08-19,2025-08-19,2025-09-18,1,filled,standard,replacement,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000154,OPS,OPS-ANL,LOC-03,Operations Analyst,,2025-07-24,2025-07-28,2025-07-29,2025-09-01,1,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000155,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2025-08-08,2025-08-10,2025-08-12,2025-09-27,3,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000156,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2025-09-15,2025-09-20,2025-09-20,2025-10-31,1,filled,high,replacement,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000157,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-09-05,2025-09-07,2025-09-08,,1,on_hold,high,replacement,HIST-MGR-SAL-MGR,,2026-06-30
+HIST-REQ-000158,SAL,SAL-AE,LOC-01,Account Executive,,2025-08-26,2025-08-26,2025-08-28,2025-10-06,1,filled,standard,backfill,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000159,SAL,SAL-AE,LOC-01,Account Executive,,2025-08-07,2025-08-07,2025-08-07,2025-10-05,1,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000160,SAL,SAL-AE,LOC-02,Account Executive,,2025-09-02,2025-09-02,2025-09-02,2025-10-31,2,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000161,SAL,SAL-AE,LOC-01,Account Executive,,2025-09-03,2025-09-04,2025-09-04,2025-10-31,2,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000162,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2025-08-02,2025-08-08,2025-08-08,2025-10-14,1,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000163,SAL,SAL-AE,LOC-02,Account Executive,,2025-09-23,2025-09-23,2025-09-24,2025-10-16,1,cancelled,standard,replacement,HIST-MGR-SAL-AE,demand_cancelled,2026-06-30
+HIST-REQ-000164,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-08-13,2025-08-14,2025-08-16,2025-10-20,1,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000165,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-07-25,2025-07-27,2025-07-27,2025-10-03,1,filled,standard,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000166,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-08-24,2025-08-24,2025-08-24,2025-10-22,2,closed_partial,high,replacement,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000167,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-09-12,2025-09-15,2025-09-15,2025-10-23,1,filled,high,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000168,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-09-14,2025-09-17,2025-09-17,2025-10-31,1,filled,standard,backfill,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000169,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2025-08-31,2025-09-05,2025-09-07,2025-10-24,2,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000170,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-09-02,2025-09-02,2025-09-03,2025-10-25,2,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000171,ENG,ENG-QA,LOC-02,QA Engineer,,2025-08-04,2025-08-04,2025-08-04,2025-10-10,2,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000172,ENG,ENG-QA,LOC-01,QA Engineer,,2025-08-09,2025-08-10,2025-08-11,2025-10-13,1,filled,critical,backfill,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000173,ENG,ENG-DE,LOC-01,Data Engineer,,2025-07-16,2025-07-18,2025-07-18,2025-10-01,1,filled,standard,backfill,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000174,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-08-08,2025-08-14,2025-08-16,2025-10-24,2,filled,standard,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000175,ENG,ENG-QA,LOC-03,QA Engineer,,2025-08-06,2025-08-12,2025-08-12,2025-10-15,2,closed_partial,critical,growth,HIST-MGR-ENG-QA,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000176,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2025-09-01,2025-09-01,2025-09-01,2025-10-01,1,filled,standard,replacement,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000177,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2025-09-21,2025-09-23,2025-09-23,2025-10-28,2,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000178,OPS,OPS-ANL,LOC-03,Operations Analyst,,2025-07-21,2025-07-25,2025-07-26,2025-10-21,1,cancelled,standard,growth,HIST-MGR-OPS-ANL,demand_cancelled,2026-06-30
+HIST-REQ-000179,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-09-27,2025-10-03,2025-10-04,2025-10-28,1,filled,standard,backfill,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000180,OPS,OPS-ANL,LOC-01,Operations Analyst,,2025-09-08,2025-09-12,2025-09-14,2025-10-14,1,filled,standard,replacement,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000181,SAL,SAL-AE,LOC-01,Account Executive,,2025-09-28,2025-09-28,2025-09-30,2025-11-23,2,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000182,SAL,SAL-AE,LOC-02,Account Executive,,2025-10-14,2025-10-19,2025-10-20,2025-11-27,2,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000183,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2025-09-11,2025-09-16,2025-09-17,2025-11-13,1,filled,standard,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000184,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-10-10,2025-10-15,2025-10-15,2025-11-28,2,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000185,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-09-28,2025-09-29,2025-09-30,2025-11-29,3,closed_partial,high,backfill,HIST-MGR-SAL-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000186,SAL,SAL-AE,LOC-01,Account Executive,,2025-10-07,2025-10-07,2025-10-09,2025-11-30,1,filled,high,backfill,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000187,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2025-10-01,2025-10-06,2025-10-06,2025-11-25,3,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000188,CS,CS-MGR,LOC-01,Customer Success Manager,,2025-10-12,2025-10-13,2025-10-14,2025-11-30,2,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000189,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-09-27,2025-10-03,2025-10-04,2025-11-27,3,closed_partial,high,replacement,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000190,ENG,ENG-DE,LOC-02,Data Engineer,,2025-10-15,2025-10-21,2025-10-22,2025-11-26,1,cancelled,critical,growth,HIST-MGR-ENG-DE,demand_cancelled,2026-06-30
+HIST-REQ-000191,ENG,ENG-QA,LOC-03,QA Engineer,,2025-09-12,2025-09-18,2025-09-20,2025-11-30,2,filled,critical,backfill,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000192,ENG,ENG-DE,LOC-03,Data Engineer,,2025-09-16,2025-09-22,2025-09-22,2025-11-30,3,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000193,ENG,ENG-DE,LOC-03,Data Engineer,,2025-09-13,2025-09-18,2025-09-19,2025-11-30,2,filled,standard,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000194,OPS,OPS-ANL,LOC-03,Operations Analyst,,2025-10-17,2025-10-21,2025-10-23,2025-11-30,2,closed_partial,standard,growth,HIST-MGR-OPS-ANL,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000195,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2025-09-30,2025-10-01,2025-10-02,2025-11-05,1,filled,standard,backfill,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000196,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2025-10-16,2025-10-17,2025-10-17,2025-11-30,2,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000197,OPS,OPS-SUP,LOC-02,Support Specialist,,2025-11-01,2025-11-02,2025-11-04,2025-11-28,1,filled,standard,replacement,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000198,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-10-25,2025-10-27,2025-10-28,2025-12-05,1,filled,standard,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000199,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-10-14,2025-10-14,2025-10-15,2025-12-16,1,cancelled,high,backfill,HIST-MGR-SAL-MGR,demand_cancelled,2026-06-30
+HIST-REQ-000200,SAL,SAL-MGR,LOC-03,Sales Manager,,2025-11-10,2025-11-11,2025-11-12,2025-12-31,1,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000201,SAL,SAL-AE,LOC-03,Account Executive,,2025-10-30,2025-11-05,2025-11-06,2025-12-31,3,filled,standard,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000202,SAL,SAL-AE,LOC-01,Account Executive,,2025-11-07,2025-11-11,2025-11-13,2025-12-25,1,filled,standard,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000203,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-11-03,2025-11-09,2025-11-10,2025-12-26,1,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000204,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2025-11-06,2025-11-11,2025-11-12,2025-12-18,1,filled,high,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000205,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-11-09,2025-11-10,2025-11-11,2025-12-29,3,closed_partial,high,growth,HIST-MGR-CS-SPEC,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000206,ENG,ENG-SWE,LOC-03,Software Engineer,,2025-10-25,2025-10-28,2025-10-30,2025-12-13,1,filled,standard,backfill,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000207,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-10-03,2025-10-09,2025-10-11,2025-12-27,2,closed_partial,standard,growth,HIST-MGR-ENG-SWE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000208,ENG,ENG-DE,LOC-02,Data Engineer,,2025-10-13,2025-10-19,2025-10-19,2025-12-31,3,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000209,OPS,OPS-ANL,LOC-03,Operations Analyst,,2025-11-02,2025-11-08,2025-11-09,2025-12-01,1,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000210,OPS,OPS-SUP,LOC-02,Support Specialist,,2025-11-24,2025-11-25,2025-11-27,2025-12-30,1,filled,standard,replacement,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000211,OPS,OPS-SUP,LOC-02,Support Specialist,,2025-11-10,2025-11-13,2025-11-13,2025-12-24,2,closed_partial,standard,growth,HIST-MGR-OPS-SUP,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000212,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-10-31,2025-11-03,2025-11-04,2026-01-25,1,cancelled,high,growth,HIST-MGR-SAL-MGR,demand_cancelled,2026-06-30
+HIST-REQ-000213,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-12-09,2025-12-09,2025-12-10,2026-01-18,1,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000214,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-12-20,2025-12-21,2025-12-22,2026-01-31,3,filled,standard,backfill,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000215,SAL,SAL-AE,LOC-03,Account Executive,,2025-11-26,2025-11-30,2025-11-30,2026-01-31,1,filled,standard,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000216,SAL,SAL-AE,LOC-01,Account Executive,,2025-12-15,2025-12-21,2025-12-22,2026-01-31,2,filled,standard,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000217,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-12-20,2025-12-23,2025-12-23,2026-01-31,1,filled,standard,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000218,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2025-12-21,2025-12-26,2025-12-26,2026-01-31,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000219,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-12-27,2026-01-01,2026-01-01,2026-01-31,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000220,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2025-11-26,2025-11-27,2025-11-27,2026-01-27,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000221,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-11-26,2025-11-29,2025-11-30,2026-01-29,1,filled,standard,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000222,CS,CS-MGR,LOC-01,Customer Success Manager,,2025-12-04,2025-12-04,2025-12-04,2026-01-24,1,filled,standard,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000223,CS,CS-MGR,LOC-02,Customer Success Manager,,2025-12-26,2026-01-01,2026-01-02,2026-01-31,1,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000224,ENG,ENG-DE,LOC-03,Data Engineer,,2025-12-10,2025-12-12,2025-12-13,2026-01-25,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000225,ENG,ENG-SWE,LOC-03,Software Engineer,,2025-11-21,2025-11-27,2025-11-28,2026-01-16,1,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000226,ENG,ENG-QA,LOC-02,QA Engineer,,2025-12-22,2025-12-24,2025-12-25,2026-01-31,1,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000227,ENG,ENG-DE,LOC-03,Data Engineer,,2025-12-22,2025-12-25,2025-12-27,2026-01-27,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000228,ENG,ENG-SWE,LOC-02,Software Engineer,,2025-11-26,2025-12-01,2025-12-03,2026-01-23,1,filled,critical,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000229,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-11-26,2025-11-26,2025-11-26,2026-01-29,1,filled,critical,backfill,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000230,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2025-12-13,2025-12-18,2025-12-18,2026-01-23,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000231,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2025-11-30,2025-11-30,2025-12-01,2026-01-31,2,filled,standard,replacement,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000232,OPS,OPS-SUP,LOC-01,Support Specialist,,2025-12-16,2025-12-19,2025-12-20,2026-01-24,1,filled,standard,growth,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000233,SAL,SAL-MGR,LOC-01,Sales Manager,,2025-12-16,2025-12-18,2025-12-18,2026-02-24,2,closed_partial,high,growth,HIST-MGR-SAL-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000234,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2026-01-04,2026-01-10,2026-01-11,2026-02-28,2,filled,standard,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000235,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2026-01-11,2026-01-16,2026-01-17,,2,on_hold,high,backfill,HIST-MGR-SAL-SDR,,2026-06-30
+HIST-REQ-000236,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2025-12-28,2026-01-02,2026-01-04,2026-02-13,1,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000237,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-12-31,2026-01-02,2026-01-02,2026-02-28,2,filled,high,backfill,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000238,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2025-12-28,2026-01-03,2026-01-03,2026-02-28,2,filled,high,replacement,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000239,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-01-22,2026-01-22,2026-01-23,2026-02-23,1,cancelled,high,replacement,HIST-MGR-CS-SPEC,demand_cancelled,2026-06-30
+HIST-REQ-000240,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2025-12-21,2025-12-21,2025-12-21,2026-02-26,3,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000241,CS,CS-MGR,LOC-03,Customer Success Manager,,2025-12-25,2025-12-29,2025-12-29,2026-02-28,3,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000242,ENG,ENG-SWE,LOC-02,Software Engineer,,2026-01-09,2026-01-12,2026-01-12,2026-02-27,2,filled,critical,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000243,ENG,ENG-DE,LOC-01,Data Engineer,,2026-01-05,2026-01-10,2026-01-11,2026-02-26,2,filled,standard,backfill,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000244,ENG,ENG-QA,LOC-03,QA Engineer,,2026-01-09,2026-01-13,2026-01-14,2026-02-28,2,filled,standard,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000245,ENG,ENG-SWE,LOC-01,Software Engineer,,2025-12-15,2025-12-18,2025-12-19,2026-02-01,1,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000246,OPS,OPS-ANL,LOC-02,Operations Analyst,,2025-12-26,2025-12-31,2025-12-31,2026-02-28,2,filled,standard,replacement,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000247,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2025-12-12,2025-12-14,2025-12-14,2026-02-01,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000248,OPS,OPS-ANL,LOC-02,Operations Analyst,,2025-12-28,2025-12-31,2026-01-01,2026-02-14,2,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000249,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2026-02-19,2026-02-19,2026-02-20,2026-03-30,1,filled,high,replacement,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000250,SAL,SAL-MGR,LOC-01,Sales Manager,,2026-02-17,2026-02-19,2026-02-21,2026-03-28,1,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000251,SAL,SAL-MGR,LOC-01,Sales Manager,,2026-01-21,2026-01-22,2026-01-24,2026-03-15,2,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000252,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2026-02-10,2026-02-13,2026-02-13,2026-03-31,2,filled,standard,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000253,SAL,SAL-MGR,LOC-02,Sales Manager,,2025-12-30,2026-01-03,2026-01-04,,1,on_hold,high,growth,HIST-MGR-SAL-MGR,,2026-06-30
+HIST-REQ-000254,SAL,SAL-MGR,LOC-01,Sales Manager,,2026-02-08,2026-02-09,2026-02-09,2026-03-31,1,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000255,SAL,SAL-MGR,LOC-03,Sales Manager,,2026-02-05,2026-02-11,2026-02-11,2026-03-30,3,closed_partial,standard,growth,HIST-MGR-SAL-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000256,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2026-02-03,2026-02-07,2026-02-08,2026-03-28,1,cancelled,high,growth,HIST-MGR-CS-SPEC,demand_cancelled,2026-06-30
+HIST-REQ-000257,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-02-13,2026-02-15,2026-02-15,2026-03-31,1,filled,standard,backfill,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000258,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-02-06,2026-02-07,2026-02-08,2026-03-31,3,filled,standard,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000259,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-01-17,2026-01-17,2026-01-18,2026-03-15,1,filled,high,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000260,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-01-07,2026-01-12,2026-01-14,2026-03-15,2,filled,high,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000261,ENG,ENG-DE,LOC-03,Data Engineer,,2026-01-23,2026-01-23,2026-01-23,2026-03-31,2,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000262,ENG,ENG-QA,LOC-03,QA Engineer,,2026-01-25,2026-01-31,2026-02-01,2026-03-22,2,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000263,ENG,ENG-DE,LOC-03,Data Engineer,,2026-01-20,2026-01-25,2026-01-26,2026-03-18,2,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000264,OPS,OPS-SUP,LOC-01,Support Specialist,,2026-01-25,2026-01-29,2026-01-31,2026-03-22,2,filled,standard,growth,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000265,OPS,OPS-ANL,LOC-01,Operations Analyst,,2026-02-07,2026-02-10,2026-02-10,2026-03-21,3,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000266,SAL,SAL-AE,LOC-03,Account Executive,,2026-02-27,2026-02-27,2026-03-01,,3,on_hold,standard,growth,HIST-MGR-SAL-AE,,2026-06-30
+HIST-REQ-000267,SAL,SAL-MGR,LOC-03,Sales Manager,,2026-02-12,2026-02-15,2026-02-17,2026-04-01,1,filled,high,backfill,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000268,SAL,SAL-AE,LOC-02,Account Executive,,2026-03-03,2026-03-03,2026-03-04,2026-04-28,1,cancelled,high,replacement,HIST-MGR-SAL-AE,demand_cancelled,2026-06-30
+HIST-REQ-000269,SAL,SAL-AE,LOC-03,Account Executive,,2026-03-05,2026-03-11,2026-03-13,2026-04-16,1,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000270,SAL,SAL-MGR,LOC-01,Sales Manager,,2026-03-04,2026-03-10,2026-03-12,2026-04-30,3,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000271,SAL,SAL-AE,LOC-03,Account Executive,,2026-02-13,2026-02-17,2026-02-17,2026-04-15,1,filled,standard,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000272,SAL,SAL-MGR,LOC-03,Sales Manager,,2026-02-24,2026-02-28,2026-03-01,2026-04-13,1,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000273,SAL,SAL-MGR,LOC-02,Sales Manager,,2026-03-19,2026-03-19,2026-03-21,2026-04-16,1,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000274,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2026-02-26,2026-03-01,2026-03-03,2026-04-14,1,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000275,CS,CS-MGR,LOC-01,Customer Success Manager,,2026-02-23,2026-03-01,2026-03-03,2026-04-30,1,filled,high,growth,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000276,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-02-13,2026-02-17,2026-02-19,2026-04-18,2,filled,high,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000277,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2026-03-04,2026-03-07,2026-03-09,2026-04-30,1,filled,high,replacement,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000278,CS,CS-MGR,LOC-03,Customer Success Manager,,2026-02-16,2026-02-19,2026-02-21,2026-04-19,1,filled,high,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000279,CS,CS-MGR,LOC-01,Customer Success Manager,,2026-02-24,2026-02-25,2026-02-26,2026-04-27,3,closed_partial,high,growth,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000280,ENG,ENG-SWE,LOC-02,Software Engineer,,2026-03-15,2026-03-16,2026-03-16,2026-04-30,1,filled,critical,backfill,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000281,ENG,ENG-SWE,LOC-03,Software Engineer,,2026-03-02,2026-03-05,2026-03-07,2026-04-26,3,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000282,ENG,ENG-DE,LOC-02,Data Engineer,,2026-03-02,2026-03-03,2026-03-04,2026-04-30,3,filled,critical,replacement,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000283,ENG,ENG-DE,LOC-02,Data Engineer,,2026-03-26,2026-03-27,2026-03-29,2026-04-27,1,cancelled,critical,backfill,HIST-MGR-ENG-DE,demand_cancelled,2026-06-30
+HIST-REQ-000284,OPS,OPS-ANL,LOC-01,Operations Analyst,,2026-02-27,2026-03-04,2026-03-04,2026-04-18,1,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000285,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2026-02-25,2026-02-25,2026-02-25,2026-04-22,1,filled,standard,backfill,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000286,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2026-03-09,2026-03-12,2026-03-14,2026-04-21,1,filled,standard,replacement,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000287,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2026-02-25,2026-03-03,2026-03-05,2026-04-28,2,filled,standard,replacement,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000288,OPS,OPS-ANL,LOC-02,Operations Analyst,,2026-02-15,2026-02-21,2026-02-22,,1,on_hold,standard,backfill,HIST-MGR-OPS-ANL,,2026-06-30
+HIST-REQ-000289,SAL,SAL-MGR,LOC-03,Sales Manager,,2026-03-24,2026-03-28,2026-03-28,2026-05-26,2,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000290,SAL,SAL-MGR,LOC-01,Sales Manager,,2026-04-11,2026-04-11,2026-04-13,2026-05-31,3,filled,high,growth,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000291,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2026-03-20,2026-03-26,2026-03-26,2026-05-20,2,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000292,SAL,SAL-AE,LOC-02,Account Executive,,2026-03-26,2026-03-27,2026-03-29,2026-05-18,2,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000293,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2026-04-05,2026-04-08,2026-04-09,,2,on_hold,high,replacement,HIST-MGR-SAL-SDR,,2026-06-30
+HIST-REQ-000294,SAL,SAL-AE,LOC-02,Account Executive,,2026-03-31,2026-04-06,2026-04-06,,3,on_hold,high,growth,HIST-MGR-SAL-AE,,2026-06-30
+HIST-REQ-000295,SAL,SAL-AE,LOC-03,Account Executive,,2026-03-05,2026-03-11,2026-03-12,2026-05-13,1,filled,high,growth,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000296,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-03-17,2026-03-18,2026-03-19,,3,on_hold,standard,growth,HIST-MGR-CS-MGR,,2026-06-30
+HIST-REQ-000297,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-03-28,2026-03-30,2026-03-30,2026-05-16,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000298,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2026-04-20,2026-04-21,2026-04-23,2026-05-31,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000299,CS,CS-MGR,LOC-03,Customer Success Manager,,2026-03-26,2026-03-29,2026-03-29,2026-05-10,1,filled,high,backfill,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000300,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2026-04-04,2026-04-04,2026-04-04,2026-05-24,2,closed_partial,high,growth,HIST-MGR-CS-SPEC,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000301,CS,CS-MGR,LOC-03,Customer Success Manager,,2026-03-03,2026-03-07,2026-03-08,2026-05-02,1,filled,high,backfill,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000302,ENG,ENG-DE,LOC-02,Data Engineer,,2026-04-12,2026-04-14,2026-04-14,2026-05-21,2,closed_partial,standard,growth,HIST-MGR-ENG-DE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000303,ENG,ENG-SWE,LOC-01,Software Engineer,,2026-03-24,2026-03-30,2026-03-30,2026-05-17,3,filled,critical,growth,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000304,ENG,ENG-QA,LOC-03,QA Engineer,,2026-03-17,2026-03-19,2026-03-20,2026-05-02,1,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000305,ENG,ENG-QA,LOC-02,QA Engineer,,2026-04-12,2026-04-14,2026-04-15,2026-05-27,1,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000306,ENG,ENG-DE,LOC-03,Data Engineer,,2026-03-04,2026-03-05,2026-03-05,2026-05-02,1,filled,critical,replacement,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000307,ENG,ENG-DE,LOC-03,Data Engineer,,2026-03-20,2026-03-23,2026-03-25,2026-05-05,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000308,OPS,OPS-ANL,LOC-03,Operations Analyst,,2026-03-22,2026-03-25,2026-03-26,2026-05-24,3,closed_partial,standard,growth,HIST-MGR-OPS-ANL,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000309,OPS,OPS-ANL,LOC-01,Operations Analyst,,2026-04-18,2026-04-24,2026-04-25,2026-05-29,1,filled,standard,growth,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000310,OPS,OPS-ANL,LOC-01,Operations Analyst,,2026-03-09,2026-03-09,2026-03-09,2026-05-07,1,filled,standard,backfill,HIST-MGR-OPS-ANL,authorized_seats_filled,2026-06-30
+HIST-REQ-000311,OPS,OPS-SUP,LOC-01,Support Specialist,,2026-03-17,2026-03-17,2026-03-18,2026-05-05,1,filled,standard,backfill,HIST-MGR-OPS-SUP,authorized_seats_filled,2026-06-30
+HIST-REQ-000312,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2026-03-06,2026-03-07,2026-03-07,2026-05-06,1,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+HIST-REQ-000313,SAL,SAL-AE,LOC-03,Account Executive,,2026-04-17,2026-04-17,2026-04-18,2026-06-19,2,cancelled,high,growth,HIST-MGR-SAL-AE,demand_cancelled,2026-06-30
+HIST-REQ-000314,SAL,SAL-AE,LOC-02,Account Executive,,2026-05-05,2026-05-08,2026-05-08,2026-06-23,3,closed_partial,high,growth,HIST-MGR-SAL-AE,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000315,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2026-04-18,2026-04-20,2026-04-22,2026-06-15,2,filled,high,growth,HIST-MGR-SAL-SDR,authorized_seats_filled,2026-06-30
+HIST-REQ-000316,SAL,SAL-MGR,LOC-01,Sales Manager,,2026-04-26,2026-05-01,2026-05-03,2026-06-12,1,filled,high,replacement,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000317,SAL,SAL-AE,LOC-02,Account Executive,,2026-05-04,2026-05-06,2026-05-06,,3,on_hold,high,growth,HIST-MGR-SAL-AE,,2026-06-30
+HIST-REQ-000318,SAL,SAL-MGR,LOC-02,Sales Manager,,2026-04-28,2026-04-28,2026-04-29,,2,on_hold,high,growth,HIST-MGR-SAL-MGR,,2026-06-30
+HIST-REQ-000319,SAL,SAL-AE,LOC-01,Account Executive,,2026-04-27,2026-04-28,2026-04-28,2026-06-22,2,filled,high,replacement,HIST-MGR-SAL-AE,authorized_seats_filled,2026-06-30
+HIST-REQ-000320,SAL,SAL-MGR,LOC-03,Sales Manager,,2026-05-04,2026-05-04,2026-05-05,2026-06-14,1,filled,high,backfill,HIST-MGR-SAL-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000321,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-05-14,2026-05-20,2026-05-21,2026-06-30,1,filled,high,growth,HIST-MGR-CS-SPEC,authorized_seats_filled,2026-06-30
+HIST-REQ-000322,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-04-28,2026-05-01,2026-05-02,2026-06-25,2,closed_partial,standard,growth,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000323,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-04-23,2026-04-27,2026-04-28,2026-06-24,2,filled,standard,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000324,CS,CS-MGR,LOC-03,Customer Success Manager,,2026-05-01,2026-05-05,2026-05-06,2026-06-30,3,closed_partial,high,growth,HIST-MGR-CS-MGR,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000325,CS,CS-MGR,LOC-01,Customer Success Manager,,2026-05-20,2026-05-21,2026-05-21,2026-06-25,1,filled,high,replacement,HIST-MGR-CS-MGR,authorized_seats_filled,2026-06-30
+HIST-REQ-000326,ENG,ENG-QA,LOC-02,QA Engineer,,2026-05-11,2026-05-12,2026-05-13,2026-06-19,1,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000327,ENG,ENG-DE,LOC-01,Data Engineer,,2026-04-27,2026-04-28,2026-04-28,2026-06-15,1,cancelled,critical,backfill,HIST-MGR-ENG-DE,demand_cancelled,2026-06-30
+HIST-REQ-000328,ENG,ENG-QA,LOC-01,QA Engineer,,2026-04-02,2026-04-06,2026-04-08,2026-06-06,1,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000329,ENG,ENG-DE,LOC-03,Data Engineer,,2026-04-07,2026-04-13,2026-04-13,2026-06-06,1,filled,critical,growth,HIST-MGR-ENG-DE,authorized_seats_filled,2026-06-30
+HIST-REQ-000330,ENG,ENG-QA,LOC-02,QA Engineer,,2026-05-04,2026-05-08,2026-05-10,2026-06-30,2,filled,critical,replacement,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000331,ENG,ENG-SWE,LOC-02,Software Engineer,,2026-05-17,2026-05-18,2026-05-19,,1,on_hold,critical,backfill,HIST-MGR-ENG-SWE,,2026-06-30
+HIST-REQ-000332,ENG,ENG-QA,LOC-02,QA Engineer,,2026-05-17,2026-05-17,2026-05-18,2026-06-30,1,filled,critical,growth,HIST-MGR-ENG-QA,authorized_seats_filled,2026-06-30
+HIST-REQ-000333,ENG,ENG-SWE,LOC-03,Software Engineer,,2026-05-17,2026-05-23,2026-05-25,2026-06-30,1,filled,critical,replacement,HIST-MGR-ENG-SWE,authorized_seats_filled,2026-06-30
+HIST-REQ-000334,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2026-04-24,2026-04-29,2026-04-30,2026-06-24,3,closed_partial,standard,replacement,HIST-MGR-OPS-ASSOC,remaining_demand_cancelled,2026-06-30
+HIST-REQ-000335,OPS,OPS-ASSOC,LOC-02,Operations Associate,,2026-05-10,2026-05-10,2026-05-11,2026-06-26,3,filled,standard,growth,HIST-MGR-OPS-ASSOC,authorized_seats_filled,2026-06-30
+ACT-REQ-0001,SAL,SAL-AE,LOC-02,Account Executive,,2026-05-12,2026-05-14,2026-05-19,,2,in_progress,standard,growth,ACT-MGR-SAL-01,,2026-06-30
+ACT-REQ-0002,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2026-03-27,2026-04-02,2026-04-04,,2,in_progress,high,growth,ACT-MGR-SAL-02,,2026-06-30
+ACT-REQ-0003,SAL,SAL-MGR,LOC-02,Sales Manager,,2026-04-01,2026-04-10,2026-04-15,,2,in_progress,high,backfill,ACT-MGR-SAL-03,,2026-06-30
+ACT-REQ-0004,SAL,SAL-AE,LOC-03,Account Executive,,2026-05-26,2026-05-29,2026-06-03,,2,in_progress,critical,replacement,ACT-MGR-SAL-04,,2026-06-30
+ACT-REQ-0005,SAL,SAL-SDR,LOC-03,Sales Development Representative,,2026-04-20,2026-04-27,2026-05-01,,2,in_progress,standard,growth,ACT-MGR-SAL-01,,2026-06-30
+ACT-REQ-0006,SAL,SAL-MGR,LOC-02,Sales Manager,,2026-05-18,2026-05-24,2026-05-26,,1,in_progress,standard,replacement,ACT-MGR-SAL-02,,2026-06-30
+ACT-REQ-0007,SAL,SAL-AE,LOC-02,Account Executive,,2026-05-26,2026-06-02,2026-06-03,,2,in_progress,high,backfill,ACT-MGR-SAL-03,,2026-06-30
+ACT-REQ-0008,SAL,SAL-SDR,LOC-01,Sales Development Representative,,2026-05-23,2026-06-01,2026-06-03,,2,in_progress,high,growth,ACT-MGR-SAL-04,,2026-06-30
+ACT-REQ-0009,SAL,SAL-MGR,LOC-03,Sales Manager,,2026-03-30,2026-04-05,2026-04-07,,2,in_progress,high,growth,ACT-MGR-SAL-01,,2026-06-30
+ACT-REQ-0010,SAL,SAL-AE,LOC-01,Account Executive,,2026-04-22,2026-05-01,2026-05-05,,2,in_progress,high,backfill,ACT-MGR-SAL-02,,2026-06-30
+ACT-REQ-0011,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2026-05-30,2026-06-01,2026-06-06,,2,in_progress,high,growth,ACT-MGR-SAL-03,,2026-06-30
+ACT-REQ-0012,SAL,SAL-MGR,LOC-03,Sales Manager,,2026-05-15,2026-05-20,2026-05-25,,2,in_progress,standard,backfill,ACT-MGR-SAL-04,,2026-06-30
+ACT-REQ-0013,SAL,SAL-AE,LOC-03,Account Executive,,2026-05-01,2026-05-07,2026-05-08,,1,in_progress,standard,replacement,ACT-MGR-SAL-01,,2026-06-30
+ACT-REQ-0014,SAL,SAL-SDR,LOC-02,Sales Development Representative,,2026-05-15,2026-05-22,2026-05-26,,2,in_progress,high,backfill,ACT-MGR-SAL-02,,2026-06-30
+ACT-REQ-0015,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-04-06,2026-04-10,2026-04-13,,2,in_progress,high,backfill,ACT-MGR-CS-03,,2026-06-30
+ACT-REQ-0016,CS,CS-MGR,LOC-01,Customer Success Manager,,2026-05-26,2026-05-28,2026-05-30,,2,in_progress,standard,growth,ACT-MGR-CS-04,,2026-06-30
+ACT-REQ-0017,CS,CS-SPEC,LOC-01,Customer Success Specialist,,2026-04-05,2026-04-11,2026-04-14,,1,open,standard,replacement,ACT-MGR-CS-01,,2026-06-30
+ACT-REQ-0018,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-03-24,2026-03-30,2026-04-03,,2,in_progress,high,growth,ACT-MGR-CS-02,,2026-06-30
+ACT-REQ-0019,CS,CS-SPEC,LOC-02,Customer Success Specialist,,2026-03-26,2026-04-03,2026-04-06,,1,in_progress,high,growth,ACT-MGR-CS-03,,2026-06-30
+ACT-REQ-0020,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-03-25,2026-04-03,2026-04-04,,1,in_progress,high,growth,ACT-MGR-CS-04,,2026-06-30
+ACT-REQ-0021,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2026-05-21,2026-05-24,2026-05-28,,2,in_progress,high,growth,ACT-MGR-CS-01,,2026-06-30
+ACT-REQ-0022,CS,CS-MGR,LOC-02,Customer Success Manager,,2026-04-02,2026-04-07,2026-04-08,,2,in_progress,high,growth,ACT-MGR-CS-02,,2026-06-30
+ACT-REQ-0023,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2026-04-12,2026-04-18,2026-04-23,,1,in_progress,high,growth,ACT-MGR-CS-03,,2026-06-30
+ACT-REQ-0024,CS,CS-MGR,LOC-01,Customer Success Manager,,2026-04-05,2026-04-09,2026-04-10,,2,in_progress,standard,growth,ACT-MGR-CS-04,,2026-06-30
+ACT-REQ-0025,CS,CS-SPEC,LOC-03,Customer Success Specialist,,2026-05-13,2026-05-20,2026-05-24,,1,in_progress,high,growth,ACT-MGR-CS-01,,2026-06-30
+ACT-REQ-0026,CS,CS-MGR,LOC-03,Customer Success Manager,,2026-03-30,2026-04-07,2026-04-10,,1,in_progress,high,growth,ACT-MGR-CS-02,,2026-06-30
+ACT-REQ-0027,ENG,ENG-QA,LOC-01,QA Engineer,,2026-05-23,2026-05-29,2026-05-31,,2,in_progress,high,replacement,ACT-MGR-ENG-03,,2026-06-30
+ACT-REQ-0028,ENG,ENG-SWE,LOC-01,Software Engineer,,2026-03-30,2026-04-03,2026-04-05,,2,in_progress,standard,growth,ACT-MGR-ENG-04,,2026-06-30
+ACT-REQ-0029,ENG,ENG-DE,LOC-02,Data Engineer,,2026-04-02,2026-04-11,2026-04-15,,2,in_progress,critical,growth,ACT-MGR-ENG-01,,2026-06-30
+ACT-REQ-0030,ENG,ENG-QA,LOC-01,QA Engineer,,2026-05-31,2026-06-06,2026-06-08,,1,open,high,replacement,ACT-MGR-ENG-02,,2026-06-30
+ACT-REQ-0031,ENG,ENG-SWE,LOC-02,Software Engineer,,2026-04-25,2026-04-27,2026-04-28,,1,in_progress,critical,growth,ACT-MGR-ENG-03,,2026-06-30
+ACT-REQ-0032,ENG,ENG-DE,LOC-03,Data Engineer,,2026-05-03,2026-05-12,2026-05-15,,2,in_progress,high,backfill,ACT-MGR-ENG-04,,2026-06-30
+ACT-REQ-0033,ENG,ENG-QA,LOC-02,QA Engineer,,2026-04-22,2026-04-25,2026-04-27,,2,in_progress,critical,replacement,ACT-MGR-ENG-01,,2026-06-30
+ACT-REQ-0034,ENG,ENG-SWE,LOC-02,Software Engineer,,2026-04-05,2026-04-10,2026-04-12,,2,open,high,replacement,ACT-MGR-ENG-02,,2026-06-30
+ACT-REQ-0035,ENG,ENG-DE,LOC-03,Data Engineer,,2026-04-03,2026-04-09,2026-04-13,,2,in_progress,standard,growth,ACT-MGR-ENG-03,,2026-06-30
+ACT-REQ-0036,OPS,OPS-SUP,LOC-02,Support Specialist,,2026-05-24,2026-05-31,2026-06-05,,2,in_progress,high,growth,ACT-MGR-OPS-04,,2026-06-30
+ACT-REQ-0037,OPS,OPS-ASSOC,LOC-01,Operations Associate,,2026-04-04,2026-04-10,2026-04-11,,1,in_progress,high,growth,ACT-MGR-OPS-01,,2026-06-30
+ACT-REQ-0038,OPS,OPS-ANL,LOC-02,Operations Analyst,,2026-04-01,2026-04-10,2026-04-14,,2,in_progress,critical,growth,ACT-MGR-OPS-02,,2026-06-30
+ACT-REQ-0039,OPS,OPS-SUP,LOC-01,Support Specialist,,2026-05-09,2026-05-14,2026-05-17,,2,in_progress,high,growth,ACT-MGR-OPS-03,,2026-06-30
+ACT-REQ-0040,OPS,OPS-ASSOC,LOC-03,Operations Associate,,2026-04-26,2026-05-02,2026-05-03,,1,in_progress,high,growth,ACT-MGR-OPS-04,,2026-06-30
+ACT-REQ-0041,OPS,OPS-ANL,LOC-01,Operations Analyst,,2026-06-02,2026-06-04,2026-06-05,,1,in_progress,high,replacement,ACT-MGR-OPS-01,,2026-06-30
+ACT-REQ-0042,OPS,OPS-SUP,LOC-01,Support Specialist,,2026-05-21,2026-05-30,2026-06-01,,1,in_progress,high,backfill,ACT-MGR-OPS-02,,2026-06-30
+PLAN-202608-SAL-01,SAL,SAL-AE,LOC-03,Account Executive,2026-07-07,,,,,2,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202608-SAL-02,SAL,SAL-MGR,LOC-01,Sales Manager,2026-07-06,,,,,2,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202608-SAL-03,SAL,SAL-AE,LOC-03,Account Executive,2026-07-14,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202608-CS-01,CS,CS-SPEC,LOC-01,Customer Success Specialist,2026-07-20,,,,,2,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202608-ENG-01,ENG,ENG-SWE,LOC-01,Software Engineer,2026-07-02,,,,,2,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202608-OPS-01,OPS,OPS-SUP,LOC-02,Support Specialist,2026-07-27,,,,,3,planned,standard,replacement,MANAGER-OPS-01,,2026-06-30
+PLAN-202609-SAL-01,SAL,SAL-SDR,LOC-03,Sales Development Representative,2026-08-04,,,,,2,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202609-SAL-02,SAL,SAL-AE,LOC-01,Account Executive,2026-08-11,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202609-SAL-03,SAL,SAL-AE,LOC-02,Account Executive,2026-08-07,,,,,3,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202609-SAL-04,SAL,SAL-AE,LOC-01,Account Executive,2026-08-10,,,,,2,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202609-SAL-05,SAL,SAL-SDR,LOC-01,Sales Development Representative,2026-08-04,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202609-CS-01,CS,CS-MGR,LOC-01,Customer Success Manager,2026-08-21,,,,,1,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202609-CS-02,CS,CS-SPEC,LOC-03,Customer Success Specialist,2026-08-21,,,,,1,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202609-CS-03,CS,CS-SPEC,LOC-03,Customer Success Specialist,2026-08-17,,,,,1,planned,high,replacement,MANAGER-CS-01,,2026-06-30
+PLAN-202609-CS-04,CS,CS-SPEC,LOC-03,Customer Success Specialist,2026-08-17,,,,,1,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202609-CS-05,CS,CS-MGR,LOC-03,Customer Success Manager,2026-08-17,,,,,2,planned,high,replacement,MANAGER-CS-01,,2026-06-30
+PLAN-202609-ENG-01,ENG,ENG-DE,LOC-02,Data Engineer,2026-08-06,,,,,1,planned,critical,backfill,MANAGER-ENG-01,,2026-06-30
+PLAN-202609-ENG-02,ENG,ENG-DE,LOC-03,Data Engineer,2026-08-02,,,,,3,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202609-ENG-03,ENG,ENG-DE,LOC-01,Data Engineer,2026-08-06,,,,,1,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202609-OPS-01,OPS,OPS-ANL,LOC-01,Operations Analyst,2026-08-27,,,,,3,planned,standard,replacement,MANAGER-OPS-01,,2026-06-30
+PLAN-202609-OPS-02,OPS,OPS-SUP,LOC-01,Support Specialist,2026-08-28,,,,,3,planned,standard,growth,MANAGER-OPS-01,,2026-06-30
+PLAN-202610-SAL-01,SAL,SAL-AE,LOC-03,Account Executive,2026-09-08,,,,,2,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-02,SAL,SAL-MGR,LOC-02,Sales Manager,2026-09-08,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-03,SAL,SAL-MGR,LOC-01,Sales Manager,2026-09-05,,,,,1,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-04,SAL,SAL-AE,LOC-01,Account Executive,2026-09-06,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-05,SAL,SAL-AE,LOC-03,Account Executive,2026-09-08,,,,,2,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-06,SAL,SAL-AE,LOC-03,Account Executive,2026-09-08,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-07,SAL,SAL-AE,LOC-03,Account Executive,2026-09-05,,,,,3,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-08,SAL,SAL-SDR,LOC-01,Sales Development Representative,2026-09-07,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-SAL-09,SAL,SAL-AE,LOC-02,Account Executive,2026-09-05,,,,,2,planned,high,backfill,MANAGER-SAL-01,,2026-06-30
+PLAN-202610-CS-01,CS,CS-SPEC,LOC-01,Customer Success Specialist,2026-09-18,,,,,3,planned,high,backfill,MANAGER-CS-01,,2026-06-30
+PLAN-202610-CS-02,CS,CS-SPEC,LOC-02,Customer Success Specialist,2026-09-22,,,,,1,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202610-CS-03,CS,CS-MGR,LOC-01,Customer Success Manager,2026-09-15,,,,,3,planned,high,replacement,MANAGER-CS-01,,2026-06-30
+PLAN-202610-CS-04,CS,CS-MGR,LOC-01,Customer Success Manager,2026-09-22,,,,,1,planned,high,backfill,MANAGER-CS-01,,2026-06-30
+PLAN-202610-CS-05,CS,CS-SPEC,LOC-03,Customer Success Specialist,2026-09-17,,,,,1,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202610-ENG-01,ENG,ENG-SWE,LOC-02,Software Engineer,2026-08-31,,,,,2,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202610-ENG-02,ENG,ENG-QA,LOC-03,QA Engineer,2026-09-03,,,,,2,planned,critical,replacement,MANAGER-ENG-01,,2026-06-30
+PLAN-202610-ENG-03,ENG,ENG-DE,LOC-01,Data Engineer,2026-09-07,,,,,1,planned,critical,backfill,MANAGER-ENG-01,,2026-06-30
+PLAN-202610-ENG-04,ENG,ENG-SWE,LOC-02,Software Engineer,2026-09-01,,,,,3,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202610-OPS-01,OPS,OPS-ASSOC,LOC-01,Operations Associate,2026-09-27,,,,,3,planned,standard,replacement,MANAGER-OPS-01,,2026-06-30
+PLAN-202610-OPS-02,OPS,OPS-SUP,LOC-03,Support Specialist,2026-09-28,,,,,2,planned,standard,growth,MANAGER-OPS-01,,2026-06-30
+PLAN-202610-OPS-03,OPS,OPS-ANL,LOC-01,Operations Analyst,2026-09-27,,,,,2,planned,standard,growth,MANAGER-OPS-01,,2026-06-30
+PLAN-202611-SAL-01,SAL,SAL-SDR,LOC-01,Sales Development Representative,2026-10-13,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202611-SAL-02,SAL,SAL-AE,LOC-01,Account Executive,2026-10-06,,,,,3,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202611-SAL-03,SAL,SAL-SDR,LOC-01,Sales Development Representative,2026-10-12,,,,,2,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202611-SAL-04,SAL,SAL-MGR,LOC-01,Sales Manager,2026-10-11,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202611-SAL-05,SAL,SAL-AE,LOC-02,Account Executive,2026-10-06,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202611-SAL-06,SAL,SAL-AE,LOC-02,Account Executive,2026-10-06,,,,,1,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202611-SAL-07,SAL,SAL-AE,LOC-02,Account Executive,2026-10-06,,,,,3,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202611-CS-01,CS,CS-MGR,LOC-01,Customer Success Manager,2026-10-16,,,,,3,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202611-CS-02,CS,CS-MGR,LOC-02,Customer Success Manager,2026-10-16,,,,,3,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202611-CS-03,CS,CS-MGR,LOC-02,Customer Success Manager,2026-10-21,,,,,2,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202611-ENG-01,ENG,ENG-SWE,LOC-03,Software Engineer,2026-10-01,,,,,3,planned,critical,replacement,MANAGER-ENG-01,,2026-06-30
+PLAN-202611-ENG-02,ENG,ENG-QA,LOC-03,QA Engineer,2026-10-07,,,,,1,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202611-ENG-03,ENG,ENG-DE,LOC-01,Data Engineer,2026-10-06,,,,,1,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202611-ENG-04,ENG,ENG-DE,LOC-03,Data Engineer,2026-10-01,,,,,2,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202611-ENG-05,ENG,ENG-DE,LOC-03,Data Engineer,2026-10-08,,,,,1,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202611-OPS-01,OPS,OPS-ANL,LOC-03,Operations Analyst,2026-10-30,,,,,2,planned,standard,replacement,MANAGER-OPS-01,,2026-06-30
+PLAN-202611-OPS-02,OPS,OPS-ASSOC,LOC-02,Operations Associate,2026-11-02,,,,,1,planned,standard,growth,MANAGER-OPS-01,,2026-06-30
+PLAN-202611-OPS-03,OPS,OPS-ANL,LOC-03,Operations Analyst,2026-10-26,,,,,1,planned,standard,growth,MANAGER-OPS-01,,2026-06-30
+PLAN-202611-OPS-04,OPS,OPS-ANL,LOC-01,Operations Analyst,2026-10-29,,,,,2,planned,standard,growth,MANAGER-OPS-01,,2026-06-30
+PLAN-202612-SAL-01,SAL,SAL-SDR,LOC-03,Sales Development Representative,2026-11-10,,,,,1,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-SAL-02,SAL,SAL-MGR,LOC-03,Sales Manager,2026-11-10,,,,,2,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-SAL-03,SAL,SAL-AE,LOC-02,Account Executive,2026-11-07,,,,,2,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-SAL-04,SAL,SAL-AE,LOC-02,Account Executive,2026-11-10,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-SAL-05,SAL,SAL-SDR,LOC-02,Sales Development Representative,2026-11-10,,,,,2,planned,high,replacement,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-SAL-06,SAL,SAL-SDR,LOC-01,Sales Development Representative,2026-11-13,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-SAL-07,SAL,SAL-AE,LOC-03,Account Executive,2026-11-08,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-SAL-08,SAL,SAL-AE,LOC-01,Account Executive,2026-11-08,,,,,1,planned,high,growth,MANAGER-SAL-01,,2026-06-30
+PLAN-202612-CS-01,CS,CS-SPEC,LOC-02,Customer Success Specialist,2026-11-20,,,,,2,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202612-CS-02,CS,CS-MGR,LOC-02,Customer Success Manager,2026-11-20,,,,,1,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202612-CS-03,CS,CS-MGR,LOC-02,Customer Success Manager,2026-11-20,,,,,1,planned,high,growth,MANAGER-CS-01,,2026-06-30
+PLAN-202612-CS-04,CS,CS-MGR,LOC-02,Customer Success Manager,2026-11-17,,,,,1,planned,high,backfill,MANAGER-CS-01,,2026-06-30
+PLAN-202612-CS-05,CS,CS-SPEC,LOC-02,Customer Success Specialist,2026-11-16,,,,,2,planned,high,replacement,MANAGER-CS-01,,2026-06-30
+PLAN-202612-ENG-01,ENG,ENG-DE,LOC-02,Data Engineer,2026-11-03,,,,,1,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202612-ENG-02,ENG,ENG-DE,LOC-02,Data Engineer,2026-11-01,,,,,2,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202612-ENG-03,ENG,ENG-DE,LOC-01,Data Engineer,2026-10-29,,,,,2,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202612-ENG-04,ENG,ENG-SWE,LOC-01,Software Engineer,2026-11-05,,,,,1,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202612-ENG-05,ENG,ENG-DE,LOC-03,Data Engineer,2026-11-05,,,,,1,planned,critical,growth,MANAGER-ENG-01,,2026-06-30
+PLAN-202612-OPS-01,OPS,OPS-SUP,LOC-01,Support Specialist,2026-11-23,,,,,3,planned,standard,growth,MANAGER-OPS-01,,2026-06-30
+PLAN-202612-OPS-02,OPS,OPS-ANL,LOC-02,Operations Analyst,2026-11-26,,,,,2,planned,standard,growth,MANAGER-OPS-01,,2026-06-30

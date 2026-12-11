@@ -1,0 +1,6 @@
+business_unit_id,business_unit_name,function_name,cost_center_code,business_unit_leader,hiring_priority,business_unit_version_id,effective_start_date,effective_end_date
+SAL,Sales,Commercial,CC-01,LDR-01,high,SAL-2025-01-01,2025-01-01,
+CS,Customer Success,Commercial,CC-02,LDR-02,high,CS-2025-01-01,2025-01-01,2026-04-01
+CS,Customer Success,Customer Experience,CC-02,LDR-02,high,CS-2026-04-01,2026-04-01,
+ENG,Engineering,Product and Engineering,CC-03,LDR-03,critical,ENG-2025-01-01,2025-01-01,
+OPS,Operations,Business Operations,CC-04,LDR-04,standard,OPS-2025-01-01,2025-01-01,

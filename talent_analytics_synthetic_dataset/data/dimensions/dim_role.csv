@@ -1,0 +1,12 @@
+role_id,business_unit_id,job_title,job_family,job_level,complexity_tier,workload_points_per_seat,expected_ttf_days,sourcing_difficulty,annual_salary_reference,currency_code
+SAL-AE,SAL,Account Executive,Sales,mid,moderate,1.5,45,medium,85000,USD
+SAL-SDR,SAL,Sales Development Representative,Sales,entry,moderate,1.5,45,medium,58000,USD
+SAL-MGR,SAL,Sales Manager,Sales,manager,moderate,1.5,45,medium,113000,USD
+CS-SPEC,CS,Customer Success Specialist,Customer Success,associate,standard,1.0,35,medium,65000,USD
+CS-MGR,CS,Customer Success Manager,Customer Success,manager,standard,1.0,35,medium,98000,USD
+ENG-SWE,ENG,Software Engineer,Software Engineering,mid,complex,2.5,50,high,122000,USD
+ENG-DE,ENG,Data Engineer,Data Engineering,senior,complex,2.5,50,high,138000,USD
+ENG-QA,ENG,QA Engineer,Quality Engineering,mid,complex,2.5,50,high,99000,USD
+OPS-ASSOC,OPS,Operations Associate,Operations,associate,standard,1.0,25,low,52000,USD
+OPS-ANL,OPS,Operations Analyst,Operations,mid,standard,1.0,25,low,69000,USD
+OPS-SUP,OPS,Support Specialist,Support,entry,standard,1.0,25,low,49000,USD

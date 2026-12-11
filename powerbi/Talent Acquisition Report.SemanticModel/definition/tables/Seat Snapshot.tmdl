@@ -1,0 +1,172 @@
+/// One hiring seat × June 30 operational snapshot
+table 'Seat Snapshot'
+	isHidden
+	lineageTag: bd53f485-24df-5963-884e-81fdc84170ed
+
+	/// fct_hiring_seat
+	column seat_id
+		dataType: string
+		isHidden
+		lineageTag: eb8ea87e-3da2-5335-b95f-6f9aeb124d8c
+		summarizeBy: none
+		sourceColumn: seat_id
+
+	/// 2026-06-30
+	column as_of_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 15b91daf-13ae-5d3c-91ea-ac3e1fa9febd
+		summarizeBy: none
+		sourceColumn: as_of_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// fct_requisition
+	column requisition_id
+		dataType: string
+		isHidden
+		lineageTag: d052f7ec-943f-55c7-a025-c28cbcf02edb
+		summarizeBy: none
+		sourceColumn: requisition_id
+
+	/// dim_business_unit
+	column business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: d37b73b3-30e8-532b-8474-d01f87d08149
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// dim_workload_group
+	column workload_group_id
+		dataType: string
+		isHidden
+		lineageTag: 8cff3043-7618-5e39-9b77-617a0d4e1626
+		summarizeBy: none
+		sourceColumn: workload_group_id
+
+	/// dim_recruiter
+	column recruiter_id
+		dataType: string
+		isHidden
+		lineageTag: f3ce132e-90e5-5eaa-b9d5-bef1a48e0793
+		summarizeBy: none
+		sourceColumn: recruiter_id
+
+	/// dim_role
+	column role_id
+		dataType: string
+		isHidden
+		lineageTag: 8ea9bb95-2cf2-5102-9a5e-5b329016a3b9
+		summarizeBy: none
+		sourceColumn: role_id
+
+	/// Status reconstructed at cutoff
+	column seat_status
+		dataType: string
+		isHidden
+		lineageTag: d2da3c97-0b55-5460-b0d4-7cfef979baf6
+		summarizeBy: none
+		sourceColumn: seat_status
+
+	/// Current committed date
+	column target_start_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 5fe7f9da-99de-5dbb-8f95-cbab1192e200
+		summarizeBy: none
+		sourceColumn: target_start_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Cutoff minus approval for open work
+	column requisition_age_days
+		dataType: int64
+		isHidden
+		lineageTag: 658300d3-c995-5b87-b700-34a09706f689
+		summarizeBy: none
+		sourceColumn: requisition_age_days
+
+	/// Target date minus cutoff
+	column days_until_target_start
+		dataType: int64
+		isHidden
+		lineageTag: e7577041-c5c7-5c1d-a3da-33501292a491
+		summarizeBy: none
+		sourceColumn: days_until_target_start
+
+	/// Open or in_progress
+	column active_pre_acceptance_flag
+		dataType: int64
+		isHidden
+		lineageTag: 96d28073-cac3-5d29-a7fd-b7ed1ba70da9
+		summarizeBy: none
+		sourceColumn: active_pre_acceptance_flag
+
+	/// Role weight if actively recruiting; otherwise 0
+	column workload_points
+		dataType: double
+		isHidden
+		lineageTag: 9dd0aa5c-5fca-5ed7-9322-1788c1d5dea6
+		summarizeBy: none
+		sourceColumn: workload_points
+
+	/// Eligible unresolved July commitment
+	column july_due_flag
+		dataType: int64
+		isHidden
+		lineageTag: 16806610-a05a-5c15-9eb0-91de661530c3
+		summarizeBy: none
+		sourceColumn: july_due_flag
+
+	/// Distinct eligible candidates
+	column eligible_late_stage_candidates
+		dataType: int64
+		isHidden
+		lineageTag: c65e229d-2724-51b4-b1c1-fb4fc6484c71
+		summarizeBy: none
+		sourceColumn: eligible_late_stage_candidates
+
+	/// 2.0
+	column coverage_target
+		dataType: double
+		isHidden
+		lineageTag: 70f0b217-3240-58ba-8efc-a997b597ef59
+		summarizeBy: none
+		sourceColumn: coverage_target
+
+	/// Defined stage-delay condition
+	column stage_delay_flag
+		dataType: int64
+		isHidden
+		lineageTag: 32b81ce4-d4a7-5398-b1c4-44ac7c394df5
+		summarizeBy: none
+		sourceColumn: stage_delay_flag
+
+	/// Risk classification for July
+	column hiring_risk_flag
+		dataType: int64
+		isHidden
+		lineageTag: a15ffc64-7320-582d-89b8-468ab1cd7fe6
+		summarizeBy: none
+		sourceColumn: hiring_risk_flag
+
+	/// thin_pipeline, stage_delay, on_track, not_applicable
+	column primary_risk_reason
+		dataType: string
+		isHidden
+		lineageTag: c95733b5-d402-5cf2-8d2a-9429999410e1
+		summarizeBy: none
+		sourceColumn: primary_risk_reason
+
+	partition 'Seat Snapshot' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("marts/mart_seat_snapshot.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"seat_id", type text}, {"as_of_date", type date}, {"requisition_id", type text}, {"business_unit_id", type text}, {"workload_group_id", type text}, {"recruiter_id", type text}, {"role_id", type text}, {"seat_status", type text}, {"target_start_date", type date}, {"requisition_age_days", Int64.Type}, {"days_until_target_start", Int64.Type}, {"active_pre_acceptance_flag", Int64.Type}, {"workload_points", type number}, {"july_due_flag", Int64.Type}, {"eligible_late_stage_candidates", Int64.Type}, {"coverage_target", type number}, {"stage_delay_flag", Int64.Type}, {"hiring_risk_flag", Int64.Type}, {"primary_risk_reason", type text}}, "en-US")
+				in
+				    Typed
+

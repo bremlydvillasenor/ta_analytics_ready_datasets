@@ -1,0 +1,148 @@
+/// One application submission month × business unit × source × cohort scope
+table 'Funnel Cohort'
+	isHidden
+	lineageTag: 31dffa15-8bd0-5c2c-8fac-c332db23eef2
+
+	/// Application submission month
+	column cohort_month
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 03c73baf-f379-59fe-8aff-fed17533c5ea
+		summarizeBy: none
+		sourceColumn: cohort_month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// dim_business_unit
+	column business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: 0671ee78-615e-5fc0-be40-cd400ca23e4e
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// dim_source
+	column source_id
+		dataType: string
+		isHidden
+		lineageTag: 949f96b7-0f80-553c-a79f-a0d2bb45a33b
+		summarizeBy: none
+		sourceColumn: source_id
+
+	/// all_observed, closed_as_of
+	column cohort_scope
+		dataType: string
+		isHidden
+		lineageTag: cd096840-7800-5dbd-8672-e4f7f317c281
+		summarizeBy: none
+		sourceColumn: cohort_scope
+
+	/// 2026-06-30
+	column as_of_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: aa580174-cde4-57ff-9324-1634fd7bb3ea
+		summarizeBy: none
+		sourceColumn: as_of_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Distinct applications
+	column applications
+		dataType: int64
+		isHidden
+		lineageTag: 6cc7e7a4-200a-5741-b110-41b15f523c9d
+		summarizeBy: none
+		sourceColumn: applications
+
+	/// Applications reaching screened
+	column screened
+		dataType: int64
+		isHidden
+		lineageTag: c6a41701-5014-55c9-a0b1-9bc639502294
+		summarizeBy: none
+		sourceColumn: screened
+
+	/// Applications reaching interviewed
+	column interviewed
+		dataType: int64
+		isHidden
+		lineageTag: d87ae8bc-658f-55d0-badd-1b6bc60c6ecb
+		summarizeBy: none
+		sourceColumn: interviewed
+
+	/// Applications with accepted or declined offer
+	column decided_offers
+		dataType: int64
+		isHidden
+		lineageTag: 75d60d13-3c8d-592e-83ac-e638d83b95bf
+		summarizeBy: none
+		sourceColumn: decided_offers
+
+	/// Applications with accepted offer
+	column accepted_offers
+		dataType: int64
+		isHidden
+		lineageTag: 868aed69-4296-51e8-861a-8086b0c01996
+		summarizeBy: none
+		sourceColumn: accepted_offers
+
+	/// Applications with declined offer
+	column declined_offers
+		dataType: int64
+		isHidden
+		lineageTag: 3de812ec-6b64-5808-b16b-964d98c1363a
+		summarizeBy: none
+		sourceColumn: declined_offers
+
+	/// Screened divided by applications
+	column screening_conversion_rate
+		dataType: double
+		isHidden
+		lineageTag: c68539d8-dc7f-59f2-a4b8-ada58bdb5709
+		summarizeBy: none
+		sourceColumn: screening_conversion_rate
+
+	/// Interviewed divided by screened
+	column interview_conversion_rate
+		dataType: double
+		isHidden
+		lineageTag: 53493fed-5a97-5072-a65a-c75f0e923261
+		summarizeBy: none
+		sourceColumn: interview_conversion_rate
+
+	/// Decided offers divided by interviewed
+	column interview_to_offer_rate
+		dataType: double
+		isHidden
+		lineageTag: 90c08078-a2ba-5bf8-b725-08855cafa48e
+		summarizeBy: none
+		sourceColumn: interview_to_offer_rate
+
+	/// Accepted divided by decided offers
+	column offer_acceptance_rate
+		dataType: double
+		isHidden
+		lineageTag: 43930de0-dfa5-52e6-a212-5288f5f5faab
+		summarizeBy: none
+		sourceColumn: offer_acceptance_rate
+
+	/// Accepted divided by applications
+	column overall_conversion_rate
+		dataType: double
+		isHidden
+		lineageTag: 8cfefd97-3a80-59b8-9ac0-57a63b120c3e
+		summarizeBy: none
+		sourceColumn: overall_conversion_rate
+
+	partition 'Funnel Cohort' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("marts/mart_funnel_cohort_monthly.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"cohort_month", type date}, {"business_unit_id", type text}, {"source_id", type text}, {"cohort_scope", type text}, {"as_of_date", type date}, {"applications", Int64.Type}, {"screened", Int64.Type}, {"interviewed", Int64.Type}, {"decided_offers", Int64.Type}, {"accepted_offers", Int64.Type}, {"declined_offers", Int64.Type}, {"screening_conversion_rate", type number}, {"interview_conversion_rate", type number}, {"interview_to_offer_rate", type number}, {"offer_acceptance_rate", type number}, {"overall_conversion_rate", type number}}, "en-US")
+				in
+				    Typed
+

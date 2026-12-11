@@ -1,0 +1,148 @@
+/// One recruiter × allocation scenario × forecast month
+table 'Capacity Scenario'
+	isHidden
+	lineageTag: 507d1e36-d735-538b-add3-23fd68d7cff9
+
+	/// dim_recruiter
+	column recruiter_id
+		dataType: string
+		isHidden
+		lineageTag: 522630d7-a89a-55a1-a22a-6703a20186e2
+		summarizeBy: none
+		sourceColumn: recruiter_id
+
+	/// current_allocation, balanced_allocation
+	column Scenario
+		dataType: string
+		isHidden
+		lineageTag: dfb75532-09de-5ab8-abf3-e8860f0fef9a
+		summarizeBy: none
+		sourceColumn: scenario_id
+
+	/// 2026-07-01
+	column forecast_month
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: e460cf17-4442-5b15-b907-bf70a74c6a9c
+		summarizeBy: none
+		sourceColumn: forecast_month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// 2026-06-30
+	column as_of_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 9c16f507-efc5-5635-b17e-68bbc91c04e0
+		summarizeBy: none
+		sourceColumn: as_of_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Nominal budget
+	column nominal_capacity_points
+		dataType: double
+		isHidden
+		lineageTag: 5140a062-beb4-53c0-8e1e-631dcfa63aa1
+		summarizeBy: none
+		sourceColumn: nominal_capacity_points
+
+	/// Productive availability
+	column availability_pct
+		dataType: double
+		isHidden
+		lineageTag: 862f1c0a-b3fb-5a02-8625-cae1cd5e620c
+		summarizeBy: none
+		sourceColumn: availability_pct
+
+	/// Nominal × availability
+	column effective_capacity_points
+		dataType: double
+		isHidden
+		lineageTag: 3c2191b4-2864-5521-8b7d-5228f19db0ef
+		summarizeBy: none
+		sourceColumn: effective_capacity_points
+
+	/// Assigned active seats
+	column assigned_wip_seats
+		dataType: int64
+		isHidden
+		lineageTag: 18e6e1bf-a4ed-551f-b734-00a30fdf08c0
+		summarizeBy: none
+		sourceColumn: assigned_wip_seats
+
+	/// Weighted workload
+	column assigned_workload_points
+		dataType: double
+		isHidden
+		lineageTag: f69cf74b-1418-55e1-b006-9bc3b2a18d4a
+		summarizeBy: none
+		sourceColumn: assigned_workload_points
+
+	/// Assigned points divided by capacity
+	column capacity_utilization
+		dataType: double
+		isHidden
+		lineageTag: 1f70e6bb-521a-5150-b381-1bc989653860
+		summarizeBy: none
+		sourceColumn: capacity_utilization
+
+	/// Positive excess over capacity
+	column overload_points
+		dataType: double
+		isHidden
+		lineageTag: 1ff2649f-432b-5f6c-a86a-a29df9893b88
+		summarizeBy: none
+		sourceColumn: overload_points
+
+	/// Positive unused capacity
+	column spare_capacity_points
+		dataType: double
+		isHidden
+		lineageTag: a74b382e-0816-5e7f-91ff-0832c28f663d
+		summarizeBy: none
+		sourceColumn: spare_capacity_points
+
+	/// Proportional WIP constraint
+	column capacity_factor
+		dataType: double
+		isHidden
+		lineageTag: f8ed1aed-45ef-5044-aad9-1320d435bc9f
+		summarizeBy: none
+		sourceColumn: capacity_factor
+
+	/// Assigned WIP adjusted by capacity factor
+	column effective_wip_seats
+		dataType: double
+		isHidden
+		lineageTag: 2d8db980-76b1-530b-b303-86d63fff3bf3
+		summarizeBy: none
+		sourceColumn: effective_wip_seats
+
+	/// Role-specific throughput estimate
+	column accepted_offer_capacity
+		dataType: double
+		isHidden
+		lineageTag: 5131c9e1-c5db-52bb-b581-c2cae5945435
+		summarizeBy: none
+		sourceColumn: accepted_offer_capacity
+
+	/// Throughput × offer-to-start yield
+	column start_capacity
+		dataType: double
+		isHidden
+		lineageTag: 68a37603-9ac3-50e6-af92-3b7b21026586
+		summarizeBy: none
+		sourceColumn: start_capacity
+
+	partition 'Capacity Scenario' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("marts/mart_recruiter_capacity_scenario.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"recruiter_id", type text}, {"scenario_id", type text}, {"forecast_month", type date}, {"as_of_date", type date}, {"nominal_capacity_points", type number}, {"availability_pct", type number}, {"effective_capacity_points", type number}, {"assigned_wip_seats", Int64.Type}, {"assigned_workload_points", type number}, {"capacity_utilization", type number}, {"overload_points", type number}, {"spare_capacity_points", type number}, {"capacity_factor", type number}, {"effective_wip_seats", type number}, {"accepted_offer_capacity", type number}, {"start_capacity", type number}}, "en-US")
+				in
+				    Typed
+

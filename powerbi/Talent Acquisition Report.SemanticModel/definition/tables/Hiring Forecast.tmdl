@@ -1,0 +1,156 @@
+/// One forecast month × business unit × scenario
+table 'Hiring Forecast'
+	isHidden
+	lineageTag: 60d8f489-a20a-5085-96a9-44158c32bc61
+
+	/// July–December 2026
+	column forecast_month
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: bf44794a-4471-5193-be7f-f5dd4a93b491
+		summarizeBy: none
+		sourceColumn: forecast_month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// dim_business_unit
+	column business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: 043b9415-df52-500d-ab03-0dd56658fce5
+		summarizeBy: none
+		sourceColumn: business_unit_id
+
+	/// current_allocation, balanced_allocation, h2_base_plan
+	column Scenario
+		dataType: string
+		isHidden
+		lineageTag: e98f5f37-a91c-52cf-a7e8-1935698ce94c
+		summarizeBy: none
+		sourceColumn: scenario_id
+
+	/// 2026-06-30
+	column as_of_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 0bf7dec5-d180-590c-9d2d-e840206f42fc
+		summarizeBy: none
+		sourceColumn: as_of_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Finance-approved future demand
+	column approved_hiring_demand
+		dataType: int64
+		isHidden
+		lineageTag: 85debad8-f0c8-5faf-ae22-c947e2630a13
+		summarizeBy: none
+		sourceColumn: approved_hiring_demand
+
+	/// Actual July pool
+	column observed_late_stage_candidates
+		dataType: int64
+		isHidden
+		lineageTag: 92f164c6-9b6e-5a7f-a6f2-e789038b01b4
+		summarizeBy: none
+		sourceColumn: observed_late_stage_candidates
+
+	/// August–December planning estimate
+	column projected_late_stage_candidates
+		dataType: double
+		isHidden
+		lineageTag: 9b0e2160-c230-5d04-8e35-ee71c5195712
+		summarizeBy: none
+		sourceColumn: projected_late_stage_candidates
+
+	/// Observed or projected pool divided by demand
+	column pipeline_coverage_ratio
+		dataType: double
+		isHidden
+		lineageTag: 9105d6b9-144f-5a49-a31e-11725588ad2d
+		summarizeBy: none
+		sourceColumn: pipeline_coverage_ratio
+
+	/// Conversion assumption
+	column assumed_start_probability
+		dataType: double
+		isHidden
+		lineageTag: 85c07a49-4d70-5af2-bfed-4ab961dca69a
+		summarizeBy: none
+		sourceColumn: assumed_start_probability
+
+	/// Candidate-limited forecast
+	column pipeline_expected_starts
+		dataType: double
+		isHidden
+		lineageTag: 2a36e29b-bce1-542b-8ff1-3987a0f5ba41
+		summarizeBy: none
+		sourceColumn: pipeline_expected_starts
+
+	/// Capacity-limited estimate
+	column capacity_expected_starts
+		dataType: double
+		isHidden
+		lineageTag: 34adcec8-3f89-5c0d-9725-0442d6d16ab0
+		summarizeBy: none
+		sourceColumn: capacity_expected_starts
+
+	/// Minimum of demand, pipeline and capacity
+	column constrained_expected_starts
+		dataType: double
+		isHidden
+		lineageTag: 55d43b4d-ca0b-5fab-9320-ba14024d8c16
+		summarizeBy: none
+		sourceColumn: constrained_expected_starts
+
+	/// Demand minus constrained forecast
+	column expected_hiring_gap
+		dataType: double
+		isHidden
+		lineageTag: fb13daa5-b817-5706-a62f-aad456c09f09
+		summarizeBy: none
+		sourceColumn: expected_hiring_gap
+
+	/// Constrained forecast divided by demand
+	column forecast_attainment_rate
+		dataType: double
+		isHidden
+		lineageTag: bce19f8d-5ec1-5d52-a367-9d423f3b4a70
+		summarizeBy: none
+		sourceColumn: forecast_attainment_rate
+
+	/// Actual July risk count
+	column observed_at_risk_seats
+		dataType: int64
+		isHidden
+		lineageTag: 30096ed9-5461-52da-bccb-74f081c50176
+		summarizeBy: none
+		sourceColumn: observed_at_risk_seats
+
+	/// demand, pipeline, capacity, multiple
+	column binding_constraint
+		dataType: string
+		isHidden
+		lineageTag: 4fa233c9-8a1c-5b84-aefa-8c0879e983e8
+		summarizeBy: none
+		sourceColumn: binding_constraint
+
+	/// snapshot_capacity_heuristic, top_down_planning
+	column forecast_method
+		dataType: string
+		isHidden
+		lineageTag: 2c544eaa-d4e2-5f2d-968c-2fe69f20c814
+		summarizeBy: none
+		sourceColumn: forecast_method
+
+	partition 'Hiring Forecast' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("marts/mart_hiring_forecast_monthly.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"forecast_month", type date}, {"business_unit_id", type text}, {"scenario_id", type text}, {"as_of_date", type date}, {"approved_hiring_demand", Int64.Type}, {"observed_late_stage_candidates", Int64.Type}, {"projected_late_stage_candidates", type number}, {"pipeline_coverage_ratio", type number}, {"assumed_start_probability", type number}, {"pipeline_expected_starts", type number}, {"capacity_expected_starts", type number}, {"constrained_expected_starts", type number}, {"expected_hiring_gap", type number}, {"forecast_attainment_rate", type number}, {"observed_at_risk_seats", Int64.Type}, {"binding_constraint", type text}, {"forecast_method", type text}}, "en-US")
+				in
+				    Typed
+

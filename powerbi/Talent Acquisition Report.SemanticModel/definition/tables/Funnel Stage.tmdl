@@ -1,0 +1,26 @@
+/// Ordered labels for application cohort stages.
+table 'Funnel Stage'
+	lineageTag: 71a9195f-146e-53d4-8ea5-d9f151123257
+
+	column Stage
+		dataType: string
+		lineageTag: 489a7cf5-9ed3-4ac5-9769-853d598bc6ec
+		summarizeBy: none
+		sourceColumn: Stage
+		sortByColumn: 'Stage Order'
+
+	column 'Stage Order'
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: f81b7a84-b520-4b76-a8db-1f179320d150
+		summarizeBy: none
+		sourceColumn: Stage Order
+
+	partition 'Funnel Stage' = m
+		mode: import
+		source =
+				#table(type table [Stage = text, #"Stage Order" = Int64.Type],
+				    {{"Applications", 1}, {"Screened", 2}, {"Interviewed", 3},
+				      {"Decided offers", 4}, {"Accepted offers", 5}})
+

@@ -1,0 +1,83 @@
+/// One row per recruiter
+table Recruiter
+	lineageTag: 8e06eac0-1f16-5495-865b-fde4c53961dc
+
+	/// Recruiter identifier
+	column recruiter_id
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 36823804-7097-59c7-8837-26ad74d039f7
+		summarizeBy: none
+		sourceColumn: recruiter_id
+
+	/// Recruiter 1 through Recruiter 6
+	column Recruiter
+		dataType: string
+		lineageTag: ff70625a-1f82-540f-a113-169c2a37332b
+		summarizeBy: none
+		sourceColumn: recruiter_name
+
+	/// Primary recruiting specialization
+	column primary_business_unit_id
+		dataType: string
+		isHidden
+		lineageTag: e2c5d80a-0b92-5c58-a7fe-6dc53f7e4d63
+		summarizeBy: none
+		sourceColumn: primary_business_unit_id
+
+	/// associate, recruiter, senior, lead
+	column recruiter_level
+		dataType: string
+		isHidden
+		lineageTag: ca0de28e-f159-565a-bf2e-66d18fc1c015
+		summarizeBy: none
+		sourceColumn: recruiter_level
+
+	/// Recruiter employment start
+	column employment_start_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: cb4452db-6bdd-5367-8c7a-6de2a11f8aa9
+		summarizeBy: none
+		sourceColumn: employment_start_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Actual employment end, if applicable
+	column employment_end_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: e53346f4-825c-560b-8a2a-0f8fec2fc244
+		summarizeBy: none
+		sourceColumn: employment_end_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Active at cutoff
+	column is_active_as_of
+		dataType: int64
+		isHidden
+		lineageTag: 2bdfa4f1-894b-56f3-b098-ba126d80d732
+		summarizeBy: none
+		sourceColumn: is_active_as_of
+
+	/// Standard concurrent workload budget
+	column nominal_capacity_points
+		dataType: double
+		isHidden
+		lineageTag: ef56deea-dbc5-5611-aa12-1d89fff1bcd3
+		summarizeBy: none
+		sourceColumn: nominal_capacity_points
+
+	partition Recruiter = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("dimensions/dim_recruiter.csv"),
+				    Typed = Table.TransformColumnTypes(Source, {{"recruiter_id", type text}, {"recruiter_name", type text}, {"primary_business_unit_id", type text}, {"recruiter_level", type text}, {"employment_start_date", type date}, {"employment_end_date", type date}, {"is_active_as_of", Int64.Type}, {"nominal_capacity_points", type number}}, "en-US")
+				in
+				    Typed
+

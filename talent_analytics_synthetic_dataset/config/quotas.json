@@ -1,0 +1,139 @@
+{
+  "as_of_date": "2026-06-30",
+  "business_unit_order": ["SAL", "CS", "ENG", "OPS"],
+  "source_order": ["direct_sourcing", "employee_referral", "job_boards", "agency"],
+  "historical_2025": {
+    "months": {
+      "2025-01-01": {"plan": [6, 5, 5, 4], "starts": [5, 4, 4, 3], "applications": 165},
+      "2025-02-01": {"plan": [8, 6, 6, 4], "starts": [6, 5, 5, 4], "applications": 205},
+      "2025-03-01": {"plan": [9, 6, 7, 5], "starts": [8, 5, 6, 4], "applications": 229},
+      "2025-04-01": {"plan": [9, 7, 7, 5], "starts": [7, 6, 6, 4], "applications": 244},
+      "2025-05-01": {"plan": [10, 7, 8, 6], "starts": [9, 6, 7, 5], "applications": 270},
+      "2025-06-01": {"plan": [10, 7, 8, 5], "starts": [8, 6, 7, 4], "applications": 255},
+      "2025-07-01": {"plan": [8, 6, 7, 4], "starts": [7, 5, 6, 4], "applications": 233},
+      "2025-08-01": {"plan": [8, 6, 7, 5], "starts": [7, 5, 6, 4], "applications": 230},
+      "2025-09-01": {"plan": [11, 8, 8, 5], "starts": [9, 7, 7, 5], "applications": 285},
+      "2025-10-01": {"plan": [12, 8, 8, 6], "starts": [10, 7, 7, 5], "applications": 300},
+      "2025-11-01": {"plan": [11, 8, 8, 6], "starts": [10, 7, 7, 5], "applications": 288},
+      "2025-12-01": {"plan": [7, 5, 6, 4], "starts": [6, 4, 5, 3], "applications": 220}
+    },
+    "unfilled_outcomes": {"cancelled": 40, "on_hold": 10}
+  },
+  "historical_h1_2026": {
+    "months": {
+      "2026-01-01": {
+        "plan": [9, 6, 6, 4], "starts": [8, 6, 6, 4], "on_hold": [0, 0, 0, 0], "failed_accepts": [0, 0, 0, 0],
+        "starts_by_source": [9, 7, 5, 3], "early_exits_by_source": [1, 0, 1, 0]
+      },
+      "2026-02-01": {
+        "plan": [11, 7, 7, 5], "starts": [9, 6, 7, 5], "on_hold": [1, 0, 0, 0], "failed_accepts": [1, 0, 0, 0],
+        "starts_by_source": [10, 8, 6, 3], "early_exits_by_source": [0, 1, 1, 0]
+      },
+      "2026-03-01": {
+        "plan": [11, 8, 6, 5], "starts": [9, 7, 6, 5], "on_hold": [1, 0, 0, 0], "failed_accepts": [0, 1, 0, 0],
+        "starts_by_source": [10, 8, 6, 3], "early_exits_by_source": [1, 0, 1, 0]
+      },
+      "2026-04-01": {
+        "plan": [13, 8, 8, 6], "starts": [10, 7, 7, 5], "on_hold": [1, 0, 0, 1], "failed_accepts": [1, 0, 1, 0],
+        "starts_by_source": [11, 9, 6, 3], "early_exits_by_source": [1, 0, 0, 1]
+      },
+      "2026-05-01": {
+        "plan": [15, 9, 9, 7], "starts": [11, 7, 8, 6], "on_hold": [2, 1, 0, 0], "failed_accepts": [2, 1, 0, 0],
+        "starts_by_source": [14, 8, 7, 3], "early_exits_by_source": [0, 0, 0, 0]
+      },
+      "2026-06-01": {
+        "plan": [16, 9, 9, 6], "starts": [10, 7, 7, 5], "on_hold": [2, 0, 1, 0], "failed_accepts": [3, 1, 1, 0],
+        "starts_by_source": [12, 8, 6, 3], "early_exits_by_source": [0, 0, 0, 0]
+      }
+    },
+    "last_mature_start_date": "2026-05-01",
+    "first_immature_start_date": "2026-05-02",
+    "closed_application_outcomes": {
+      "applied_without_screen": 960,
+      "screened_without_interview": 320,
+      "interviewed_without_decided_offer": 100,
+      "offer_declined": 40,
+      "accepted_without_start": 12,
+      "accepted_and_started": 168
+    },
+    "decline_reasons": {"compensation_mismatch": 16, "competing_offer": 12, "lengthy_process": 8, "other": 4},
+    "failed_accept_fulfillment": {"candidate_withdrew": 6, "rescinded": 6},
+    "successful_ttf_days_frequency": {
+      "23": 10, "25": 10, "27": 10, "29": 10, "30": 1, "31": 10, "32": 1, "33": 10,
+      "34": 1, "35": 10, "36": 1, "37": 10, "39": 10, "40": 1, "41": 10, "42": 1,
+      "43": 10, "44": 1, "45": 10, "46": 1, "47": 10, "49": 10, "51": 10, "53": 10
+    },
+    "failed_accept_ttf_days": [25, 27, 30, 32, 34, 36, 40, 42, 44, 46, 49, 51]
+  },
+  "july_snapshot": {
+    "group_allocations": {
+      "SAL-A": {"business_unit_id": "SAL", "current_owner": "R01", "balanced_owner": "R01", "august_active": 3, "september_active": 2, "july_seats": [[9, "mixed"], [11, "pair"], [17, "trio"], [21, "pair"], [23, "single"], [25, "empty"], [28, "empty"], [30, "empty"]]},
+      "SAL-B": {"business_unit_id": "SAL", "current_owner": "R01", "balanced_owner": "R06", "august_active": 3, "september_active": 2, "july_seats": [[10, "pair"], [13, "mixed"], [15, "pair"], [19, "pair"], [22, "single"], [24, "single"], [27, "empty"], [31, "empty"]]},
+      "CS-A": {"business_unit_id": "CS", "current_owner": "R02", "balanced_owner": "R02", "august_active": 3, "september_active": 1, "july_seats": [[8, "mixed"], [14, "pair"], [20, "pair"], [23, "single"], [28, "empty"]]},
+      "CS-B": {"business_unit_id": "CS", "current_owner": "R02", "balanced_owner": "R02", "august_active": 3, "september_active": 1, "july_seats": [[10, "trio"], [17, "pair"], [20, "mixed"], [26, "empty"], [30, "empty"]]},
+      "ENG-A": {"business_unit_id": "ENG", "current_owner": "R03", "balanced_owner": "R03", "august_active": 3, "september_active": 1, "july_seats": [[8, "feedback_delay"], [12, "mixed"], [19, "pair"], [27, "pair"]]},
+      "ENG-B": {"business_unit_id": "ENG", "current_owner": "R04", "balanced_owner": "R04", "august_active": 2, "september_active": 2, "july_seats": [[12, "feedback_delay"], [13, "pair"], [22, "mixed"], [30, "pair"]]},
+      "OPS-A": {"business_unit_id": "OPS", "current_owner": "R05", "balanced_owner": "R05", "august_active": 2, "september_active": 0, "july_seats": [[11, "mixed"], [18, "pair"], [23, "pair"]]},
+      "OPS-B": {"business_unit_id": "OPS", "current_owner": "R05", "balanced_owner": "R05", "august_active": 1, "september_active": 1, "july_seats": [[14, "pair"], [21, "mixed"], [29, "pair"]]}
+    },
+    "late_stage_candidate_profiles": {
+      "empty": [],
+      "single": [["final_interview", 5]],
+      "pair": [["final_interview", 4], ["offer_preparation", 3]],
+      "trio": [["final_interview", 7], ["offer_preparation", 4], ["offer_extended", 2]],
+      "mixed": [["final_interview", 9], ["offer_extended", 3]],
+      "feedback_delay": [["final_interview", 10], ["final_interview", 13]]
+    },
+    "workload_by_business_unit": {
+      "SAL": {"points_per_seat": 1.5, "expected_ttf_days": 45},
+      "CS": {"points_per_seat": 1, "expected_ttf_days": 35},
+      "ENG": {"points_per_seat": 2.5, "expected_ttf_days": 50},
+      "OPS": {"points_per_seat": 1, "expected_ttf_days": 25}
+    },
+    "assumptions": {
+      "planning_horizon_days": 30,
+      "late_stage_start_probability": 0.50,
+      "offer_to_start_yield": 0.90,
+      "pipeline_coverage_target": 2,
+      "time_to_fill_target_days": 35,
+      "offer_acceptance_target": 0.85,
+      "early_attrition_target": 0.05,
+      "hiring_attainment_target": 1,
+      "urgent_risk_days_remaining": 14
+    },
+    "capacity": {"nominal_capacity_points": 25, "productive_availability_pct": 0.80}
+  },
+  "h2_2026": {
+    "approved_demand": {
+      "2026-07-01": [16, 10, 8, 6],
+      "2026-08-01": [11, 8, 7, 6],
+      "2026-09-01": [13, 8, 8, 7],
+      "2026-10-01": [14, 9, 8, 7],
+      "2026-11-01": [12, 8, 8, 6],
+      "2026-12-01": [11, 7, 7, 5]
+    },
+    "already_active": {
+      "2026-07-01": [16, 10, 8, 6],
+      "2026-08-01": [6, 6, 5, 3],
+      "2026-09-01": [4, 2, 3, 1],
+      "2026-10-01": [0, 0, 0, 0],
+      "2026-11-01": [0, 0, 0, 0],
+      "2026-12-01": [0, 0, 0, 0]
+    },
+    "future_planned": {
+      "2026-07-01": [0, 0, 0, 0],
+      "2026-08-01": [5, 2, 2, 3],
+      "2026-09-01": [9, 6, 5, 6],
+      "2026-10-01": [14, 9, 8, 7],
+      "2026-11-01": [12, 8, 8, 6],
+      "2026-12-01": [11, 7, 7, 5]
+    },
+    "future_forecast_inputs": {
+      "2026-08-01": {"SAL": [17, 0.50, 9.0], "CS": [15, 0.50, 8.0], "ENG": [15, 0.55, 6.4], "OPS": [13, 0.50, 6.3]},
+      "2026-09-01": {"SAL": [19, 0.50, 10.2], "CS": [14, 0.53, 8.5], "ENG": [16, 0.52, 6.9], "OPS": [14, 0.53, 7.2]},
+      "2026-10-01": {"SAL": [20, 0.48, 10.5], "CS": [16, 0.51, 9.0], "ENG": [17, 0.50, 7.2], "OPS": [15, 0.50, 7.1]},
+      "2026-11-01": {"SAL": [18, 0.50, 9.8], "CS": [15, 0.52, 8.2], "ENG": [17, 0.50, 7.0], "OPS": [13, 0.50, 6.5]},
+      "2026-12-01": {"SAL": [16, 0.49, 9.0], "CS": [12, 0.55, 7.5], "ENG": [14, 0.51, 6.1], "OPS": [11, 0.50, 5.3]}
+    }
+  }
+}

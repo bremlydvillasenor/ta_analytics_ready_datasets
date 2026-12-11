@@ -1,0 +1,2321 @@
+{
+  "checks": 463,
+  "failures": 0,
+  "results": [
+    {
+      "check": "Schema Talent Acquisition Report.Report\\.platform",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\bookmarks\\b1bbb22444e358e1a99b.bookmark.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\bookmarks\\bookmarks.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\page.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\1d82d783645956e7b394\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\1ee6ee74af03514b9bc0\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\206e556babde5ce09705\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\218efd84ec2d5edbaa3a\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\21f20b226f9259d395a0\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\24ad6eed69685ebabe49\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\332de3d54d5c52b4b74b\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\337309ee4c015bdc9f47\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\38e9746e819255da83a6\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\411b46aee62459888309\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\5de82188215d587295ca\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\64fc90915b045a11961d\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\65351bd6e1715cc8a1b0\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\68af4d3788e358a88361\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\7b728b8656905b46babd\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\864b645964e85592a316\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\8868d73abed85482b0e3\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\89d02c1b14205643b474\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\8a7bdcae07c3578e87cd\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\8c7f264b6f105b07835e\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\96b8a3a266595e048e6e\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\ae3f4f6871315698bfab\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\bcb3bed53a3451df897b\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\ca2af02caed156418ff9\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\2714e7347f61c682127f\\visuals\\f674e555a85f56da9c47\\visual.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\pages\\pages.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\report.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\definition\\version.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Schema Talent Acquisition Report.Report\\StaticResources\\RegisteredResources\\TalentAcquisition.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PBIP entry resolves to PBIR folder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PBIR resolves to local model folder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX catalog matches TMDL inventory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Approved Planned Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Actual Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references On Time Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hiring Attainment %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hire on Time %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hiring Variance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hiring Shortfall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Cumulative Planned Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Cumulative Actual Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Cumulative Hiring Variance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Open Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Filled Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Cancelled Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references On Hold Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Average Time to Fill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Median Time to Fill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Average Requisition Age",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Requisitions Over 30 Days",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Requisitions Over 45 Days",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Requisitions Over 60 Days",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Aging Seat Count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Upcoming Hiring Demand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references At Risk Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Thin Pipeline Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Stage Delay Risk Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Eligible Late-Stage Candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pipeline Coverage Ratio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hiring Risk %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Primary Risk Reason",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pipeline Expected Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pipeline Forecast Shortfall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Total Applications",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Screened Applications",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Interviewed Applications",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Decided Offers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Accepted Offers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Declined Offers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Application to Screen %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Screen to Interview %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Interview to Decided Offer %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Application to Acceptance %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Offer Acceptance %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Offer Decline %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Funnel Stage Applications",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Funnel Stage Conversion %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Started Accepted Offers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Resolved Accepted Offers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Rescinded Offers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pending Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Offer to Start Yield %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Starts by Source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Eligible 60 Day Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Early Exits Within 60 Days",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Retained 60 Day Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Source Contribution %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references First 60 Day Attrition %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references First 60 Day Retention %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Eligible Cohort Size",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Small Cohort Warning",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Active Work in Progress Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Assigned Workload Points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Nominal Capacity Points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Effective Capacity Points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Team Overload Points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Spare Capacity Points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Individual Overload Points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Overloaded Recruiter Count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Capacity Utilization %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Current Allocation Utilization",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Balanced Allocation Utilization",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Current Allocation Overload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Balanced Allocation Overload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pipeline Based Forecast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Capacity Based Start Estimate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Current Allocation Forecast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Balanced Allocation Forecast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references July Approved Forecast Demand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Current Forecast Attainment %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Balanced Forecast Attainment %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Forecast Improvement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Remaining Forecast Gap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references H2 Planned Hiring Demand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references H2 Forecast Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references H2 Forecast Gap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hiring Attainment Target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Time to Fill Target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pipeline Coverage Target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Offer Acceptance Target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Early Attrition Target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Time to Fill Variance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Offer Acceptance Variance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Early Attrition Variance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Operational Snapshot Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references July Forecast Month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Selected Historical Period",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Attainment KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Attainment KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Time to Fill KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Time to Fill KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hiring Risk KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Hiring Risk KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pipeline Coverage KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Pipeline Coverage KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Offer Acceptance KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Offer Acceptance KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Early Attrition KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Early Attrition KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Delivery Trend Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references July Risk Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Funnel Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DAX references Capacity Planning Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unique relationship IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 0ce6c954-4736-56c3-98a1-cb1f135a18fb",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 0ce6c954-4736-56c3-98a1-cb1f135a18fb fromColumn Hiring Delivery.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 0ce6c954-4736-56c3-98a1-cb1f135a18fb toColumn Business Unit.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 7845425b-e060-508b-8357-a29eacacccb0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 7845425b-e060-508b-8357-a29eacacccb0 fromColumn Seat Snapshot.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 7845425b-e060-508b-8357-a29eacacccb0 toColumn Business Unit.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints b7943d59-84c5-5324-8c70-5d92be4c390c",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship b7943d59-84c5-5324-8c70-5d92be4c390c fromColumn Pipeline Snapshot.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship b7943d59-84c5-5324-8c70-5d92be4c390c toColumn Business Unit.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints f4b1b8bb-16b4-5d3d-94c0-2080f477954b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship f4b1b8bb-16b4-5d3d-94c0-2080f477954b fromColumn Funnel Cohort.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship f4b1b8bb-16b4-5d3d-94c0-2080f477954b toColumn Business Unit.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 91c019ba-a8f8-5a3b-ab36-411e8bef04dd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 91c019ba-a8f8-5a3b-ab36-411e8bef04dd fromColumn Source Quality.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 91c019ba-a8f8-5a3b-ab36-411e8bef04dd toColumn Business Unit.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 1964f3bc-37dc-59aa-b62a-209fba94c15e",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 1964f3bc-37dc-59aa-b62a-209fba94c15e fromColumn Hiring Forecast.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 1964f3bc-37dc-59aa-b62a-209fba94c15e toColumn Business Unit.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints fa7c52ae-a1ab-52b4-bd06-33a55fd6137c",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship fa7c52ae-a1ab-52b4-bd06-33a55fd6137c fromColumn Offer Outcomes.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship fa7c52ae-a1ab-52b4-bd06-33a55fd6137c toColumn Business Unit.business_unit_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 940ea9fa-b720-56f4-a589-d12581b65343",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 940ea9fa-b720-56f4-a589-d12581b65343 fromColumn Funnel Cohort.source_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 940ea9fa-b720-56f4-a589-d12581b65343 toColumn Recruitment Source.source_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 3cd143ef-5b24-54c6-a4d7-3d1f63cc3207",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 3cd143ef-5b24-54c6-a4d7-3d1f63cc3207 fromColumn Source Quality.source_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 3cd143ef-5b24-54c6-a4d7-3d1f63cc3207 toColumn Recruitment Source.source_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints e99f4b71-aac2-5635-a513-85596337eef1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship e99f4b71-aac2-5635-a513-85596337eef1 fromColumn Offer Outcomes.source_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship e99f4b71-aac2-5635-a513-85596337eef1 toColumn Recruitment Source.source_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 24595d8f-7620-5ab7-8bb9-42f968bbc747",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 24595d8f-7620-5ab7-8bb9-42f968bbc747 fromColumn Capacity Scenario.recruiter_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 24595d8f-7620-5ab7-8bb9-42f968bbc747 toColumn Recruiter.recruiter_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints d946a88c-e7b6-59b3-9339-82212a23875f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship d946a88c-e7b6-59b3-9339-82212a23875f fromColumn Hiring Delivery.month_start",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship d946a88c-e7b6-59b3-9339-82212a23875f toColumn Reporting Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 913f931a-61a0-519f-9def-8f03fc5571c4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 913f931a-61a0-519f-9def-8f03fc5571c4 fromColumn Funnel Cohort.cohort_month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 913f931a-61a0-519f-9def-8f03fc5571c4 toColumn Reporting Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints d4b7f59d-bd23-501c-becf-b4f77524bd5e",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship d4b7f59d-bd23-501c-becf-b4f77524bd5e fromColumn Source Quality.start_cohort_month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship d4b7f59d-bd23-501c-becf-b4f77524bd5e toColumn Reporting Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 00382fbc-8380-5e6d-aa86-9fc1fc1f387e",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 00382fbc-8380-5e6d-aa86-9fc1fc1f387e fromColumn Offer Outcomes.offer_response_date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 00382fbc-8380-5e6d-aa86-9fc1fc1f387e toColumn Reporting Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints a8050797-d471-5a44-ae87-0b91bdaf4121",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship a8050797-d471-5a44-ae87-0b91bdaf4121 fromColumn Hiring Forecast.forecast_month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship a8050797-d471-5a44-ae87-0b91bdaf4121 toColumn Forecast Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 4d47f00a-41a1-5ce0-9ce3-3153942462af",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 4d47f00a-41a1-5ce0-9ce3-3153942462af fromColumn Planning Assumptions.forecast_month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 4d47f00a-41a1-5ce0-9ce3-3153942462af toColumn Forecast Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 5075f723-d376-547f-a022-9c5317d3b4e9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 5075f723-d376-547f-a022-9c5317d3b4e9 fromColumn Capacity Scenario.forecast_month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 5075f723-d376-547f-a022-9c5317d3b4e9 toColumn Forecast Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints c9761466-53cb-5ba3-ad5b-f976387a875c",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship c9761466-53cb-5ba3-ad5b-f976387a875c fromColumn Offer Outcomes.approval_date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship c9761466-53cb-5ba3-ad5b-f976387a875c toColumn Reporting Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints 00fbcf10-b970-5435-a131-656baa1f3b48",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 00fbcf10-b970-5435-a131-656baa1f3b48 fromColumn Offer Outcomes.application_date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship 00fbcf10-b970-5435-a131-656baa1f3b48 toColumn Reporting Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship has two endpoints e6036618-6833-52e8-acac-147a7d093a0b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship e6036618-6833-52e8-acac-147a7d093a0b fromColumn Seat Snapshot.target_start_date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Relationship e6036618-6833-52e8-acac-147a7d093a0b toColumn Forecast Calendar.Date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "One visible page and valid page metadata",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unique visual IDs and deterministic tab order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 1d82d783645956e7b394",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 1d82d783645956e7b394",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 1ee6ee74af03514b9bc0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 1ee6ee74af03514b9bc0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 206e556babde5ce09705",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 206e556babde5ce09705",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 218efd84ec2d5edbaa3a",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 218efd84ec2d5edbaa3a",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 21f20b226f9259d395a0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 21f20b226f9259d395a0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 24ad6eed69685ebabe49",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 24ad6eed69685ebabe49",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 332de3d54d5c52b4b74b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 332de3d54d5c52b4b74b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 337309ee4c015bdc9f47",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 337309ee4c015bdc9f47",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 38e9746e819255da83a6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 38e9746e819255da83a6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 411b46aee62459888309",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 411b46aee62459888309",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 5de82188215d587295ca",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 5de82188215d587295ca",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 64fc90915b045a11961d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 64fc90915b045a11961d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 65351bd6e1715cc8a1b0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 65351bd6e1715cc8a1b0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 68af4d3788e358a88361",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 68af4d3788e358a88361",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 7b728b8656905b46babd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 7b728b8656905b46babd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 864b645964e85592a316",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 864b645964e85592a316",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 8868d73abed85482b0e3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 8868d73abed85482b0e3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 89d02c1b14205643b474",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 89d02c1b14205643b474",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 8a7bdcae07c3578e87cd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 8a7bdcae07c3578e87cd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 8c7f264b6f105b07835e",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 8c7f264b6f105b07835e",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles 96b8a3a266595e048e6e",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas 96b8a3a266595e048e6e",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles ae3f4f6871315698bfab",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas ae3f4f6871315698bfab",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles bcb3bed53a3451df897b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas bcb3bed53a3451df897b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles ca2af02caed156418ff9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas ca2af02caed156418ff9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Native visual type and required roles f674e555a85f56da9c47",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual is inside canvas f674e555a85f56da9c47",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visuals do not overlap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual interaction resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding page Reporting Calendar.Year Month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 1d82d783645956e7b394 Business Unit.Business Unit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 1d82d783645956e7b394 Business Unit.Business Unit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 1ee6ee74af03514b9bc0 Talent Measures.Current Allocation Utilization",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 206e556babde5ce09705 Talent Measures.Remaining Forecast Gap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.July Risk Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Upcoming Hiring Demand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Eligible Late-Stage Candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Pipeline Coverage Ratio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.At Risk Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Hiring Risk %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Primary Risk Reason",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.At Risk Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Pipeline Coverage KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Hiring Risk KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Talent Measures.Hiring Risk KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 218efd84ec2d5edbaa3a Business Unit.Business Unit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 24ad6eed69685ebabe49 Talent Measures.Offer Acceptance KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 24ad6eed69685ebabe49 Talent Measures.Offer Acceptance %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 24ad6eed69685ebabe49 Talent Measures.Offer Acceptance KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 332de3d54d5c52b4b74b Talent Measures.Current Allocation Overload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 337309ee4c015bdc9f47 Talent Measures.Time to Fill KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 337309ee4c015bdc9f47 Talent Measures.Average Time to Fill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 337309ee4c015bdc9f47 Talent Measures.Time to Fill KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 411b46aee62459888309 Talent Measures.Pipeline Coverage KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 411b46aee62459888309 Talent Measures.Pipeline Coverage Ratio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 411b46aee62459888309 Talent Measures.Pipeline Coverage KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 5de82188215d587295ca Talent Measures.Funnel Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 5de82188215d587295ca Talent Measures.Funnel Stage Applications",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 5de82188215d587295ca Talent Measures.Funnel Stage Conversion %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 5de82188215d587295ca Talent Measures.Application to Acceptance %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 5de82188215d587295ca Talent Measures.Offer Acceptance Target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 5de82188215d587295ca Funnel Stage.Stage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 5de82188215d587295ca Funnel Stage.Stage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 64fc90915b045a11961d Talent Measures.Current Allocation Forecast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 65351bd6e1715cc8a1b0 Talent Measures.Attainment KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 65351bd6e1715cc8a1b0 Talent Measures.Hiring Attainment %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 65351bd6e1715cc8a1b0 Talent Measures.Attainment KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 68af4d3788e358a88361 Talent Measures.Capacity Planning Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 7b728b8656905b46babd Talent Measures.Hiring Risk KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 7b728b8656905b46babd Talent Measures.At Risk Hiring Seats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 7b728b8656905b46babd Talent Measures.Hiring Risk KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 864b645964e85592a316 Talent Measures.Selected Historical Period",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 89d02c1b14205643b474 Talent Measures.Balanced Allocation Overload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Talent Measures.Delivery Trend Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Talent Measures.Cumulative Planned Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Talent Measures.Cumulative Actual Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Talent Measures.Approved Planned Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Talent Measures.Actual Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Talent Measures.Hiring Attainment %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Talent Measures.Hiring Variance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Reporting Calendar.Year Month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8a7bdcae07c3578e87cd Reporting Calendar.Year Month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding 8c7f264b6f105b07835e Talent Measures.Balanced Allocation Forecast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.Starts by Source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.Source Contribution %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.Eligible 60 Day Starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.Early Exits Within 60 Days",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.First 60 Day Attrition %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.Small Cohort Warning",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.Starts by Source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Talent Measures.Early Attrition KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ae3f4f6871315698bfab Recruitment Source.Recruitment Source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding bcb3bed53a3451df897b Recruitment Source.Recruitment Source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding bcb3bed53a3451df897b Recruitment Source.Recruitment Source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ca2af02caed156418ff9 Talent Measures.Early Attrition KPI Detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ca2af02caed156418ff9 Talent Measures.First 60 Day Attrition %",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding ca2af02caed156418ff9 Talent Measures.Early Attrition KPI Color",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding f674e555a85f56da9c47 Reporting Calendar.Year Month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Visual binding f674e555a85f56da9c47 Reporting Calendar.Year Month",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bookmark index matches stored files",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bookmark active page exists b1bbb22444e358e1a99b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bookmark section exists b1bbb22444e358e1a99b 2714e7347f61c682127f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bookmark visual state resolves b1bbb22444e358e1a99b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Resource Fluent2-CY26SU11.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Resource TalentAcquisition.json",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
